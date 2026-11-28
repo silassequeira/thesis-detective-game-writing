@@ -144,9 +144,34 @@ The digital prototype therefore expands the precinct into a limited set of explo
 
 7.04 (R) Give two or three examples of inconsistencies you corrected in the corpus. — *◐ Partly: 6.4.3 lists the errors found (Elara's workplace, the S03 file, Kae's injection marks, E13)*
 
+> One of the most clear changes, was changing Miller's name from "Captain Miller Vance" to "Captain Miller Turner", since I've noticed that in some participants it suggested they might be related which isn't that case, so It was simple change to not lead the players that way. 
+> 
+> Another thing was changing the E1R, the firearm record, that originally was meant to have a Serial Number, since at first, I thought it was a nice detail to have that made the firearm feel believable a real within the narrative, but I changed it so that the game now says that the serial number is scrapped and not recoverable, because it would lead player during in one of the rehearsals (S12), where they would ask if they could have more information related to it, since Kae is restrained from being able to have a gun in the first place, buying it legally and being tracible led them to ask if they could follow on that trail. 
+> 
+> Another thing was changing the reports that the player could request the captain such as E4-TRACE, E7R, F1, L1, MEMO, to have the date match the date where that Stoker starts which is on the 26th, of the same month. 
+> 
+> Another big thing also, was changing the drug to have milder effects compared to the ones from the original reports were the side effects were similar to the ones from caused from Heroin consumption, that led to a narrative dissonance, where the suspects should be acting desperately since they weren't consuming the drug. So based on that, I changed the drugs side effects to have milder side effects, and retain the focus on the dream aspects that it produces instead. 
+> 
+> But one thing to know, is that the paper trail isn't complete, and suffered a lot of changes since the beginning, a lot more reports were added based on the requests from the design rehearsals sessions, and even now, there are some evidence papers that could be apart of the evidence corpus, and be tied to the request mechanic in the digital prototype, where they are not essential and are a decisions that the player needs to make, it provides a lot more affordances and paths for the players to investigate. Some of the reports that were added for the Digital Prototype were reports such as E20R, and the Locked Room Case 19.
+
 7.05 ★ (R) Which new documents answer which out-of-scope rehearsal requests (calling Arthur's wife, the serial number, financial records…)? A two-column table would do. — *Open*
 
+> The new reports that were added since the initial evidence corpus list, consist of the following evidence numbers : E8-A; E20R; E22R; E23R; F1; L1; E4-C; E10-B; MAP; X4; 
+> 
+> The later ones were E8-A; E20R; MAP
+> 
+> The earlier ones that I found they were missing and would be essential for later, were : E22R; E23R; F1; L1; E4-C; E10-B; X4
+> 
+> The justification was simple, some of the reports here such as E22R, E23R served to essentially limit ground the player's speculation from limited evidence that were initially given, the initial questions that the initial reports form the initial case folder, are the ones that are going to lead which direction of paper trail the players are going to go after, not having a report stating that Arthur was a really normal guy with nothing to suspect over, leads the player to not go on that direction, and focus on the suspects. Same for some of the evidences such as E8-A and E8R with some of the details having to be adjusted based on the player's interpretation of what they were reading, because initially people were suspicious about Meredith and her statement, but it's a path I don't want players to speculate about because at the time, I didn't have a paper trail for them to go after or allow them to talk with the witness, since it missed the point of the narrative design entirely and could lead to later frustration. So each document had to be fixed to guarantee that the speculation, and questions that the player might have are covered by the game, even if players might have different interpretations, so far, those interpretations fall under the scope I had designed to begin with, but since it's not a fixed process, based on future playtesting sessions if I start to notice a pattern of questions that the game isn't answering and lead to player creating deductions that the game doesn't cover, I might need to add further reports or change certain details, but so far, the rehearsal sessions served to confirm that people could have the design experience, and still have their own interpretation. 
+
+
 7.06 (R) Which rehearsal requests did you deliberately not satisfy, and how did you decide? — *Open*
+
+> The ones I did not satisfy, were the ones related to wanting to call certain numbers that they were finding through out the reports since they expanded on the designed scope of the case, some solutions to some of these requests were added, such as Miller stating that the specific report request would take days to be processed and to instead focus on the available reports or request other ones, with the phone call one, I basically said with Miller that it wouldn't lead anywhere. 
+> 
+> But this is valid narrative request that I intend to add in the future, since it's a pretty common request that makes narrative sense, that the game currently isn't offering, and would allow players to type in the phone numbers that they would see through out reports, and get feedback from them. 
+> 
+> Again, the game isn't in a finished state, but it's enough for people to have the experience that I was hoping to validate in my thesis.  
 
 7.07 (R) Why were the Bathroom and Locked Room added? — *↪ Answered: 8.3.1 (room list) and Ch8 Q35 (Locked Room rationale); 7.1 should point there
 
@@ -216,16 +241,48 @@ The trace demonstrates how the architecture connects evidence, dialogue, space, 
 **7.2 Base Architecture (Petri net)**
 
  **7.08 ★** (R/L) Why Petri nets rather than flowcharts, statecharts or Machinations? Add the full Araújo & Roque (2009) citation. — *◐ Partly: 7.2.1 gives the legibility argument*
+
+> First, I went with a mind map type of diagram, but it was limiting and It didn't allow me to explore the logical approach that I needed to have for building the game's architecture, so my thesis guidance teacher suggested I read his article and taught me the value of using the a Petri-Net version adapted to videogame architectures. I didn't look into the others, because this one allowed me to have a clearer view on the states and mindset that I needed to have for structuring the game's narrative states and allow for a open ended, non-linear format of story telling and allowed me to have a strong base to later integrate the dialogue engine that I wanted to create. 
+
+ > Mind Maps (Initial Attempt)
+ > Limitation: Mind maps are purely visual and hierarchical. They lack formal execution semantics, state transition logic, or precondition checks.
+ > Why it failed: They cannot model dynamic narrative states, flag synchronization, or parallel progression.
+
+  >Flowcharts & Decision Trees
+ > Limitation: Flowcharts are inherently single-threaded and sequential.
+ > Why Petri Nets win: Detective games are non-sequential. A flowchart quickly explodes in complexity or becomes misleading when trying to represent concurrent states running in parallel (e.g., global clock tick + room location + evidence inventory + active dialogue flags). Flowcharts cannot cleanly represent two independent preconditions co-existing simultaneously to unlock a transition.
+
+  >UML Statecharts
+ > Limitation: While statecharts handle state transitions, they suffer from severe state-space explosion when dealing with many interdependent, non-linear variables.
+ > Why Petri Nets win: As Araújo & Roque (2009) highlight, Petri nets offer a much more economical representation as system complexity grows. They treat states explicitly as places and conditions as tokens, keeping the diagram legible without needing to draw every possible combinatorial state explicitly.
+
+  >Machinations (Dormans)
+ > Limitation: Machinations is explicitly designed for modeling game economies, resource flows, and feedback loops (e.g., currency, health, ammo, probability pools).
+ > Why Petri Nets win: Your prototype is not an economic resource game; it is an epistemic detective narrative. Petri nets excel at modeling discrete, condition-gated events, flag dependencies, and non-linear narrative progression.
+ 
+ >APA In-Text Citation: (Araújo & Roque, 2009)
+> Full Reference List Entry:
+> Araújo, M., & Roque, L. (2009). Modeling games with Petri nets. In Proceedings of the 2009 DiGRA International Conference: Breaking New Ground: Innovation in Games, Play, Practice and Theory (Vol. 5). Digital Games Research Association (DiGRA).
  
  **7.09** (R) How many versions of the net were there, and what did each add or drop? — *◐ Partly: Ch8 Q29 ("there were previous ones")*
+
+> There were different mind maps at first that covered a lot more of the original affordances I wanted to add originally. 
+
+> The petri-nets instead had two versions that were later joined together for the final one, analyzed in this chapter. The first one covered the different interactions and states of each room, where the bathroom and locked room interactions were first planned out, it also had the computer interactions, and the moving around each room and what would the player be able to interact with at a very surface level. The second one was instead an expanded version of what would the player be able to do when interacting with Miller, it covered all of the evidence request reports, and the presenting the case sequence, as well as the suspects reactions based on whether certain states were true or not. As well as the the Miller Angry Sequence, as a consequence to player's actions of wasting all of the time available, injecting the Moon drug outside of the bathroom, and connecting them to the same ending sequence but now the path were if it came from the Miller Angry Sequence, it the player failed to present a case, it would result in the player getting fired. Once these two areas of the petri net were finished, I basically made a huge one that had everything, and added other things such as the dream sequence itself, and connected the second petri net one and the first one together as an expansion of the interaction with Miller. Other details are covered in other questions. (NOTE THAT I'M ABLE TO PROVIDE ALL OF THE PRETRI NET DIAGRAMS AND MIND MAPS IF NEEDED) 
  
 **7.10** (R/V) Was the net purely notation, or did you analyse it formally? Either way, how did you find unreachable states, contradictory flags or soft-locks? — *◐ Partly: 8.1.4 (validator, in-game diagnostics, extractors) and the save-system workarounds in the 8.3.2 note*
 
+> No, the net served as a way to have a base for the game that I could check later as I implemented, and also to be converted into the state machine reference, to provide enough context for the LLM to help me build it. The whole point of the Petri net, was to solidify and think about those unreachable states and cover any possible flags and have a thought out process to prevent soft-lock later on, since it helped me map out all of the necessary conceptual logic of the little things I had to keep in mind for any sequence or interaction that the player could possibly do. Of course the petri-net compared to the finished prototype, look really incomplete, with the digital prototype, having a lot more fallbacks and safeguards to more interactions that I could cover from the planning it out on the petri-net, since actually testing the game and the mechanics as the game's development goes on, naturally I would be able to realize what's missing and what to change based on the actual implementation challenges. The best example is the main interaction, the petri-net most considers that the interactions would be point and click, but due to an issue that I had related to the camera and not detecting the mouse hoovering certain objects, I changed the interactions with the world objects to be key based instead, while the other remaining mouse driven. Another thing is that the petri net doesn't cover, and doesn't need to cover every system, there's nothing there related to the Inventory system, or the dialogue engine, besides some linear sequences of dialogue, since those system would be an expansion on this base, and the effort and time naturally should be instead allocated to building them in Unity. 
+
 **7.11** (R) Will the state-machine reference document go in the appendix, and was it kept up to date? — *↪ Answered: Ch8 Q6 (not updated after moving to Unity)*
+
+> Yes, the state-machine-reference document will go in the appendix section, but It was not kept up to date, it served to have a reference in early development, but was then abandoned once the base architecture was implemented in Unity. 
 
 **7.12** (V) The 7.2.4 trace uses a 36 h clock and the PE/PK gate. Label it as an earlier version? — *↪ Answered: 8.1.6 (changed to 24 h) and Ch8 Q31 (gate still in the build, simplified)*
 
 **7.13** (A) Should the large flag tables in 7.2.5 move to an appendix, keeping only the design logic here? — *◆ Decision*
+
+> This section 7.2.5 needs a full rework since the tables were taken directly from the state-machine-reference, the section needs to explain how the ending sequence was planned out, and make the concrete distinction, that it's different in some part in the actual digital prototype, but then again, it helped with having base to start with and expand upon dor the later prototype.
 
 ## 7.2.5 The Accusation Sequence
 
@@ -323,7 +380,23 @@ It does not tell the player whether the accusation is correct before or during s
 
 **7.14 ★** (R) How did you choose Miller's three questions (shooter, motive, involvement of the other suspect)? — *◐ Partly: Ch8 Q23 gives the structure, not the reasoning*
 
+> I chose Miller's three questions as an initial solution to the problem of how could the player present their case in the first place ? 
+> 
+> The first question "Who killed Arthur Penhaligon, and how do you know?”, seems a little vague at first, but the idea is that the player is able to present evidence that tells right from the start who they thought was the one that killed Arthur, with the player being able to present evidence related to each one of the suspects, that covers the means or opportunity related to them. This was hard thing to establish, since the means related to Elara seems a bit hard to prove at first, since she wasn't aware of the gun in the first place. With the stronger evidence that the player has against her being leaning on presence/opportunity + physical trace (witness observation E8R, barefoot/trace evidence E4R/E4-TRACE, hoodie E3R, and timing E7R), rather than firearm/ballistics links. While for Kae, the player is able to provide evidence that relate to both the means and opportunity, even if the opportunity related evidence being a little weak either relating to the footprint or his confession, with the means route being the easiest answer since he was the one that owned both the gun and the bullet that killed Arthur. 
+> 
+> Step 2 is specifically focused on motive/state/pattern asking "Why would Elara/Kae murder the victim ?", here the player is able to justify Elara's motive with the options framing impaired/unconscious states (Moon drug saturation, blackout, sleepwalking via E5R, E15R, X2, N1, E7R and related flags) as justifications to why she acted without awareness/intent. As for Kae's motive the options frame robbery/financial pressure/escalation (CONF_TAPE, F1, L1, E11R, E9R, ARK, plus August-incident or financial flags). 
+> 
+> Step 3 tests whether the other suspect was physically present, had a conflicting alibi/physical state, or was uninvolved, using scene/alibi/medical/forensic evidence (E4R, E5R, E7R, E14R for Elara; E1R, E3R, E6R, E11R, E12R, E14R, E19R, E21R, E23R for Kae) having the simpler option to just say "not involved" not having to provide evidence. 
+
+> This structure is not fully ideal, but I chose this alternative, because it serves the job of allowing the player to communicate their theory and trigger the relevant flags related to such theory that allow the different outcomes and variants of the endings. 
+
+> This way of structuring also works, in filtering out players that aren't prepared or just want to try and see if they can finish the game on an incomplete theory. Since the digital prototype relies on evidence to communicate their idea, and having evidence such as the E4-TRACE for Elara or the CONF_TAPE for Kae, helps a lot in establishing the evidence to answer each question, as it will later be analyzed in chapter 9, is that the players who want to convict Elara already know the evidence that they could present for each step, using her presence to say that she was the one who killed Arthur, and establishing her impairments for the motive. For Kae it's a little bit harder, since a player who doesn't have his confession tape, and didn't get the F1 evidence, and didn't establish that Kae was the culprit in the August Incident, they might be able to say that Kae was the one who shot Kae, but then have a hard time establishing the why he did it.
+> 
+> This section is also really fragile in the digital prototype, it's possible to end and present the theory, but it's currently laking ranged options to cover the different possible evidences and paths that players want to use in each step, requiring at this current state, my presence during the playtesting sessions, to understand their intentions and present the right combination that reflects their line of of thought, but it will be expanded on chapter 9 the critearia for this kind of assistance.  
+
 **7.15** (R) What did the slideshow ending look like, and why was it replaced by the cell scene? — *◐ Partly: Ch8 Q24 (flag mapping) and the 8.3 Ending note (cells)
+
+> It's very similar to the system implemented now, but instead of the cell scene, it would show other panels to reflect the suspects reactions. It was replaced by the cell scene, because it made sense for the player to explore the Jail Cell environment, and since I had the dialogue engine figured out, it would allow me to implement outcome and reaction variations much easily. Where if I went with the decision to go with slideshow, it would require me to paint and have serviceable art panels to provide the same outcomes. Currently it still has a slide, but they're more of a placeholder for later actual outcome panels to suggest the outcome of both after their reactions. Currently it just provides different art panels with the portraits of each one with the background color of being different to differentiate the different endings. The illustrations are very simple and were made to fit the overall aesthetic, and explore artistically through semiotics of color the tone of those outcome, with the possibility of having different color Palettes: The first one being "The Terracotta / Rust / Dark Crimson + Teal / Cyan Palette" the Burnt Orange / Terracotta / Deep Blood-Red color aims to signal grief, heat, guilt, danger, blood, anger, or inescapable weight, with the contrasting Teal / Turquoise / Ice-Blue aiming to signal the cold reality of their sentence. The second one being "The Magenta / Violet + Acid Green Palette", the Magenta / Violet / Deep Plum colors aiming to explored the altered perception, surrealist 
 
 ## 7.2.6 The Dream Sequence
 
@@ -341,6 +414,9 @@ While modelling the game's systems using petri nets was extremely useful to map 
 **7.2.6 Dream Sequence**
 
 **7.16** (R) What does the Light Person say, what are the two dialogue options, and does either change anything afterwards? — *Open; the consequence part is answered at 4.20 (G05)*
+
+> What the light Person says is briefly addressed in chapter 5, I don't think it's appropriate to mention in this this chapter since it's always been part of the narrative, but it goes something like:
+>  "You wanted the truth, but as you can see, its nothing but pure darkness. We are just merely vessels for our minds and our senses to perceive something, an illusion, because it's so paradoxical to be existing here, that we try our hardest to be anywhere but here. Ironically you desire truth, but you still can't and refuse to comprehend it, even seeing it directly with your own eyes" and the player then has two options to either ask "Who are you ?" or "What is the meaning of all this" both will result in the same answer "I'm nothing, that yet exists, the deepest desire you can't and won't fulfill. All you can really do is wait, just like all of us, until you start perceiving something that you can actually comprehend and accept. It was nice talking to you, you'll be seeing me anytime you dare to look". 
 
 **7.17** (V) Taking the drug outside the Bathroom triggers Miller's angry sequence. — *↪ Answered: Ch8 Q30
 ## 7.3 Dialogue Narrative System
@@ -478,17 +554,30 @@ The Narrative system and how it works, its one component of the experience, bein
 
  **7.18 ★** (R) Why not Ink, Yarn Spinner or an asset-store dialogue system? Ch8 Q5 says "answered in chapter 7", but 7.3.1 discusses LLMs and branching trees, not those tools. — *⚠ Conflict: Ch8 Q5 vs 7.3.1; add one paragraph here*
  
+ > Ok, then maybe I need to make it explicit,  "Ink, Yarn Spinner or an asset-store dialogue system", these are tool that don't fit at all the kind of dialogue engine that I needed that would work with the Two Slot Epistemic System, with that in mind, check what I've written to see why, if could just name those options explicitly when explaining why not the branching tree option. With the explanation of the dialogue system hopefully being enough to explain why those tools woudn't work. Plus I don't have money, and I don't want to pay a license, If I'm able to build my own custom dialogue engine that fits the specific needs of the digital prototype, then I'm not going with those options. 
+ 
  **7.19 ★** (R) You reject an LLM at runtime but used AI assistance while authoring. How do you reconcile the two? — *◐ Partly: Ch8 Q22. Disclosure is canonical in Methodology (G07); 7.3.1 keeps only the runtime vs authoring distinction*
+
+> I'm only using AI assistance while authoring, because I'm not a skilled writer, I don't have money to buy one, and I'm able to speed up the process to have a serviceable dialogue to validate my thesis. The idea is that in the future I'm able to write those lines by myself, and that's also the reason why I reject LLMs at runtime, since when I'm using AI assistance to write dialogue lines, it's also my job to review the quality of the output and change whatever is necessary to fit my view, as with using LLM for dialogue, I would need to create constraints for the LLM to produce the outcomes that I wanted and still wouldn't guarentee that the output is consistent, plus it would also be a limiting solution, since a paid service is out of the question, and a weak local LLM would require a lot of work just to get it to work, and it could risk the results lagging when the player played. This way, I built a system that not only works for this project, but can be configured later for any desired changes related to dialogue. 
  
  **7.20** (L) Which Fernández-Vara work is the "static detective puzzles" critique from? — *Open*
+
+>Automated deduction comes primarily from two of Clara Fernández-Vara’s foundational DiGRA papers on detective and adventure game design:
+
+> 1. **Fernández-Vara, C. (2018).** *"Game Narrative through the Detective Lens."* In *Proceedings of DiGRA 2018*. Digital Games Research Association.
+> 2. **Fernández-Vara, C. (2013).** *"The Game's Afoot: Designing Sherlock Holmes."* In *DiGRA '13 – Proceedings of the 2013 DiGRA International Conference: DeFragging Game Studies*. Digital Games Research Association.
  
  **7.21** (R) Where did the Logic Chain idea come from (Ace Attorney "press", Danganronpa, Disco Elysium's thought cabinet, your own rehearsal logs)? — *◐ Partly: 7.3.1 credits rehearsal patterns*
+
+> The idea came from me, when I tried to think of a solution to the combinatorial explosion possible within the logic chains. I thought about this as a solution to that problem and also based on the design rehearsals, and how I could translate the player's theory building aspect into a dialogue system that could give appropriate answers based on the player intentions that didn't have, or provided a solution to the exact evidence friction of games like Ace Attorney,  Danganronpa or LA Noire. Since the player could always present an evidence that would be in logical range of a certain argument, and the game shouldn't punish an actual good deduction that didn't have the exact evidence, but the system should also be configurable enough to allow me to create different ways of configuration, since an exact match might be needed in certain contexts, while being able to add other options if needed to cover others lines of thinking that I might've missed. 
  
  **7.22** (R) The 7.3.2 blockquote notes: keep them as the plan, or remove them? — *↪ Answered: 8.1.3 author note ("can be removed from Chapter 7"); "Authoring a chain" covers them*
  
  **7.23** (R) "Related evidence" no longer works as planned. Keep Ch7 as the plan and record the change only in Ch8? — *↪ Answered: 8.1.3 "Departures from the Chapter 7 plan"*
  
  **7.24** (R) Which of the 7.3.2 trade-offs did the build actually realise? — *Open; canonical at Ch8 Q43*
+
+> These trade offs are based on the dialogue engine of the build, the dialogue system explained in this chapter, explains how the dialogue system works in the build, and linking it to the theoretical references. But it can be analyzed for chapter 9, since a lot of content is missing to validate the full potential of this dialogue system, as well as playtests sessions. 
 
  ---
 ## 7.4 Interface and Presentation Planning
@@ -548,6 +637,8 @@ Because Unity’s UI Toolkit follows a web-like logic similar to HTML and CSS, t
 
 **7.25** (R) Isometric 3D vs visual novel is argued in both 7.4.1 and 8.3.1. Which chapter keeps it? — *◆ Decision*
 
+> Maybe mention it here, since it's related to the planning process, but the explanation should cover the decision on why it was made, if it makes sense to also mention in chapter 8, some other aspect let me know. 
+
 **7.26** (R) How were the evidence cards designed? — *↪ Answered: Ch8 Q50; replaces the note in 7.4.4*
 
 **7.27** (R) Dragging as deliberate friction vs hotkeys in the build. — *↪ Answered: Ch8 Q45*
@@ -558,6 +649,8 @@ Because Unity’s UI Toolkit follows a web-like logic similar to HTML and CSS, t
 
 **7.30** (R) What tool did you use for the web prototype, and what didn't carry over to UI Toolkit? — *◐ Partly: Ch8 Q66 (what didn't carry over); tool not named
 
+> There's no tool, the Web prototype, is a simplified version of the UI, done in html, css, javascript since I didn't have that much experience with the Unity's UI Toolkit at first, and this allowed me to make the conversion from one to the other, only having to fix some things to match the UI limitations of the UI toolkit. 
+
 ## 7.5 Summary
 
 This subchapter has described the base architecture of the digital prototype: a Petri net-inspired state machine adaptation focused on videogame logic, converted into a state-machine reference for authoring, debugging, and documentation. The architecture connects evidence, dialogue, space, time, and narrative consequence through a shared flag space, allowing each system to operate independently while remaining coordinated with the others. It functioned as the base architectural structure of the prototype rather than as an exhaustive specification, and was continually reconciled with the implementation as the prototype evolved. It provides the operational foundation for the narrative and dialogue systems described in 7.1 and 7.2. The following subchapter describes how this architecture was implemented in the digital prototype, including the evidence system, dialogue UI, countdown management, and ending resolution.
@@ -565,3 +658,5 @@ This subchapter has described the base architecture of the digital prototype: a 
 **7.5 Summary**
 
 **7.31** (R) The summary says "this subchapter" and cites 7.1 and 7.2 as the dialogue systems. Rewrite it to summarise the whole chapter. — *Open*
+
+> Yes, this needs to be rewritten to summarize this whole chapter, and should be double checked to see if this chapter covers and says everything that is needed. 
