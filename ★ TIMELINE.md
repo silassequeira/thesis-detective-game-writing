@@ -76,10 +76,6 @@ Fired Ending (`☛`) = 3 (avg duration = 4h 23m) *Getting "fired" only happened 
 
 Early failure vs. late completion: All Fired (☛) outcomes occurred in the opening stretch (Feb 21–24), and both Incomplete (✗) runs happened mid-way (Feb 27–28). From March 2 onward, 100% of sessions were completed without anyone getting fired.
 
-Session length & outliers: Standard sessions lasted roughly 2.3 to 5.8 hours, with two extreme outliers: S06 (16 hours, 12:00 PM – 4:00 AM) and S08 (split across March 12 and March 16 for ~21.8 total hours).
-
-
-
 ---
 #### Thematic Analysis Phase
 
@@ -130,7 +126,7 @@ Web System UI -  **May ‎20** to ‎**May ‎23**
 
 (August – September 2026) - *Focus: Building reactive music/SFX systems, adding dynamic narrative suppression rules, and expanding evidence reports. Reactive Music Cues, SFX & Footstep Audio; Ending Sprites, Dialogue Overrides & Bookmark Resumes; Narrative Suppression Manager & Mirror Lake Case Files*
 
-Early Playtesting Phase -  **September ‎27** to **October 25**
+Early Playtesting Phase -  **September ‎27** to **October 06**
 
 > ET-01 - **September ‎27** (Time: 4:40 PM – 6:00 PM) 𖠋 ☊
 > ET-02 - **‎October ‎1** (Time: 3:16 PM – 5:20 PM) ☛ 𐀪
@@ -140,4 +136,17 @@ Early Playtesting Phase -  **September ‎27** to **October 25**
 
 (October 2026) - *Focus: Expanded suspect patience mechanics with warning sequences and forced confrontation states., Patience Depletion, Evidence Requests & Combination Matrix*
 
-##### Phase 4: Playtesting and Final Touches Phase (October 25 to ---)
+##### Phase 4: Playtesting and Final Touches Phase (October 25 to November 18)
+
+First Playtesting Phase -  **October 22** to **October 28**
+
+> PT-01 - October ‎26 (Time: 5:20 PM – 7:50 PM)
+> PT-02 - October 23 (Time: 3:28 PM – 6:11 PM); October 26 (Time: 4:26 PM – 6:28 PM); October 27 (Time: 4:10 PM – 5:30 PM)
+> PT-03 - October 27 (Time: 9:37 PM – 11:07 PM)
+> PT-04 - October 28 (Time: 3:09 PM – 6:24 PM)
+> PT-05 - October 28 (Time: 6:35 PM – 9:00 PM)
+
+Second Playtesting Phase - **November 17** to **November 18**
+
+> PT-06 - November 17 (Time: 10:27 PM – 3:29 AM)
+> PT-07 - November 18 (Time: 2:55 PM – 7:22 PM)
