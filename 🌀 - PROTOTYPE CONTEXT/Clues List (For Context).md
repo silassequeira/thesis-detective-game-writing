@@ -1,6 +1,6 @@
 ****
 
-> Context: The suffix "R" for example "E15R"" refers to the report
+[Context: The suffix "R" for example "E15R"" refers to the report, just in case it wasn't clear.]
 
 REPORTS:
 IR- Incident Report
@@ -62,12 +62,13 @@ LDN- Locked Door Note
 KEYS- Keys to Open the Locked Door
 MAP - Map of Crime Scene Alley Location (Photo Print)
 CONF_TAPE- Confession Tape of Kae confessing to having committed the crime
-CASE-19 - Mirror Lake Case Folder n: 456-19-872
+
+
 
 
 ---
 
-STARTER FILES:
+STARTER_FILES:
 
 REPORTS:
 ARE- Elara Vance Arrest Report
@@ -140,10 +141,7 @@ E19R- Kae initial statement
 E22R- Victim Background Profile
 E23R- Elara Employment Verification Report
 
----
-
 MILLER EVIDENCE REQUESTS: 
-
 F1 – Crime Report in Area
 L1- Marco Rico Statement Form
 N1- Drug Official Medical Document
@@ -152,44 +150,3 @@ E7R- Ballistics Timing Window
 KEYS- Keys to Open the Locked Door
 MAP - Map of Crime Scene Alley Location (Photo Print)
 E20R- Toxicology Report (Arthur)
-E14R - Anonymous Tip at the Crime Scene
-
----
-
-EVIDENCE THE PLAYER CAN OBTAIN THROUGH OTHER MEANS: 
-
-LDN- Locked Door Note ( Writing Note when Interacting with Locked Door)
-F1 – Crime Report in Area (Time and Flag based)
-CONF_TAPE- Confession Tape of Kae confessing to having committed the crime
-
----
-
-LOCKED ROOM EVIDENCE LIST:
-
-E1R- The Handgun (9mm Revolver)
-E2R- Single Spent Bullet
-E3R- Dark Hoodie
-E4R- Elara’s Barefoot Condition
-E4-TRACE- Mud traces analysis
-E5R- Toxicology Report (Elara)
-E6R- Toxicology Report (Kae)
-E7R- Ballistics Timing Window
-E8-A - 911 Call Transcript
-E9R- Arthur Penhaligon’s Police Complaint
-E10R- Surveillance Gap Report
-E11R- Kae’s Prior Criminal Record
-E12R- Kaelen Medical intake
-E13R- Psychiatric Medication
-E15R- Moon drug vials
-E16R- Corpus Delicti (Autopsy Report)
-E17R- Victim’s Wallet Intact
-E18R- Photo of the murder scene
-E19R- Kae initial statement
-E21R- Footprints Near Crime Scene
-E22R- Victim Background Profile
-E23R- Elara Employment Verification Report
-
-E4-C- Elara's Feet Condition (Photo Print)
-E10-B- Video Surveillance Image GC-AL-01 (Photo Print)
-MAP - Map of Crime Scene Alley Location (Photo Print)
-CASE-19 - Mirror Lake Case Folder n: 456-19-872

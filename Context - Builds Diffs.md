@@ -1,4 +1,10 @@
-## Early Playtesting Phase -  **September ‎27** to **October 25**
+
+> What were the changes in the prototype made based on the feedback from playtesting in each phase.  
+## Early Playtesting Phase - Diffs from September ‎27 to October 22
+
+> ET - Build 1.5 to ET - Build 1.6
+
+These were the changes that were made before the start of the first phase, based on the feedback from the Early Playtesting Phase: 
 
 1. Case Content, Evidence & World Interactions
 
@@ -45,7 +51,11 @@
 
 
 
-## First Playtesting Phase -  **October 22** to **October 28**
+## First Playtesting Phase - Diffs from October 22 to November 17
+
+> PT - Build 1.7 to PT - Build 2.0
+
+These were the changes that were made before the start of the second phase, based on the feedback from the First Playtesting Phase: 
 
 1. Dialogue Hierarchy, Character Strength & Logic Chain Mechanics
 
@@ -106,4 +116,6 @@
 
 ---
 
-## Second Playtesting Phase - **November 17** to -- (I still want to do more playtests)
+## Second Playtesting Phase - Diffs from **November 17** to **November 18**
+
+> This was the last phase of playtesting, where the playtesters from this phase experienced the last design changes iteration mentioned in the previous phase, meaning that it was the most stable most polished phase of the prototype. 

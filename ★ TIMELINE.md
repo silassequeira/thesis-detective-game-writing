@@ -127,26 +127,30 @@ Web System UI -  **May ‎20** to ‎**May ‎23**
 (August – September 2026) - *Focus: Building reactive music/SFX systems, adding dynamic narrative suppression rules, and expanding evidence reports. Reactive Music Cues, SFX & Footstep Audio; Ending Sprites, Dialogue Overrides & Bookmark Resumes; Narrative Suppression Manager & Mirror Lake Case Files*
 
 Early Playtesting Phase -  **September ‎27** to **October 06**
+> ET - Build 1.5 to ET - Build 1.6
 
 > ET-01 - **September ‎27** (Time: 4:40 PM – 6:00 PM) 𖠋 ☊
 > ET-02 - **‎October ‎1** (Time: 3:16 PM – 5:20 PM) ☛ 𐀪
 > ET-03 - **October ‎6** (Time: 6:03 PM – ‏‎7:40 PM) 𖠋 ☊
 
-*(Note: Everyone in this phase triggered the Angry Miller Sequence due to the patience system not being optimized)*
+*(Note: ET-02 and ET-03 in this phase triggered the Angry Miller Sequence due to the patience system not being optimized)*
 
 (October 2026) - *Focus: Expanded suspect patience mechanics with warning sequences and forced confrontation states., Patience Depletion, Evidence Requests & Combination Matrix*
 
 ##### Phase 4: Playtesting and Final Touches Phase (October 25 to November 18)
 
 First Playtesting Phase -  **October 22** to **October 28**
+> PT - Build 1.7 to PT - Build 2.0
 
-> PT-01 - October ‎26 (Time: 5:20 PM – 7:50 PM)
-> PT-02 - October 23 (Time: 3:28 PM – 6:11 PM); October 26 (Time: 4:26 PM – 6:28 PM); October 27 (Time: 4:10 PM – 5:30 PM)
-> PT-03 - October 27 (Time: 9:37 PM – 11:07 PM)
-> PT-04 - October 28 (Time: 3:09 PM – 6:24 PM)
-> PT-05 - October 28 (Time: 6:35 PM – 9:00 PM)
+> PT-01 - October ‎22 (Time: 5:20 PM – 7:50 PM) 𐀪 𖨆𖨆
+> PT-02 - October 23 (Time: 3:28 PM – 6:11 PM); October 26 (Time: 4:26 PM – 6:28 PM); October 27 (Time: 4:10 PM – 5:30 PM) 𖠋 𖨆𖨆 ☊
+> PT-03 - October 27 (Time: 9:37 PM – 11:07 PM) 𖠋 ☊
+> PT-04 - October 28 (Time: 3:09 PM – 6:24 PM) 𐀪 𖨆𖨆
+> PT-05 - October 28 (Time: 6:35 PM – 9:50 PM) 𐀪 𝐅
 
 Second Playtesting Phase - **November 17** to **November 18**
+PT - Build 2.6 to PT - Build 2.7
 
-> PT-06 - November 17 (Time: 10:27 PM – 3:29 AM)
-> PT-07 - November 18 (Time: 2:55 PM – 7:22 PM)
+> PT-06 - November 17 (Time: 10:27 PM – 3:29 AM) ☛ 𐀪 𖨆𖨆
+> PT-07 - November 18 (Time: 2:55 PM – 7:22 PM) 𐀪 𝐅
+> PT-08 - November 18 (Time: 11:00 PM – 12:20 Midnight) ☛✗
