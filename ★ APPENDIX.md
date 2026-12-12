@@ -1,6 +1,6 @@
-# Chapter 8 Appendix Section
+## Chapter 8 Appendix Section
 
-## Appendix X: Implementation Reference
+### Appendix X: Implementation Reference
 
 *[Author note: assign the final appendix letter and update every "Appendix X.n" reference in Sections 8.1 and 8.2.]*
 
@@ -492,10 +492,8 @@ Dream return (`SceneReturnHandler`, `DreamSessionData.ReturnRoom`): Bathroom set
 | Zoom suppressed when | `UIPanelTracker.IsAnyUIPanelOpen` or player locked |
 | Interaction framing | `ZoomInForInteraction`: 15 % shift toward `_interactionFocus`; 65 % of default size (≈ 3.25); never zooms out (`Mathf.Min(_preInteractionSize, wanted)`) |
 
-# Chapter 9 Appendix Section 
-
-
-## Appendix X (draft): Unauthored pairs recorded in the observation notes
+## Chapter 9 Appendix Section 
+### Appendix X (draft): Unauthored pairs recorded in the observation notes
 
 _Pairs tagged COMBINATION in the notes: a pair a participant presented, or wanted to present, to express a reasonable intention that the build did not recognize. Grouped by theme. "Recorded in phase 2" marks whether the pair, or the same intention, was tagged again in PT-06 to PT-08. Per the author's records, a first-phase pair that does not recur in the second phase was addressed by the interactions and chains added for Build 2.7._
 
@@ -536,7 +534,7 @@ _Pairs tagged COMBINATION in the notes: a pair a participant presented, or wante
 
 ---
 
-## Draft notes: to confirm before the next version
+### Draft notes: to confirm before the next version (NOT ACTUALLY PART OF THE APPENDIX SECTION)
 
 _Not thesis text. Delete once resolved._
 

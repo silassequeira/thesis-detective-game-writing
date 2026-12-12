@@ -1,0 +1,133 @@
+<!-- Scene context dump. Simple fields (number/bool/string/enum/vector/mask) that are NOT listed equal the
+component's default (field initializer / Reset, as when freshly added) - Diff/Signal modes. References and non-empty
+arrays are always listed. Unwired (null) refs are summarized at the end, not inline. [...] = omitted on purpose. -->
+_Mode: SignalOnly | walked: 13 | collapsed: 520 | custom scripts: 15 | missing scripts: 0 | unexpected nulls: 5 | expected nulls: 2 | referenced assets: 2_
+
+# SCENE: Ending_Sequence   (Assets/Scenes/Ending_Sequence.unity)
+
+- **WorldObjectInteractionManager**  tag:GameController
+  - **WorldObjectInteractionManager** (Assets/Scripts/WorldObjects/WorldObjectInteractionManager.cs)
+    - `Interact Key` = E
+- **EndingSceneManager**  tag:GameController
+  - **EndingSceneBootstrap** (Assets/Scripts/Narrative/EndingSequence/EndingSceneBootstrap.cs)
+    - `Player Spawn Point` = Transform @ PlayerSpawnPoint
+    - `Reaction Controller` = EndingReactionController @ EndingSceneManager
+  - **EndingReactionController** (Assets/Scripts/Narrative/EndingSequence/EndingReactionController.cs)
+    - `Elara Interactor` = WorldObjectInteractor @ MainArchitecture/Doors/Door_Elara
+    - `Kae Interactor` = WorldObjectInteractor @ MainArchitecture/Doors/Door_Kae
+    - `Proceed Trigger Object` = GO EndingOutcomeController
+    - `Elara Cell Data` = **WorldObject_Elara_Ending** `Assets/Data/WorldObjectData/WorldObject_Elara_Ending.asset`
+    - `Kae Cell Data` = **WorldObject_Kae_Ending** `Assets/Data/WorldObjectData/WorldObject_Kae_Ending.asset`
+- **EndingOutcomeController**
+  - **EndingOutcomeController** (Assets/Scripts/Narrative/EndingSequence/EndingOutcomeController.cs)
+    - `Proceed Key` = E
+    - `Alpha Joints Renderer` = SkinnedMeshRenderer @ NavySuitChar_Mixamo (1)/NavySuitChar_Body
+    - `Alpha Surface Renderer` = SkinnedMeshRenderer @ NavySuitChar_Mixamo (1)/NavySuitChar_Body
+    - `Credits Lines` [6]
+      - [0] "FILLER CREDITS SEQUENCE"
+      - [1] "Executive & Studio Leadership Pixel Forge Interactive"
+      - [2] "Executive Producer: Alex Mercer"
+      - [3] "Studio Head: Sarah Chen"
+      - [4] "Game Director: Marcus Vance"
+      - [5] "AETHER ENGINE is a registered trademark of Pixel Forge Interactive Inc. Powered ..."
+    - `Credits Background Sprite` = **ENDING CREDITS SPRITE** `Assets/Art/Images/ENDING SPRITES/ENDING CREDITS SPRITE.png`
+    - `Main Menu Scene Name` = "MainMenu"
+- **DialogueUI**  tag:GameController  layer:UI
+  - UIDocument: Panel Settings=ScalePanelSettings; Source Asset=DialoguePanel
+  - **DialogueUI** (Assets/Scripts/UI/DialogueUI.cs)
+- **SaveIndicatorUI**  layer:UI
+  - UIDocument: Panel Settings=PanelSettings; Source Asset=SaveIndicator; Sorting Order=30
+  - **SaveIndicatorController** (Assets/Scripts/UI/SaveIndicatorController.cs)
+- **ScreenFader**  tag:GameController
+  - UIDocument [DISABLED]: Panel Settings=PanelSettings; Source Asset=Fader; Sorting Order=99
+  - **ScreenFader** (Assets/Scripts/UI/ScreenFader.cs)  [DISABLED]
+    - `Ui Document` = UIDocument @ ScreenFader
+- MainArchitecture
+  - NavMeshSurface: Collect Objects=Children; Layer Mask=Default; Use Geometry=PhysicsColliders; Nav Mesh Data=NavMesh-MainArchitecture
+  - Doors
+    - **Door_Elara**
+      - **WorldObjectInteractor** (Assets/Scripts/WorldObjects/WorldObjectInteractor.cs)
+        - `Proximity Radius` = 3
+        - `Disable When Exhausted` = false
+        - `Disable Flag` = ""
+    - **Door_Kae**
+      - **WorldObjectInteractor**
+        - `Proximity Radius` = 3
+        - `Disable When Exhausted` = false
+        - `Disable Flag` = ""
+    - JailWall x2 _(inert; 2 objs)_
+  - Walls _(inert; 14 objs)_
+  - Floors _(inert; 6 objs)_
+  - DarkenedWalls _(inert; 5 objs)_
+- **NavySuitChar_Mixamo (1)**
+  - NavMeshAgent: Radius=0.24; Speed=1.4; Acceleration=3; Angular Speed=60; Height=1.6
+  - **NPCLocomotionDriver** (Assets/Scripts/Animation/NPCLocomotionDriver.cs)
+    - `Rotation Speed` = 4
+    - `Turn Trigger Threshold` = 4
+    - `Walk Anim Speed` = 0.5
+  - **NPCApproachPlayer** (Assets/Scripts/Core/NPCApproachPlayer.cs)
+    - `Trigger Flag` = "FLAG_MILLER_OUTCOME_APPROACH_STARTED"
+    - `Completion Flag` = "FLAG_MILLER_OUTCOME_ARRIVED"
+    - `On Arrival Set Flag` = "FLAG_MILLER_OUTCOME_ARRIVED"
+  - **FootstepAudio** (Assets/Scripts/Audio/FootstepAudio.cs)
+    - `Walk Clips` [4]: `Assets/Sound/SFX/Footsteps/` -> step_00, step_01, step_02, step_03
+    - `Base Volume` = 0.03
+    - `Volume Range` = (0.85,1)
+    - `Sfx Mixer Group` = **SFX** `Assets/MasterMixer.mixer`
+    - `Spatial` = true
+  - mixamorig:Hips _(inert; 25 objs)_
+  - NavySuitChar_Body _(inert; 1 objs)_
+- **Detective_Model_Mixamo**  tag:Player
+  - CharacterController: Height=1.8; Radius=0.2; Center=(0,1,0)
+  - **PlayerController** (Assets/Scripts/Core/PlayerController.cs)
+    - `Move Speed` = 2.5
+    - `Run Speed` = 4
+    - `Rotation Speed` = 8
+    - `Speed Smooth Time` = 0.15
+    - `Turn Trigger Threshold` = 12
+  - **FootstepAudio**
+    - `Walk Clips` [4]: `Assets/Sound/SFX/Footsteps/` -> step_00, step_01, step_02, step_03
+    - `Run Clips` [4]: `Assets/Sound/SFX/Footsteps/` -> step_00, step_01, step_02, step_03
+    - `Base Volume` = 0.03
+    - `Volume Range` = (0.85,1)
+    - `Sfx Mixer Group` = **SFX** `Assets/MasterMixer.mixer`
+    - `Spatial` = true
+  - Detective_Body _(inert; 1 objs)_
+  - Detective_Glasses _(inert; 1 objs)_
+- **Main Camera**  tag:MainCamera
+  - **IsometricCamera** (Assets/Scripts/Core/IsometricCamera.cs)
+    - `Follow Target` = Transform @ Detective_Model_Mixamo
+    - `Position Offset` = (-20,20,0)
+- Props _(inert; 30 objs)_
+- Ch18_nonPBR x2 _(inert; 134 objs)_
+- SkeletonChar_Mixamo _(inert; 28 objs)_
+- Blueprint_Floor _(inert; 1 objs)_
+- PlayerSpawnPoint _(inert; 1 objs)_
+- Light_CR x5 _(inert; 5 objs)_
+- DarkRoof_OR _(inert; 1 objs)_
+- Audio_Source_Ambience _(inert; 1 objs)_
+- Audio_Source_Crying_SFX _(inert; 1 objs)_
+- Directional Light [INACTIVE] _(inert; 1 objs)_
+- Light Probe Group x4 _(inert; 4 objs)_
+- paperstack x2 _(inert; 2 objs)_
+- documentsfolder _(inert; 1 objs)_
+- coffeecup _(inert; 1 objs)_
+- carboardbox x2 _(inert; 6 objs)_
+- Elara_Crying [INACTIVE] _(inert; 68 objs)_
+- Kaelen_Seated x2 [INACTIVE] _(inert; 136 objs)_
+- WindbreakerChar_Mixamo _(inert; 44 objs)_
+
+---
+# APPENDIX: Referenced assets (digest, read the asset for full content)
+
+## WorldObjectData x2
+- **WorldObject_Elara_Ending**: Object ID="ELARA_CELL_ENDING"; Display Name="Elara’s Cell"; Required Flag=""
+- **WorldObject_Kae_Ending**: Object ID="KAE_CELL_ENDING"; Display Name="Kae’s Cell"; Required Flag=""
+
+---
+# UNWIRED REFS (null, not marked as expected)
+- `DialogueUI.Evaluator` x1 @ DialogueUI
+- `DialogueUI.Retriever` x1 @ DialogueUI
+- `NPCApproachPlayer.Free Roam HUD` x1 @ NavySuitChar_Mixamo (1)
+- `WorldObjectInteractor.Object Data` x2 @ MainArchitecture/Doors/Door_Elara, MainArchitecture/Doors/Door_Kae
+- _2 more nulls on fields in ExpectedNullFields (ignored)_
