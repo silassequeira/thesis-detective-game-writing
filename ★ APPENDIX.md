@@ -1,14 +1,122 @@
-## Chapter 8 Appendix Section
+# ★ APPENDIX (working file)
 
-### Appendix X: Implementation Reference
+*[Working notes, not thesis text: this header, the legend and the register below are for organizing the appendices. Delete them before submission and keep only the appendix sections themselves.]*
 
-*[Author note: assign the final appendix letter and update every "Appendix X.n" reference in Sections 8.1 and 8.2.]*
+## How this file is organized
 
-This appendix collects the class names, asset identifiers, tuning values, key bindings, and visual specifications referred to in Sections 8.1 and 8.2. All values describe the build evaluated in Chapter 9. Where a scene-configured value differs from the code default, the scene value is the one used in play.
+The appendices are grouped by research stage, in the same order as the chapters, rather than one appendix per reference. Each group is one lettered appendix with numbered parts (B.1, B.2…). This keeps the number of letters small, lets several references in the text point to one appendix, and means a new appendix from Chapters 1–3 or 10 can be slotted in without reshuffling everything.
+
+**Letters are provisional.** The chapters still say "Appendix X". The register below records which letter each reference will get, so the final pass is a lookup. If Chapter 3 adds an appendix (for example a consent script), it would come first and every letter shifts by one.
+
+**Status legend:** ✅ written · ◐ partly written · ☐ to add
+
+## Register
+
+| Appendix | Title | Referenced in | Status | Source material in the repo |
+| --- | --- | --- | --- | --- |
+| A | Original Design Proposal | 5.2.1; 6.4.3 (bluffing, bribing, threatening) | ☐ | The January 2026 proposal delivery (not in this repo) |
+| B.1 | Evidence index: identifiers, titles, how each item is obtained | 5.2.2 (×2); 6.2.2; 6.2.3 (identifiers, request pairings, reports) | ☐ | `🌀 - GENERAL CONTEXT REFERENCE MD/Context - Evidence IDs.md` |
+| B.2 | The evidence corpus (every report reproduced) | 5.2.2; 6.2.2 | ☐ | `🌀 - GENERAL CONTEXT REFERENCE MD/Context - All PDF Reports.md` |
+| C.1 | Rehearsal tutorial sheet | 6.1 | ☐ | — |
+| C.2 | Rehearsal evaluation questionnaire | 6.1; 6.4.1 | ☐ | `6 - Early Design Rehearsals/CONTEXT/Context - Lo-Fi Evaluation Form - Google Forms.pdf` |
+| C.3 | Rehearsal questionnaire responses (anonymized) | 6.4.2; 6.4.3 (×4); 6.4.4 (×3); 6.4.5; 6.4.6; 6.4.7 (×2) | ☐ | `6 - Early Design Rehearsals/CONTEXT/Context - Lo-Fi Evaluation Form (respostas).xlsx` |
+| C.4 | Rehearsal codebook | 6.4.1 | ☐ | `6 - Early Design Rehearsals/CONTEXT/Context - Thematic Analysis Tests.xlsx` |
+| D | Evidence corpus revisions (corrections between sessions; full revision before the digital prototype) | 6.3; 7.1.1 | ☐ | — |
+| E.1 | Full Petri net | 7.2.2 (Figure caption) | ☐ | `7 - Narrative System Design/CONTEXT/Context - Petri Net Full Modelling the Main System/Modelling the Main System_FULL.drawio` |
+| E.2 | State-machine reference | 7.2.3 | ☐ | `7 - Narrative System Design/CONTEXT/Context - state_machine_reference.md` |
+| E.3 | Planned ending reaction and outcome tables | 7.2.5 | ☐ | The Petri net (E.1) |
+| F | Implementation reference (Build 2.7) | Chapter 8 intro; 8.1.2; 8.1.6; 8.3.1; 8.3.3; 8.4; 8.4.8 | ◐ | Written below (F.1–F.11); gaps noted in each part |
+| G.1 | Contents of the printed case folder | 9.1.2 | ☐ | — |
+| G.2 | Playtest questionnaire | 9.1.2; 9.1.4 | ☐ | `9 - Playtesting/CONTEXT/Forms/` |
+| G.3 | Questionnaire mapping to the lenses and the Player Experience Inventory | 9.1.4; 9.1.6 | ☐ | Table in 9.1.6 is the summary |
+| G.4 | Observation labels | 9.1.4 | ☐ | `9 - Playtesting/CONTEXT/Observations/Context - Observation Labels.md` |
+| G.5 | Build changes by phase | 9.1.1; 9.2.1; 9.2.2 | ☐ | `8 - Digital Prototyping/CONTEXT/Context - Builds Diffs September 27 to November 17.md` |
+| G.6 | Unauthored pairs recorded in the observation notes | 9.2.2; 9.5; 9.6.1 (×2); 9.11 (×2) | ◐ | Written below (draft) |
+
+**Specific references to resolve in the final pass**
+
+- 8.1.2, Table caption "full rule list in Appendix X" → F.4. F.4 currently has examples only, not the full rule list.
+- 8.1.6, "Appendix X lists every delayed item" → F.5. F.5 has no list of delayed items yet.
+- 8.3.1, "values in Appendix X" → F.9. 8.3.3, "key bindings in Appendix X" → F.8.
+- 8.4, "Scene and object names are listed in Appendix X" → F.11. 8.4.8, "flag-driven animations" → F.3 (only Elara's two postures are listed).
+- 9.11, "a bug hid a valid option (PT-04; Appendix X)" → G.6, row "Accusation, step 1".
+
+**Possible additions (no reference in the text yet)**
+
+- A consent script or information sheet, if Chapter 3 describes consent in detail.
+- Sample excerpts of the playtest logs (`9 - Playtesting/CONTEXT/Logs/`), to show what the logger records (8.1.8, 9.1.4).
 
 ---
 
-### X.1 Scenes and Manager Layout
+## Appendix A: Original Design Proposal
+
+*[Author note: to add. Referenced in 5.2.1 ("The original proposal is documented in Appendix X") and 6.4.3 (the original proposal allowed bluffing, bribing and threatening). Suggested content: summary of the small-town missing-person proposal, its systems, and its concept art.]*
+
+---
+
+## Appendix B: Evidence Corpus
+
+### B.1 Evidence Index
+
+*[Author note: to add. Referenced in 5.2.2 and 6.2.3 ("lists every evidence identifier, request pairing, and report"). Suggested columns: ID · title · type (report, photograph, physical item, tape) · how obtained (starter folder, terminal tape + item, Miller, slip event, Thorne's archive) · processing delay. A single table here could serve both Chapters 5 and 6, and F.5 could point to it for delays.]*
+
+### B.2 The Reports
+
+*[Author note: to add. Referenced in 5.2.2 ("the complete corpus, including every report, is reproduced in Appendix X") and 6.2.2. Decide with your advisors whether to reproduce the final (Build 2.7) version only, or also mark which reports changed after the rehearsals.]*
+
+---
+
+## Appendix C: Design Rehearsal Materials
+
+### C.1 Tutorial Sheet
+
+*[Author note: to add. Referenced in 6.1: the sheet used from S03 onward.]*
+
+### C.2 Evaluation Questionnaire
+
+*[Author note: to add. Referenced in 6.1 and 6.4.1. Note for the text: this questionnaire differs from the playtest questionnaire (G.2).]*
+
+### C.3 Questionnaire Responses
+
+*[Author note: to add. Every quotation in 6.4.2–6.4.7 cites "(Appendix X)". Consider giving each response an ID (R01–R10) so each quote can cite C.3 with the response ID.]*
+
+### C.4 Codebook
+
+*[Author note: to add. Referenced in 6.4.1 ("Appendix X contains the complete codebook").]*
+
+---
+
+## Appendix D: Evidence Corpus Revisions
+
+*[Author note: to add. Referenced in 6.3 (corrections made between sessions) and 7.1.1 (the revision that separated intended ambiguity from unintended inconsistency). Suggested structure: D.1 corrections between sessions, with the session where each error was found; D.2 the full revision before the digital prototype; D.3 documents added (seven in February; six for the digital prototype, as listed in 7.1.1).]*
+
+---
+
+## Appendix E: Planning Documents
+
+### E.1 Full Petri Net
+
+*[Author note: to add. Referenced in the caption of the final Petri net figure in 7.2.2. Likely needs to be split across pages or given as a link to a high-resolution file.]*
+
+### E.2 State-Machine Reference
+
+*[Author note: to add. Referenced in 7.2.3. Decide whether to include all six sections or a representative excerpt.]*
+
+### E.3 Planned Ending Tables
+
+*[Author note: to add. Referenced in 7.2.5 ("The full reaction and outcome tables are given in Appendix X").]*
+
+---
+
+## Appendix F: Implementation Reference
+
+This appendix collects the class names, asset identifiers, tuning values, key bindings, and visual specifications referred to in Chapter 8. All values describe the build evaluated in Chapter 9 (Build 2.7). Where a scene-configured value differs from the code default, the scene value is the one used in play.
+
+*[Author note: gaps to fill. F.3 lists only Elara's two flag-driven postures; add any others (8.4.8). F.4 has examples, not the full two-slot rule list that the caption of the 8.1.2 table promises. F.5 needs the list of delayed items with their delays (8.1.6), or a pointer to B.1.]*
+
+---
+
+### F.1 Scenes and Manager Layout
 
 | Scene | Role |
 | :--- | :--- |
@@ -25,7 +133,7 @@ This appendix collects the class names, asset identifiers, tuning values, key bi
 
 ---
 
-### X.2 Script and Asset Index
+### F.2 Script and Asset Index
 
 #### Data asset types (`ScriptableObject`)
 
@@ -110,11 +218,11 @@ This appendix collects the class names, asset identifiers, tuning values, key bi
 
 #### Editor tooling
 
-`LogicChainGraphWindow` (with `DialogueNodeView` and `EvidenceNodeView`), `LogicChainDataEditor`, `DetectiveQuestionDrawer`. Extractors: see X.10.
+`LogicChainGraphWindow` (with `DialogueNodeView` and `EvidenceNodeView`), `LogicChainDataEditor`, `DetectiveQuestionDrawer`. Extractors: see F.10.
 
 ---
 
-### X.3 Named Flags, Events, and Assets
+### F.3 Named Flags, Events, and Assets
 
 #### Evidence IDs referred to in Chapter 8
 
@@ -170,7 +278,7 @@ Access tapes (tagged `"tape"`): `FL` (Forensics Laboratory), `EC`, `MU`, `CSU` *
 #### Dialogue identifiers used as examples
 
 - `KAE_E1R` (single-item gun-ownership question); `KAE_E1R_E2R` (paired question)
-- Worked trace (Section 8.1.4): `REQUEST_MILLER_E4-TRACE` → slip event `E4-TRACE_ACQUIRED` → `FLAG_E4-TRACE_ACQUIRED` → `KAE_E4-TRACE` or paired `KAE_E4-TRACE_E4R` → slip event `SHOWN_E4-TRACE_KAE` → `FLAG_ELARA_BAREFOOT_1`
+- Worked trace (Section 8.1.5): `REQUEST_MILLER_E4-TRACE` → slip event `E4-TRACE_ACQUIRED` → `FLAG_E4-TRACE_ACQUIRED` → `KAE_E4-TRACE` or paired `KAE_E4-TRACE_E4R` → slip event `SHOWN_E4-TRACE_KAE` → `FLAG_ELARA_BAREFOOT_1`
 
 #### World actions and terminal rules
 
@@ -205,7 +313,7 @@ Drafted but unwired robbery-conviction assets: `KAE_REACTION_ENDING_KAE_MURDER_R
 
 ---
 
-### X.4 Two-Slot Examples with Identifiers
+### F.4 Two-Slot Examples with Identifiers
 
 | Slot A | Slot B | Active System Context | What Surfaces |
 | :--- | :--- | :--- | :--- |
@@ -219,7 +327,7 @@ Drafted but unwired robbery-conviction assets: `KAE_REACTION_ENDING_KAE_MURDER_R
 
 ---
 
-### X.5 Tuning Values
+### F.5 Tuning Values
 
 | System | Parameter | Value |
 | :--- | :--- | :--- |
@@ -249,7 +357,7 @@ Drafted but unwired robbery-conviction assets: `KAE_REACTION_ENDING_KAE_MURDER_R
 
 ---
 
-### X.6 Audio Content
+### F.6 Audio Content
 
 #### Sound-effect rules (`SFXDatabase`)
 
@@ -279,7 +387,7 @@ Universal slip-event variants (`universalSlipEventVariants`): 3. Rule fields: la
 
 ---
 
-### X.7 UI Sorting Order and Escape Handling (`GeometryAttempt`)
+### F.7 UI Sorting Order and Escape Handling (`GeometryAttempt`)
 
 | Sorting Order | UI Document(s) | Escape Behaviour |
 | :---: | :--- | :--- |
@@ -294,7 +402,7 @@ Universal slip-event variants (`universalSlipEventVariants`): 3. Rule fields: la
 
 ---
 
-### X.8 Key Bindings
+### F.8 Key Bindings
 
 *[Author note: bindings are scene-configured; confirm against the final scene values before submission.]*
 
@@ -330,7 +438,7 @@ Universal slip-event variants (`universalSlipEventVariants`): 3. Rule fields: la
 
 ---
 
-### X.9 Visual Specification
+### F.9 Visual Specification
 
 #### Dialogue panel layout
 
@@ -399,13 +507,15 @@ Palette values are inlined across twelve panel `.uss` files.
 
 `ScalePanelSettings` is shared by `ArchiveUI`, `DialogueUI`, `FreeRoamUI`, and `ComputerTerminalUI`, rescaled by `SettingsPanelController.ApplyTargetedUIScaling()`. `InventoryPanel`, `InspectMode`, and `ReadMode` use fixed `PanelSettings`; the `Scalable UI Documents` list in `MainMenu` is empty.
 
-#### UXML element names referred to in Section 8.2
+#### UXML element names
+
+*[Author note: Chapter 8 no longer names these elements in the text. Keep this list only if you want it as technical reference; otherwise cut it.]*
 
 `quick-menu`, `qm-grid`, `qm-tab-starter`, `qm-tab-inventory`, `slot-drop-A`, `slot-drop-B`, `drag-ghost`, `.slot-drag-over`, `.mode-confrontation`, `tapes-grid`, `.tape-card`, `evidence-grid`, `variant-slots`, `variant-folder`, `.shortcut-item--dimmed`, `note-container` (`NoteTexture`), `.equip-btn--active`, `read-edge-left`, `read-edge-right`, `slot-badges-bar`, `entry-evidence-chip`, `.hidden`, `clock-bar-fill`, `fr-slot-A`, `fr-slot-B`, `.time-error`.
 
 ---
 
-### X.10 Debug and Verification Tooling
+### F.10 Debug and Verification Tooling
 
 | Tool | Purpose |
 | :--- | :--- |
@@ -422,9 +532,7 @@ Palette values are inlined across twelve panel `.uss` files.
 Editor extractors (`Assets/Editor/Extractors/`): `SceneContextExporter`, `DialogueExtractor`, `EvidenceInteractionExtractor`, `SlipEventExtractor`, `SuppressionRuleExtractor`, `NarrativeFlagRuleExtractor`, `WorldObjectExtractor`.
 
 
-### X.11 Visual Environments Reference (Section 8.3)
-
-*[Author note: add this section to the Implementation Reference appendix.]*
+### F.11 Visual Environments Reference (Section 8.4)
 
 #### Scenes and room roots
 
@@ -492,8 +600,31 @@ Dream return (`SceneReturnHandler`, `DreamSessionData.ReturnRoom`): Bathroom set
 | Zoom suppressed when | `UIPanelTracker.IsAnyUIPanelOpen` or player locked |
 | Interaction framing | `ZoomInForInteraction`: 15 % shift toward `_interactionFocus`; 65 % of default size (≈ 3.25); never zooms out (`Mathf.Min(_preInteractionSize, wanted)`) |
 
-## Chapter 9 Appendix Section 
-### Appendix X (draft): Unauthored pairs recorded in the observation notes
+---
+
+## Appendix G: Playtesting Materials
+
+### G.1 Contents of the Printed Case Folder
+
+*[Author note: to add. Referenced in 9.1.2. Starting point from 9.1.2: the five starter reports (ARE, ARK, IR, MEMO, E8R), the photographs and portraits, every physical evidence item, and the printed contents of the wallet (E17); no department tapes.]*
+
+### G.2 Playtest Questionnaire
+
+*[Author note: to add. Referenced in 9.1.2 and 9.1.4 (F-Q1 to F-Q29).]*
+
+### G.3 Questionnaire Mapping to the Lenses and the Player Experience Inventory
+
+*[Author note: to add. Referenced in 9.1.4 and 9.1.6 ("The full mapping is in Appendix X"). Suggested columns: item · wording · lens · PXI construct it adapts, or "specific to this thesis".]*
+
+### G.4 Observation Labels
+
+*[Author note: to add. Referenced in 9.1.4.]*
+
+### G.5 Build Changes by Phase
+
+*[Author note: to add. Referenced in 9.1.1, 9.2.1 and 9.2.2. Suggested structure: changes before the first phase (summarized in Table X of 9.2.1) and changes between the first and second phases.]*
+
+### G.6 Unauthored Pairs Recorded in the Observation Notes (draft)
 
 _Pairs tagged COMBINATION in the notes: a pair a participant presented, or wanted to present, to express a reasonable intention that the build did not recognize. Grouped by theme. "Recorded in phase 2" marks whether the pair, or the same intention, was tagged again in PT-06 to PT-08. Per the author's records, a first-phase pair that does not recur in the second phase was addressed by the interactions and chains added for Build 2.7._
 
@@ -534,15 +665,11 @@ _Pairs tagged COMBINATION in the notes: a pair a participant presented, or wante
 
 ---
 
-### Draft notes: to confirm before the next version (NOT ACTUALLY PART OF THE APPENDIX SECTION)
+## Open Notes (not part of the appendix)
 
-_Not thesis text. Delete once resolved._
+*Not thesis text. Delete once resolved.*
 
-1. **Player Experience Inventory citation.** Section 9.1.6 cites it as Vanden Abeele et al. (2020). Confirm the reference is in the bibliography, and whether Chapter 3 already introduces the questionnaire's design. If it does, Section 9.1.6 can point there and be shortened.
-
-> It will be added later, and chapter 3 can mention it, but the questionnaire's design is different in chapter 6 compared to chapter 9. 
-
-2. **Participation-Centered Model in Chapter 3.** If Chapter 3 introduces Pereira and Roque (2012), the first paragraph of Section 9.1.6 can be cut to a reference.
-3. **AI assistance.** Section 9.1.6 repeats the declaration of Section 6.4.1. Confirm that Section 3.X covers the playtest analysis too.
-4. **Terminology.** Chapters 4 to 8 call the design problem "automated deduction" (Section 4.1.2) and never use "Static Detective Problem". This draft follows the chapters. If Chapter 2 defines the Static Detective Problem, one sentence linking the two terms would keep the framework consistent.
-5. **Appendices this chapter refers to:** contents of the printed case folder; observation labels; build differences by phase; the questionnaire with its full mapping to the lenses and to the Player Experience Inventory; unauthored pairs (draft below).
+1. **Player Experience Inventory.** Now in the bibliography (Vanden Abeele et al., 2020). Still open: whether Chapter 3 introduces the questionnaire's design. Your answer: it will be added later, and Chapter 3 can mention it, but the questionnaire in Chapter 6 differs from the one in Chapter 9.
+2. **Participation-Centered Model in Chapter 3.** If Chapter 3 introduces Pereira and Roque (2012), the first paragraph of 9.1.6 can be cut to a reference. Also confirm which Pereira and Roque paper is cited (see the note in the bibliography).
+3. **AI assistance.** 9.1.6 repeats the declaration of 6.4.1. Confirm that Section 3.X covers the playtest analysis too.
+4. **Terminology.** Chapters 4 to 9 use "automated deduction" (4.1.2) and never "Static Detective Problem", which also no longer appears in the current Chapter 2. Keep this in mind for the Chapter 2 rewrite.

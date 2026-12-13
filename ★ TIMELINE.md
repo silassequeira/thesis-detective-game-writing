@@ -1,38 +1,14 @@
+#### 1st Semester
 
-#### SYMBOLS REFERENCE FOR NARRATIVE OUTCOMES
-
-✗ - Incomplete Sessions
-
-☛ - Fired Ending Outcome
-
-𐀪 - Kae Killer
-
-𖠋 - Elara Killer
-
-𖨆𖨆 - Both suspects in Crime Scene
-
-♠ - Kae Gun Possession
-
-☊ - Kae Obstruction
-
-𝐅 - Elara Free
+- **A1. State of the Art Study** from **October 13** to **December 22**
+    
+- **A2. Writing the Design Case Studies** – **October 13** to **December 07** _(2025)_ _(Note: listed in reverse as w49–w42; covers w42–w49)_
+    
+- **A3. Initial Design Proposal** – **September 15** to **October 19** & **December 22** _(2025)_ to **January 11** _(2026)_ _(with delivery on **January 12**)_
 
 ---
-A1. State of the Art Study
+#### 2nd Semester until Delivery
 
-- Longest reading/synthesis block; drafting the main state-of-the-art chapter.
-
-A2. Survey of Design Case Studies
-
-Approx. w49–w42 (2025)
-
-- Close analysis of key games, extraction of design principles.
-
-A3. Design Proposal
-
-Approx. w38-w42 & w52 (2025) – w02 (2026)
-
-- Turning theory + case studies into the current design chapter, plus revision for the Jan 12 delivery.
 #### Creating the Fabula Idea- NARRATIVE DESIGN THE AUTHORED MODEL 
 
 Narrative Creation Idea - **January 22** to **February 01**
@@ -49,45 +25,24 @@ Initial Reports Draft Iteration - **February 01** to **February 06**
 
 #### Official Design Rehearsals Phase
 
-~4.5-hour completion window
-
 First -  **February 21** 
 
 Last - **March 16**
 
-> S04 - **February 21** (11:23 PM – 1:45 AM) ☛ 𐀪 𖨆𖨆
-> S09 - **February 23** (3:00 PM – 8:47 PM) ☛ 𐀪
-> S11 - **February 23** (9:00 PM – 1:20 AM) 𖠋 ☊
-> S12 - **February 24** (4:30 PM – 9:30 PM) ☛ 𖠋 𖨆𖨆
-> S03 - **February 25** (Time: 3:00 PM – 8:00 PM) 𐀪 𝐅
-> S07 - **February 25** (Time: 10:00 PM – 12:40 AM) 𖠋 ♠
-> S05 - **February 27** (Time: 4:00 PM – 7:00 PM) ✗
-> S01 - **February 28** (Time: 9:20 PM – 11:40 PM) ✗
-> S02 - **March 2** (Time: 4:00 PM – 9:00 PM) 𖠋 ☊ 𖨆𖨆
-> S10 - **March 3** (3:00 PM to 8:24 PM) 𐀪 𝐅
-> S06 - **March 5** (Time: 12:00 Midnight – 4:00 AM) 𖠋 ☊
-> S13 - **March 5** (Time: 11:00 PM – 3:00 AM) 𖠋 ♠
-> S08 - **March 12** (Time: 10:00 AM – 12:15 Noon & ‏‎5:28 PM –  ‏7:30 PM) **March 16** (Time: 5:00 PM – 8:00 PM) 𐀪 𝐅
+> S04 - **February 21** (11:23 PM – 1:45 AM) 
+> S09 - **February 23** (3:00 PM – 8:47 PM) 
+> S11 - **February 23** (9:00 PM – 1:20 AM)
+> S12 - **February 24** (4:30 PM – 9:30 PM) 
+> S03 - **February 25** (Time: 3:00 PM – 8:00 PM)
+> S07 - **February 25** (Time: 10:00 PM – 12:40 AM)
+> S05 - **February 27** (Time: 4:00 PM – 7:00 PM) 
+> S01 - **February 28** (Time: 9:20 PM – 11:40 PM)
+> S02 - **March 2** (Time: 4:00 PM – 9:00 PM) 
+> S10 - **March 3** (3:00 PM to 8:24 PM)
+> S06 - **March 5** (Time: 12:00 Midnight – 4:00 AM) 
+> S13 - **March 5** (Time: 11:00 PM – 3:00 AM) 
+> S08 - **March 12** (Time: 10:00 AM – 12:15 Noon & ‏‎5:28 PM –  ‏7:30 PM) **March 16** (Time: 5:00 PM – 8:00 PM)
 
-##### Small Analysis
-
-Elara (𖠋) = 6 (~54.5%)
-
-Kae (𐀪) = 5 (~45.5%)
-
-Elara Killer + Kae Obstruction (𖠋 ☊) = 3 (avg duration = 4h 27m)
-
-Elara Killer + Kae Gun Possession (𖠋 ♠) = 2 (avg duration = 5h 54m)
-
-Kae Killer + Elara Free (𐀪 𝐅) = 3 (avg duration = 3h 20m)
-
-Fired Ending (`☛`) = 3 (avg duration = 4h 23m) *Getting "fired" only happened early in the testing timeline (Feb 21–24)*
-
-(`𖨆𖨆`) = 3
-
-###### Timeline & Pacing Shifts
-
-Early failure vs. late completion: All Fired (☛) outcomes occurred in the opening stretch (Feb 21–24), and both Incomplete (✗) runs happened mid-way (Feb 27–28). From March 2 onward, 100% of sessions were completed without anyone getting fired.
 
 ---
 #### Thematic Analysis Phase
@@ -114,7 +69,6 @@ Second Version of the Petri Net - **May ‎12**
 UI Design Idea - **May ‎12** to **May ‎20**
 
 Web System UI -  **May ‎20** to ‎**May ‎23**
-
 
 ---
 #### Unity Implementation Phase
@@ -144,9 +98,9 @@ Web System UI -  **May ‎20** to ‎**May ‎23**
 Early Playtesting Phase -  **September ‎27** to **October 06**
 *ET - Build 1.5 to ET - Build 1.6*
 
-> ET-01 - **September ‎27** (Time: 4:40 PM – 6:00 PM) 𖠋 ☊
-> ET-02 - **‎October ‎1** (Time: 3:16 PM – 5:20 PM) ☛ 𐀪
-> ET-03 - **October ‎6** (Time: 6:03 PM – ‏‎7:40 PM) 𖠋 ☊
+> ET-01 - **September ‎27** (Time: 4:40 PM – 6:00 PM)
+> ET-02 - **‎October ‎1** (Time: 3:16 PM – 5:20 PM) 
+> ET-03 - **October ‎6** (Time: 6:03 PM – ‏‎7:40 PM) 
 
 *(Note: ET-02 and ET-03 in this phase triggered the Angry Miller Sequence due to the patience system not being optimized)*
 
@@ -156,15 +110,19 @@ Early Playtesting Phase -  **September ‎27** to **October 06**
 First Playtesting Phase -  **October 22** to **October 28**
 *PT - Build 1.7 to PT - Build 2.0*
 
-> PT-01 - October ‎22 (Time: 5:20 PM – 7:50 PM) 𐀪 𖨆𖨆
-> PT-02 - October 23 (Time: 3:28 PM – 6:11 PM); October 26 (Time: 4:26 PM – 6:28 PM); October 27 (Time: 4:10 PM – 5:30 PM) 𖠋 𖨆𖨆 ☊
-> PT-03 - October 27 (Time: 9:37 PM – 11:07 PM) 𖠋 ☊
-> PT-04 - October 28 (Time: 3:09 PM – 6:24 PM) 𐀪 𖨆𖨆
-> PT-05 - October 28 (Time: 6:35 PM – 9:50 PM) 𐀪 𝐅
+> PT-01 - October ‎22 (Time: 5:20 PM – 7:50 PM) 
+> PT-02 - October 23 (Time: 3:28 PM – 6:11 PM); October 26 (Time: 4:26 PM – 6:28 PM); October 27 (Time: 4:10 PM – 5:30 PM)
+> PT-03 - October 27 (Time: 9:37 PM – 11:07 PM)
+> PT-04 - October 28 (Time: 3:09 PM – 6:24 PM) 
+> PT-05 - October 28 (Time: 6:35 PM – 9:50 PM) 
 
 Second Playtesting Phase - **November 17** to **November 18**
 *PT - Build 2.6 to PT - Build 2.7*
 
-> PT-06 - November 17 (Time: 10:27 PM – 3:29 AM) ☛ 𐀪 𖨆𖨆
-> PT-07 - November 18 (Time: 2:55 PM – 7:22 PM) 𐀪 𝐅
-> PT-08 - November 18 (Time: 11:00 PM – 12:20 Midnight) ☛✗
+> PT-06 - November 17 (Time: 10:27 PM – 3:29 AM) 
+> PT-07 - November 18 (Time: 2:55 PM – 7:22 PM)
+> PT-08 - November 18 (Time: 11:00 PM – 12:20 Midnight) 
+
+
+### Current stage Writing Thesis 
+

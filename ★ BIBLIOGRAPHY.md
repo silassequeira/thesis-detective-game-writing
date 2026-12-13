@@ -56,7 +56,9 @@ Jenkins, H. (2004). Game design as narrative architecture. In N. Wardrip-Fruin &
 
 Jenkins, K. M. (2014). Choose your own adventure: Interactive narratives and attitude change [Master's thesis, Ohio State University].
 
-Juul, J. (2001). Games telling stories? A brief note on games and narratives. Game Studies, 1(1). http://www.gamestudies.org/0101/juul-gts/ Juul, J. (2005). Half-real: Video games between real rules and fictional worlds. MIT Press.
+Juul, J. (2001). Games telling stories? A brief note on games and narratives. Game Studies, 1(1). http://www.gamestudies.org/0101/juul-gts/
+
+Juul, J. (2005). Half-real: Video games between real rules and fictional worlds. MIT Press.
 
 Kappler, E., & Mellqvist, S. Z. (2022). Meaningful choices: A closer look at the choice design of Detroit: Become Human [Degree project, Uppsala University].
 
@@ -120,6 +122,51 @@ Yuan, Y., He, M., Shahid, M. A., Huang, J., Li, Z., & Zhang, L. (2025). A deduct
 
 ## Bibliography Other Chapters (Needs to be updated)
 
-Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. Qualitative Research in Psychology, 3(2), 77–101.
+*[Note: entries below are cited in Chapters 4–9 and are not yet merged into the alphabetical list above. Merge them when the bibliography is finalized. Chapter citations in brackets.]*
 
-Kept. For the bibliography: Sipiora, P., & Baumlin, J. S. (Eds.). (2002). Rhetoric and kairos: Essays in history, theory, and praxis. State University of New York Press. Check it against your copy.
+Araújo, M., & Roque, L. (2009). Modeling games with Petri nets. In *Breaking new ground: Innovation in games, play, practice and theory. Proceedings of DiGRA 2009 Conference*. Digital Games Research Association. https://doi.org/10.26503/dl.v2009i1.493 *[Cited in 7.2.2.]*
+
+Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. *Qualitative Research in Psychology*, 3(2), 77–101. *[Cited in 6.4.1, 9.1.6.]*
+
+Pereira, L. L., & Roque, L. (2012). Towards a game experience design model centered on participation. In *CHI '12 Extended Abstracts on Human Factors in Computing Systems* (pp. 2327–2332). ACM. *[Cited in Chapter 9 introduction and 9.1.6, 9.6, 9.8.]*
+
+*[Note: confirm this is the paper you used. The three operational levels (intention, artifact, participation) are also set out in Pereira, L. L., & Roque, L. (2014). Understanding the videogame medium through perspectives of participation. In Proceedings of DiGRA 2013. https://doi.org/10.26503/dl.v2013i1.650. If Chapter 9 draws on that one, change the citation to (Pereira & Roque, 2014) or cite both.]*
+
+Sipiora, P., & Baumlin, J. S. (Eds.). (2002). *Rhetoric and kairos: Essays in history, theory, and praxis*. State University of New York Press. *[Cited in 4.2.4.]* *[Note: check against your copy.]*
+
+Vanden Abeele, V., Spiel, K., Nacke, L., Johnson, D., & Gerling, K. (2020). Development and validation of the player experience inventory: A scale to measure player experiences at the level of functional and psychosocial consequences. *International Journal of Human-Computer Studies*, 135, 102370. *[Cited in 9.1.6.]*
+
+## Ludography and Media (To Complete)
+
+*[Note: games, series and tools named in Chapters 4–9 that have no entry yet. Decide with your advisors whether these go in a separate Ludography section (common in game studies) and in which format. Details below are a starting point; confirm developer, publisher and year before submission.]*
+
+**Games**
+
+- *Ace Attorney* (Phoenix Wright: Ace Attorney). Capcom, 2001. *[4.1.1, 4.2.2, 7.3.1]*
+- *Ace Attorney Investigations: Miles Edgeworth*. Capcom, 2009. *[4.2.2]*
+- *Alan Wake*. Remedy Entertainment, 2010. *[4.2.5]*
+- *Danganronpa: Trigger Happy Havoc*. Spike Chunsoft, 2010. *[7.3.1]*
+- *Deadline*. Infocom (Marc Blank), 1982. *[4.2.4]*
+- *Disco Elysium*. ZA/UM, 2019. *[4.1.1, 4.2.3, 7.4.3, 8.3.7, 8.4.2]*
+- *Her Story*. Sam Barlow, 2015. *[4.1.3, 4.2.4]*
+- *L.A. Noire*. Team Bondi / Rockstar Games, 2011. *[4.1.1, 7.3.1]*
+- *Max Payne*. Remedy Entertainment, 2001. *[4.2.5]*
+- *Outer Wilds*. Mobius Digital / Annapurna Interactive, 2019. *[4.1.3, 4.2.4]*
+- *Return of the Obra Dinn*. Lucas Pope, 2018. *[4.1.3, 4.2.4]*
+- *Telling Lies*. Sam Barlow / Annapurna Interactive, 2019. *[4.1.3, 4.2.4]*
+- *Yume Nikki*. Kikiyama, 2004. *[4.2.5]*
+- *Life is Strange* is named in 9.1.3 only as a game participants had played; it probably needs no entry.
+
+**Series**
+
+- *Twin Peaks*. Created by M. Frost & D. Lynch. ABC, 1990–1991. *[4.1.1]*
+- *Gravity Falls*. Created by A. Hirsch. Disney Channel, 2012–2016. *[4.1.1]*
+
+**Software, tools and asset sources** *[Note: ask your advisors whether these need formal citations or only a mention in the text or credits.]*
+
+- Unity 6000.3 LTS, Unity Technologies. *[Ch. 8]*
+- Ink (inkle) and Yarn Spinner. *[7.3.1]*
+- Mixamo, Adobe. *[8.4.8]*
+- Freesound and Pixabay (sound effects). *[8.1.7]*
+- Figma; Adobe Photoshop. *[7.4.2]*
+- draw.io. *[7.2.2]*
