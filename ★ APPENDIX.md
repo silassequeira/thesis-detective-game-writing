@@ -40,6 +40,11 @@ The appendices are grouped by research stage, in the same order as the chapters,
 - 8.3.1, "values in Appendix X" → F.9. 8.3.3, "key bindings in Appendix X" → F.8.
 - 8.4, "Scene and object names are listed in Appendix X" → F.11. 8.4.8, "flag-driven animations" → F.3 (only Elara's two postures are listed).
 - 9.11, "a bug hid a valid option (PT-04; Appendix X)" → G.6, row "Accusation, step 1".
+- 8.1.4, Figure caption "other asset types in Appendix X" → F.2. *[To add: the Inspector screenshots in `8 - Digital Prototyping/IMAGES/Authored Narrative Assets in Unity Editor/` (chain, node, evidence interaction, slip event, terminal rule, narrative dialogue, suppression rule, ending path).]*
+- 8.1.7, "Appendix X maps every music cue and sound effect to the flags that trigger it and lists the recordings used" → F.6. *[To add: the two trigger maps (`IMAGES/Audio/music_tracks_trigger_map.html` and `sfx_trigger_map.html`, exported to PNG) and a list of the music recordings with titles and artists, as credited in the game.]*
+- 8.1.8, development tools "(Appendix X)" → F.10. *[To add: a screenshot of the debug menu, if wanted.]*
+- 8.3.7, palette swatches "from Appendix X" → F.9.
+- 8.5.1, "the full list is in Appendix X" → new part F.12, Implementation status of the authored case (full list). *[To add: not yet written.]*
 
 **Possible additions (no reference in the text yet)**
 
@@ -599,6 +604,12 @@ Dream return (`SceneReturnHandler`, `DreamSessionData.ReturnRoom`): Bathroom set
 | Zoom range | 2.5 (`zoomedInSize`) to 5 (`zoomedOutSize`; scene override of the code default 9) |
 | Zoom suppressed when | `UIPanelTracker.IsAnyUIPanelOpen` or player locked |
 | Interaction framing | `ZoomInForInteraction`: 15 % shift toward `_interactionFocus`; 65 % of default size (≈ 3.25); never zooms out (`Mathf.Min(_preInteractionSize, wanted)`) |
+
+---
+
+### F.12 Implementation Status of the Authored Case (full list)
+
+*[To add: the full version of Table X in Section 8.5.1, listing every element of the authored case (Chapter 5) and whether Build 2.7 implements it in full, in part, or not at all, or cuts it.]*
 
 ---
 
