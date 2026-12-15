@@ -83,7 +83,7 @@ The appendices are grouped by research stage, in the same order as the chapters,
 
 ### C.3 Questionnaire Responses
 
-*[Author note: to add. Every quotation in 6.4.2–6.4.7 cites "(Appendix X)". Consider giving each response an ID (R01–R10) so each quote can cite C.3 with the response ID.]*
+*[Author note: to add. Every quotation in 6.4.2–6.4.7 cites "(Appendix X)". The ten responses have now been matched to participants (see `6 - Early Design Rehearsals/CONTEXT/Context - Forms Design Rehearsal.md`): P12 (25 Feb), P5 (27 Feb), P10 (28 Feb), P14 (4 Mar, 11h29), P7 (4 Mar, 15h01), P9 (6 Mar, 18h52), P13 (6 Mar, 19h35), P6 (7 Mar), P16 (9 Mar), P4 (10 Mar). Chapter 6 (v2) now cites quotes by participant ID, so label each response in C.3 by its participant ID rather than R01–R10.]*
 
 ### C.4 Codebook
 

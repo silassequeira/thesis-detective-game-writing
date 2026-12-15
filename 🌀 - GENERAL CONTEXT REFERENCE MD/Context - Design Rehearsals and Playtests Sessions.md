@@ -1,19 +1,66 @@
+### Design Rehearsal Phase 
+#### Rehearsal sessions, formats, durations, and institutional outcomes from the Revision file 6. Early Design Rehearsals (Revised) (v1). 
 
-| Session | Date | Participants (pseudonyms) | Format | Ages | Duration (approx.) | Outcome |
-| --- | --- | --- | --- | --- | --- | --- |
-| S01 | 28 Feb | Rachel, Louis, Martha | Trio | 23 / 22 / 22 | 2 h 20 | Incomplete |
-| S02 | 2 Mar | Ricky | Solo | 22 | 5 h 00 | Elara (manslaughter) / Kae (obstruction) |
-| S03 | 25 Feb | Rodri | Solo | 22 | 5 h 00 | Kae (murder) / Elara (released) |
-| S04 | 21 Feb | Steph | Solo | 22 | 2 h 22 | Dismissed (insufficient case) |
-| S05 | 27 Feb | Titi, Cati | Duo | 20 / 26 | 3 h 00 | Incomplete |
-| S06 | 5 Mar | Titi | Solo | 20 | 4 h 00 | Elara (manslaughter) / Kae (obstruction) |
-| S07 | 25 Feb | Kate, Chico | Duo | 22 / 23 | 2 h 40 | Elara (manslaughter) / Kae (gun possession)\* |
-| S08 | 12 and 16 Mar | Gui | Solo | 25 | 7 h 17 (three sittings) | Kae (murder) / Elara (released) |
-| S09 | 23 Feb | Helen, Andrew | Duo | 22 / 22 | 5 h 47 | Dismissed (insufficient case) |
-| S10 | 3 Mar | Lena | Solo | 22 | 5 h 24 | Kae (murder) / Elara (released) |
-| S11 | 23 Feb | Jane, Mafs | Duo | 23 / 22 | 4 h 20 | Elara (manslaughter) / Kae (obstruction) |
-| S12 | 24 Feb | John, Fred | Duo | 23 / 24 | 5 h 00 | Dismissed (insufficient case) |
-| S13 | 5 Mar | Julie, Steph | Duo | 25 / 22 | 4 h 00 | Elara (manslaughter) / Kae (gun possession) |
+| Session | Date          | Participants | Format | Ages         | Duration (approx.)      | Outcome                                      |
+| ------- | ------------- | ------------ | ------ | ------------ | ----------------------- | -------------------------------------------- |
+| S01     | 28 Feb        | P1, P2, P3   | Trio   | 23 / 22 / 22 | 2 h 20                  | Incomplete                                   |
+| S02     | 2 Mar         | P4           | Solo   | 22           | 5 h 00                  | Elara (manslaughter) / Kae (obstruction)     |
+| S03     | 25 Feb        | P5           | Solo   | 22           | 5 h 00                  | Kae (murder) / Elara (released)              |
+| S04     | 21 Feb        | P6           | Solo   | 22           | 2 h 22                  | Dismissed (insufficient case)                |
+| S05     | 27 Feb        | P7, P8       | Duo    | 20 / 26      | 3 h 00                  | Incomplete                                   |
+| S06     | 4 Mar         | P7           | Solo   | 20           | 4 h 00                  | Elara (manslaughter) / Kae (obstruction)     |
+| S07     | 25 Feb        | P9, P10      | Duo    | 22 / 23      | 2 h 40                  | Elara (manslaughter) / Kae (gun possession)* |
+| S08     | 12 and 16 Mar | P11          | Solo   | 25           | 7 h 17 (three sittings) | Kae (murder) / Elara (released)              |
+| S09     | 23 Feb        | P12, P13     | Duo    | 22 / 22      | 5 h 47                  | Dismissed (insufficient case)                |
+| S10     | 3 Mar         | P14          | Solo   | 22           | 5 h 24                  | Kae (murder) / Elara (released)              |
+| S11     | 23 Feb        | P15, P16     | Duo    | 23 / 25      | 4 h 20                  | Elara (manslaughter) / Kae (obstruction)     |
+| S12     | 24 Feb        | P17, P18     | Duo    | 23 / 24      | 5 h 00                  | Dismissed (insufficient case)                |
+| S13     | 5 Mar         | P19, P6      | Duo    | 25 / 22      | 4 h 00                  | Elara (manslaughter) / Kae (gun possession)  |
+Participant ID
+
+Pseudonym / Nickname / Session
+
+P1 → Rachel S01
+P2 → Louis S01
+P3 → Martha S01
+P4 → Ricky S02
+P5 → Rodri S03
+P6 → Steph S04, S13
+P7 → Titi S05, S06
+P8 → Cati S05 
+P9 → Kate S07
+P10 → Chico S07
+P11 → Gui S08
+P12 → Helen S09
+P13 → Andrew S09
+P14 → Lena S10
+P15 → Jane S11
+P16 → Mafs S11
+P17 → John S12
+P18 → Fred S12
+P19 → Julie S13
+
+---
+
+#### Rehearsal sessions, formats, durations, and institutional outcomes before the revision. 
+
+| Session | Date          | Participants (pseudonyms) | Format | Ages         | Duration (approx.)      | Outcome                                       |
+| ------- | ------------- | ------------------------- | ------ | ------------ | ----------------------- | --------------------------------------------- |
+| S01     | 28 Feb        | Rachel, Louis, Martha     | Trio   | 23 / 22 / 22 | 2 h 20                  | Incomplete                                    |
+| S02     | 2 Mar         | Ricky                     | Solo   | 22           | 5 h 00                  | Elara (manslaughter) / Kae (obstruction)      |
+| S03     | 25 Feb        | Rodri                     | Solo   | 22           | 5 h 00                  | Kae (murder) / Elara (released)               |
+| S04     | 21 Feb        | Steph                     | Solo   | 22           | 2 h 22                  | Dismissed (insufficient case)                 |
+| S05     | 27 Feb        | Titi, Cati                | Duo    | 20 / 26      | 3 h 00                  | Incomplete                                    |
+| S06     | 4 Mar         | Titi                      | Solo   | 20           | 4 h 00                  | Elara (manslaughter) / Kae (obstruction)      |
+| S07     | 25 Feb        | Kate, Chico               | Duo    | 22 / 23      | 2 h 40                  | Elara (manslaughter) / Kae (gun possession)\* |
+| S08     | 12 and 16 Mar | Gui                       | Solo   | 25           | 7 h 17 (three sittings) | Kae (murder) / Elara (released)               |
+| S09     | 23 Feb        | Helen, Andrew             | Duo    | 22 / 22      | 5 h 47                  | Dismissed (insufficient case)                 |
+| S10     | 3 Mar         | Lena                      | Solo   | 22           | 5 h 24                  | Kae (murder) / Elara (released)               |
+| S11     | 23 Feb        | Jane, Mafs                | Duo    | 23 / 22      | 4 h 20                  | Elara (manslaughter) / Kae (obstruction)      |
+| S12     | 24 Feb        | John, Fred                | Duo    | 23 / 24      | 5 h 00                  | Dismissed (insufficient case)                 |
+| S13     | 5 Mar         | Julie, Steph              | Duo    | 25 / 22      | 4 h 00                  | Elara (manslaughter) / Kae (gun possession)   |
+
+---
 
 Design Rehearsals Phase - **February 21** to **March 16**
 
@@ -33,6 +80,8 @@ Design Rehearsals Phase - **February 21** to **March 16**
 
 ---
 
+#### Playtesting Phase of the Digital Prototype
+
 |Session|Date|Format|Duration|Outcome|Notes|
 |---|---|---|---|---|---|
 |ET-01|27 Sep|Solo, returning (S04, S13)|57 min|Elara (manslaughter), Kae (obstruction)|Notes written from memory and the log|
@@ -48,7 +97,7 @@ Early Playtesting Phase -  **September ‎27** to **October 06**
 
 *(Note: ET-02 and ET-03 in this phase triggered the Angry Miller Sequence due to the patience system not being optimized)*
 
-
+---
 
 |Session|Date|Phase|Format|Duration|Outcome|
 |---|---|---|---|---|---|
@@ -76,3 +125,27 @@ Second Playtesting Phase - **November 17** to **November 18**
 > PT-06 - November 17 (Time: 10:27 PM – 3:29 AM) ☛ 𐀪 𖨆𖨆
 > PT-07 - November 18 (Time: 2:55 PM – 7:22 PM) 𐀪 𝐅
 > PT-08 - November 18 (Time: 11:00 PM – 12:20 Midnight) ☛✗
+
+
+---
+
+
+```
+SYMBOLS REFERENCE
+
+✗ - Incomplete Sessions
+
+☛ - Fired Ending Outcome
+
+𐀪 - Kae Killer
+
+𖠋 - Elara Killer
+
+𖨆𖨆 - Both suspects in Crime Scene
+
+♠ - Kae Gun Possession
+
+☊ - Kae Obstruction
+
+𝐅 - Elara Free
+```

@@ -39,7 +39,7 @@ Last - **March 16**
 > S01 - **February 28** (Time: 9:20 PM – 11:40 PM)
 > S02 - **March 2** (Time: 4:00 PM – 9:00 PM) 
 > S10 - **March 3** (3:00 PM to 8:24 PM)
-> S06 - **March 5** (Time: 12:00 Midnight – 4:00 AM) 
+> S06 - **March 4** (Time: 12:00 Midnight – 4:00 AM) 
 > S13 - **March 5** (Time: 11:00 PM – 3:00 AM) 
 > S08 - **March 12** (Time: 10:00 AM – 12:15 Noon & ‏‎5:28 PM –  ‏7:30 PM) **March 16** (Time: 5:00 PM – 8:00 PM)
 
