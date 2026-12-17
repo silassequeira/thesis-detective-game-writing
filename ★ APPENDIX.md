@@ -26,12 +26,17 @@ The appendices are grouped by research stage, in the same order as the chapters,
 | E.2 | State-machine reference | 7.2.3 | ☐ | `7 - Narrative System Design/CONTEXT/Context - state_machine_reference.md` |
 | E.3 | Planned ending reaction and outcome tables | 7.2.5 | ☐ | The Petri net (E.1) |
 | F | Implementation reference (Build 2.7) | Chapter 8 intro; 8.1.2; 8.1.6; 8.3.1; 8.3.3; 8.4; 8.4.8 | ◐ | Written below (F.1–F.11); gaps noted in each part |
-| G.1 | Contents of the printed case folder | 9.1.2 | ☐ | — |
+| G.1 | Contents of the printed case folder | 9.1.2 (Figure X too) | ☐ | — |
 | G.2 | Playtest questionnaire | 9.1.2; 9.1.4 | ☐ | `9 - Playtesting/CONTEXT/Forms/` |
-| G.3 | Questionnaire mapping to the lenses and the Player Experience Inventory | 9.1.4; 9.1.6 | ☐ | Table in 9.1.6 is the summary |
+| G.3 | Questionnaire mapping to the lenses and the Player Experience Inventory | 9.1.6 | ◐ | Written below (draft, from Ch. 9 v3.1) |
 | G.4 | Observation labels | 9.1.4 | ☐ | `9 - Playtesting/CONTEXT/Observations/Context - Observation Labels.md` |
-| G.5 | Build changes by phase | 9.1.1; 9.2.1; 9.2.2 | ☐ | `8 - Digital Prototyping/CONTEXT/Context - Builds Diffs September 27 to November 17.md` |
-| G.6 | Unauthored pairs recorded in the observation notes | 9.2.2; 9.5; 9.6.1 (×2); 9.11 (×2) | ◐ | Written below (draft) |
+| G.5 | Build changes by phase | 9.1.1; 9.2 (×3) | ◐ | Written below (draft, from Ch. 9 v3.1); full diffs in `8 - Digital Prototyping/CONTEXT/Context - Builds Diffs September 27 to November 17.md` |
+| G.6 | Unauthored pairs recorded in the observation notes | 9.2; 9.5; 9.6.1 (×2); G.9 | ◐ | Written below (draft) |
+| G.7 | Session setup | 9.1.2 | ✅ | Written below (moved from 9.1.2 in Ch. 9 v4) |
+| G.8 | Facilitator interventions by session | 9.1.5 | ✅ | Written below (moved from 9.1.5 in Ch. 9 v4) |
+| G.9 | Answers to the specific questions of Chapters 7 and 8 | 9.10 | ✅ | Written below (moved from 9.11 in Ch. 9 v3.1) |
+
+*[Note: G.7–G.9 were added when Chapter 9 was shortened (v4). In the final pass, consider reordering the G parts by first reference in Chapter 9: G.1, G.7, G.2, G.4, G.8, G.3, G.5, G.6, G.9.]*
 
 **Specific references to resolve in the final pass**
 
@@ -39,7 +44,7 @@ The appendices are grouped by research stage, in the same order as the chapters,
 - 8.1.6, "Appendix X lists every delayed item" → F.5. F.5 has no list of delayed items yet.
 - 8.3.1, "values in Appendix X" → F.9. 8.3.3, "key bindings in Appendix X" → F.8.
 - 8.4, "Scene and object names are listed in Appendix X" → F.11. 8.4.8, "flag-driven animations" → F.3 (only Elara's two postures are listed).
-- 9.11, "a bug hid a valid option (PT-04; Appendix X)" → G.6, row "Accusation, step 1".
+- G.9, last row, "a bug hid a valid option (PT-04; Appendix X)" → G.6, row "Accusation, step 1". (This sentence moved from 9.11 of Chapter 9 v3.1 into G.9.)
 - 8.1.4, Figure caption "other asset types in Appendix X" → F.2. *[To add: the Inspector screenshots in `8 - Digital Prototyping/IMAGES/Authored Narrative Assets in Unity Editor/` (chain, node, evidence interaction, slip event, terminal rule, narrative dialogue, suppression rule, ending path).]*
 - 8.1.7, "Appendix X maps every music cue and sound effect to the flags that trigger it and lists the recordings used" → F.6. *[To add: the two trigger maps (`IMAGES/Audio/music_tracks_trigger_map.html` and `sfx_trigger_map.html`, exported to PNG) and a list of the music recordings with titles and artists, as credited in the game.]*
 - 8.1.8, development tools "(Appendix X)" → F.10. *[To add: a screenshot of the debug menu, if wanted.]*
@@ -623,17 +628,78 @@ Dream return (`SceneReturnHandler`, `DreamSessionData.ReturnRoom`): Bathroom set
 
 *[Author note: to add. Referenced in 9.1.2 and 9.1.4 (F-Q1 to F-Q29).]*
 
-### G.3 Questionnaire Mapping to the Lenses and the Player Experience Inventory
+### G.3 Questionnaire Mapping to the Lenses and the Player Experience Inventory (draft)
 
-*[Author note: to add. Referenced in 9.1.4 and 9.1.6 ("The full mapping is in Appendix X"). Suggested columns: item · wording · lens · PXI construct it adapts, or "specific to this thesis".]*
+*[Author note: draft written from the mapping paragraph cut from 9.1.6. Wording is abridged as in Table X of 9.4; replace with the full wording from the form (G.2).]*
+
+Several items adapt constructs of the Player Experience Inventory (Vanden Abeele et al., 2020), narrowed to the investigation. Five items have no counterpart in that inventory and measure what is specific to the proposition.
+
+|Item|Wording (abridged)|Lens|PXI construct adapted|
+|---|---|---|---|
+|F-Q12|The conclusion came from my own reasoning|Sensemaking|Autonomy|
+|F-Q13|I was searching for the combination the game expected (negative)|Challenge|Specific to this thesis|
+|F-Q14|I recognized how my decisions contributed to the outcome|Sensemaking|Progress feedback|
+|F-Q15|Satisfied with my conclusion|Sensemaking|Specific to this thesis|
+|F-Q16|Getting a character to cooperate felt like an achievement|Challenge|Mastery|
+|F-Q17|A character's refusal was a fair consequence of my approach|Challenge|Progress feedback|
+|F-Q18|I felt responsible for what the evidence meant|Sensemaking|Specific to this thesis|
+|F-Q19|The limited time made my choices feel consequential|Challenge|Specific to this thesis|
+|F-Q20|My choices reflected my own way of thinking|Sensemaking|Autonomy|
+|F-Q21|The visual and sound style suited the story|Sensoriality|Audiovisual appeal|
+|F-Q22|Indifferent ↔ Empathetic (suspects)|Sensemaking|Specific to this thesis|
+|F-Q23|Difficult ↔ Easy to learn (interface)|Challenge|Ease of control|
+|F-Q24|Frustrating ↔ Satisfying|Challenge|Enjoyment|
+|F-Q25|Confusing ↔ Clear (evidence slots)|Challenge|Clarity of goals|
+|F-Q26|Overwhelming ↔ Manageable (multiple evidence)|Challenge|Challenge|
+|F-Q27|Mind wandered ↔ Completely absorbed|Sensoriality|Immersion|
+|F-Q28|Would play again|—|Enjoyment|
+
+_Table X. Playtest questionnaire items by lens and by the Player Experience Inventory construct they adapt._
 
 ### G.4 Observation Labels
 
 *[Author note: to add. Referenced in 9.1.4.]*
 
-### G.5 Build Changes by Phase
+### G.5 Build Changes by Phase (draft)
 
-*[Author note: to add. Referenced in 9.1.1, 9.2.1 and 9.2.2. Suggested structure: changes before the first phase (summarized in Table X of 9.2.1) and changes between the first and second phases.]*
+*[Author note: draft written from the tables and lists cut from 9.2 (Chapter 9 v3.1). The commit-level detail is in `8 - Digital Prototyping/CONTEXT/Context - Builds Diffs September 27 to November 17.md`.]*
+
+#### G.5.1 Before the First Phase (ET - Build 1.6 to PT - Build 1.7)
+
+|Change|Source|
+|---|---|
+|Patience depletions counted; Miller's warning chains for each suspect, for time and for a failed confrontation; low-patience dialogue for Kae and Miller|ET-02 and ET-03: the angry sequence fired early and without warning|
+|Double-click to open evidence; cycling through evidence in read mode|ET-01 kept double-clicking cards and read mode; ET-03 closed and reopened read mode for every document|
+|The camera moves in when a chain starts|Participants did not distinguish chain questions from standalone interactions|
+|Buckley added as a guide in the world|Participants struggled with several mechanics|
+|Kae's and Elara's lines rewritten, with more options|The early builds offered few options in dialogue|
+|Requests through Miller extended to more items|Planned; the request assets were updated|
+|Slip events wait until the character finishes speaking; the anonymous tip (E14R) plays as a scene|Technical, to support the narrative rules|
+|Thirteen event-driven music cues|Planned; many moments had no cue|
+|The Locked Room countdown cut from 30 to 25 seconds|The challenge was not felt; 25 seconds also fits the heartbeat cue that plays during the countdown|
+|The keys gated behind questioning the suspects; Thorne's archive of reports placed in the Locked Room|*[Author note: reason not recorded; confirm.]* In ET-02 the room was easy to reach and held nothing relevant to the case|
+|The playtest logger completed|Instrumentation for the main phases|
+
+_Table X. Changes made after the early playtests._
+
+#### G.5.2 Between the First and Second Phases (PT - Build 2.0 to PT - Build 2.7)
+
+|Change|First-phase observation behind it|
+|---|---|
+|The dialogue evaluator restructured into a strict nine-level priority order (Section 8.1.3), with options that hide inside a chain, options consumed after use, questions that do not advance, and an action for leaving a chain|Players often chose standalone interactions instead of the questions that advanced a chain, or did not see the advancing question at all; the number of options overwhelmed them|
+|Strength contributions per question replaced fixed thresholds, so that Kae's confession follows from accumulated pressure|The earlier mechanism never worked as intended; PT-01 found Kae "easily convinced" once the trace analysis appeared|
+|More than 150 two-item interactions across Elara, Kae and Miller, generated with an editor tool; alibi chains for both suspects|The pairs players tried and the build missed (COMBINATION tags; G.6)|
+|Buckley's help for a lost player and for calling suspects; Miller explains how to bring a suspect in|PT-01, PT-02 and PT-04 all needed help to call a suspect|
+|Hover tooltips on evidence cards; unequipping a card by dragging it out of a slot; slot drag-capture in the free-roam quick menu; cancelling text edits with Escape|Players could not identify items; players tried to unequip by dragging in almost every session|
+|Saving extended to character memory, patience, cooldowns, histories and pending deliveries; saving locked during endings|The first-phase save could not be relied on: each session got a new build and PT-02 restarted at every sitting. The extension made reloading after a Locked Room death possible|
+|The Locked Room countdown no longer pauses behind panels|Opening the inventory or quick menu stopped it, so players had far more than 25 seconds; panels that consumed the investigation's time did not consume the countdown's|
+|The time warning at 12 hours left instead of 6|PT-04 felt time running out without ever receiving a warning|
+|The trace analysis (E4-TRACE) takes 8 hours instead of 6|Time pressure had been felt only by players who requested many reports and exhausted the suspects|
+|Rigged character models, a reworked fall sequence and new music cues, including one for the time warning|Presentation|
+
+_Table X. Changes made after the first playtesting phase._
+
+Two first-phase problems survived into PT-06 and PT-07: the terminal did not show the identifier of a newly retrieved report (left unfixed so that the new tooltips could be evaluated on their own, and because more critical problems took the available time), and the second page of the autopsy report (E16R) was missing (discovered only during PT-07). Both were fixed for PT-08.
 
 ### G.6 Unauthored Pairs Recorded in the Observation Notes (draft)
 
@@ -673,6 +739,63 @@ _Pairs tagged COMBINATION in the notes: a pair a participant presented, or wante
 |Accusation, step 2|E4-TRACE + E8R (should be non-advancing)|PT-02|No|
 |Accusation, step 3|E1R + E2R for Kae's involvement; E4-TRACE alone for Elara's presence|PT-03, PT-04|E4-TRACE + E3R (PT-06)|
 |Terminal|MU + E13; the timing report (LAB-07-42-189-T)|PT-02, PT-05|No|
+
+### G.7 Session Setup
+
+|Session|Location|Machine|Printed case folder|
+|---|---|---|---|
+|PT-01|Participant's home|Author's laptop|Yes|
+|PT-02|Participants' home (three sittings)|Author's laptop|Yes|
+|PT-03|Participant's home|Participant's computer and monitor|Yes|
+|PT-04|University|Author's laptop|Yes|
+|PT-05|University|Author's laptop|Yes|
+|PT-06|Participants' home|Author's laptop|Yes|
+|PT-07|Remote|Participant's own machine|No|
+|PT-08|Participants' home|Author's laptop|Yes|
+
+_Table X. Session setup._
+
+### G.8 Facilitator Interventions by Session
+
+_Interventions tagged in the observation notes, by the four types defined in Section 9.1.5. Not counted here: first-phase redirections of attention to a signifier already on screen, and explanations of English terms (WORD): "canvass", "decedent", "brandishing" and "née" in PT-02; "metabolite" in PT-04 and PT-05; "supine", "PC" (penal code) and "contusion" in PT-05._
+
+|Session|Operational|Onboarding|Content gap|Translation|
+|---|---|---|---|---|
+|PT-01|—|How to call a suspect (read the Interrogation Room door again); that the accusation needed the August complaint (E9R); how the accusation steps work|After the confession: the chain did not yet cover his challenge, and Kae would refuse to say more|A pair the build accepted for his post-confession intention|
+|PT-02|Elara's patience restored at the start of the third sitting|Scroll down to find the confrontation option|The photographs are generated and should not be read for timeline detail; the timeline itself is consistent|E4R in place of the portrait (PE) with E4-TRACE at accusation step 1|
+|PT-03|—|—|—|E4R in place of E4-C at accusation step 1|
+|PT-04|Explained why options did not appear (panel not refreshing)|Use of the quick menu; how to call a suspect|After the confession: the chain did not yet cover their challenge, and Kae would refuse to say more|E1R + E2R in place of the confession tape alone at accusation step 1, whose option failed to appear (a bug)|
+|PT-05|—|Check the table for physical evidence; talk to Buckley|After the confession: the chain did not yet cover his challenge|—|
+|PT-06|Reload after Locked Room death; location of the tapes (their outline did not highlight)|Clearing both slots changes the line of questioning; offer of the paper files (declined)|—|—|
+|PT-07|Reload after Locked Room death, with an explanation of the injection; told to open the confrontation with Miller when he was stuck|Clearing both slots; double-click to inspect; slip markers in the expanded view|Second page of the autopsy (E16R)|E4R + E4-TRACE in place of E4-TRACE + E3R; CONF_TAPE + PK in place of E1R + CONF_TAPE to finish Elara's gun chain|
+|PT-08|Told which pair to use in the Locked Room|Read the memo aloud; explained the slots twice and cleared them; explained folders and which items are physical evidence|—|—|
+
+_Table X. Facilitator interventions by type, from the tagged observation notes._
+
+### G.9 Answers to the Specific Questions of Chapters 7 and 8
+
+|Question|Answer from the playtests|Reported in|
+|---|---|---|
+|Do players experience the terminal, doors and injector as one gesture? (8.1.2)|In dialogue and at the terminal, yes. In the world, no: it was found late or by accident, and both Locked Room deaths happened there.|9.6.1|
+|Did anyone probe for pairs? (8.1.3)|Yes, mainly at the terminal, partly to satisfy the four-report gate. In dialogue, probing mostly followed valid but unauthored ideas.|9.6.1|
+|Which chains changed between iterations, and why? (8.1.3)|More than 150 two-item interactions and alibi chains for both suspects were added after the first phase, covering the pairs it found missing. The second phase found new missing pairs deeper in the case (G.6).|9.2; 9.6.1|
+|Did order independence hold, and were there soft-locks? (8.1.1)|No run reached a state it could not continue from. Sequence bugs affected Miller's position and the order of the two-shapes chain. The save lock after an ending worked as intended.|9.6.1|
+|Is time spent or ambient? (8.1.6)|Spent, almost entirely on the trace analysis. The Locked Room archive bypasses the economy. No session ran out of time.|9.6.1|
+|How often did players die in the Locked Room? (8.1.6)|Twice in five main-session entries, both in Build 2.7, after the countdown was made continuous, and both at the quick menu.|9.6.1|
+|Did players understand Inquiry and Confrontation? (8.1.3)|Not in the first phase. In the second, the in-chain switch action and the priority order removed the confusion, by having the build signal when to switch.|9.6.1|
+|Did players miss turns in the collapsed stream? (8.3.1)|Yes, where slip markers mattered (PT-03, PT-07).|9.6.1|
+|How did players use folders and notes? (8.3.3)|Folders were made when Miller prompted them and were not used to reason. Notes were almost unused. Paper did that work.|9.6.2|
+|Did keys with different meanings per panel confuse players? (8.3.4)|No confusion of this kind was observed; the problems were the size of the key prompts and players clicking on them.|9.6.1|
+|Did the evidence images help players find items? (7.4.2)|Only partly: they did not tell players which card was new, and physical items were confused with photographs.|9.6.1; 9.6.3|
+|Did players know why a suspect shut down? (8.3.5)|When they had argued badly, yes. When a valid pair was unrecognized, no.|9.6.1|
+|Did the memo shape play? (8.3.8)|It set a cautious, read-first style and was the reference players returned to. It lacked two instructions that every second-phase session needed, and its guiding question went unremarked.|9.6.1|
+|Did the dream change anyone's theory? (8.5.1)|No. No respondent entered it, and the two players who did had a settled theory or none.|9.6.2|
+|Does the four-report gate work as intended? (8.2.4)|It sent players back to the request systems, but only one found the August complaint through his own reasoning.|9.6.1|
+|Does the accusation cover players' actual theories? (7.2.5, 8.2.4)|Not fully. In four of the seven main-session accusations, a pair the player intended at some step was not accepted (PT-02, PT-03, PT-05, PT-06), and in a fifth a bug hid a valid option (PT-04; Appendix X).|9.6.2; G.6|
+
+_Table X. Answers to the specific questions of Chapters 7 and 8._
+
+*[Author note: the last row says "four of the seven main-session accusations". Eight sessions reached an accusation if PT-08's forced one is counted; check the count against the logs and adjust the wording.]*
 
 ---
 

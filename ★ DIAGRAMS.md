@@ -1,0 +1,249 @@
+# ★ DIAGRAMS
+
+Diagrams for Chapters 5–7. Part A lists those still to be generated, with prompts. Part B lists those that already have an image, with what each one must show.
+
+**Shared style (add to every prompt):** clean flat vector diagram, white background, dark gray lines and text, one muted accent color, sans-serif labels large enough to read on an A4 page, US English, no title inside the image, landscape 16:9. Use only the labels given; do not invent content.
+
+---
+
+## Part A — To generate
+
+### A1. Case timeline (Ch. 5, Section 5.2.7)
+
+| ![[ASSETS/Ch05/ch05-diag-case-timeline.png]] |
+| --- |
+| *Figure X — Diagram of the Timeline.* |
+
+The image above is your hand-drawn draft, kept until the clean version exists.
+
+**Prompt:** A horizontal timeline in three labeled bands: "Before the night (Aug–Oct 2013)", "Night of October 12–13" (widest band), and "Aftermath (Oct 18–26)". Each event shows date/time, short label, and source ID. Events marked "Authored" use a dashed outline and hollow marker; documented events use a solid one. Include a legend.
+
+- 18 Aug, ~19:30: Kae attempts to pickpocket Arthur near Grant Alley (E9R)
+- 10 Oct, 14:00–20:00: Elara's last shift (E23R)
+- 12 Oct, evening: both take Somnoryl-μ; peak Kae ~19:00–22:00, Elara ~21:00–01:00 (E7R). Draw the two peaks as bars
+- 12 Oct, before 22:15: Elara leaves with the revolver (Authored)
+- 12 Oct, 22:00: Arthur ends his shift (E22R)
+- 12 Oct, ~22:15: the shot; Meredith Gable sees a barefoot figure (E8R)
+- 12 Oct, 22:17: 911 call (E8-A)
+- 12 Oct, 22:19: camera records a figure moving south (E10R)
+- 12 Oct, 22:23: first unit arrives; death pronounced 22:29 (IR)
+- 12 Oct, after 22:20: Elara returns; Kae hides revolver and hoodie (Authored)
+- 13 Oct, 01:30: anonymous "two shapes" call (E14R)
+- 13 Oct, 05:15: Kae's doorway interview (E19R)
+- 13 Oct, 05:15–06:45: Kae questions Elara (Authored)
+- 13 Oct, 06:45–07:10: search warrant (E1R, E3R, E13R, E15R)
+- 13 Oct, 07:25: both arrested (ARE, ARK)
+- 18 Oct: Thorne resigns (MEMO)
+- 26 Oct: Stoker assigned; play begins (MEMO)
+
+### A2. Convergence architecture (Ch. 5, Section 5.5.1)
+
+| *Diagram to be generated* |
+| --- |
+| *Figure X — Convergence architecture: investigative variation, interpretive convergence, and resolution variation.* |
+
+> Note: Chapter 5 has your reminder for this diagram but no figure box or caption. This caption is a proposal.
+
+**Prompt:** A left-to-right diagram in three labeled layers, wide at the start, narrowing in the middle, then branching into a few outcomes.
+
+1. "Investigative variation": many parallel paths (request reports, examine objects, choose questions; focus on Kae's history and the firearm, or on Elara's condition and impairment).
+2. "Interpretive convergence": paths merge into one node, "Theory of responsibility" (weigh conflicting clues, judge Kae's confession, decide when to commit), then "Present theory to Miller".
+3. "Resolution variation": four outcomes: "Verdict 1: Kae guilty of murder; Elara released"; "Verdict 2: Elara manslaughter; Kae obstruction"; "Verdict 3: Elara manslaughter; Kae gun and drug possession"; "Failure: case dismissed; Stoker fired" (dashed, visually distinct). Show small "emotional variants" markers under the three verdicts.
+
+Add a dashed bypass from layer 1 to "Failure", labeled "reckless conduct or expired deadline forces the case early".
+
+### A3. Dialogue system overview (Ch. 7, Section 7.3.2)
+
+| *Diagram to be generated* |
+| --- |
+| *Figure X — System Overview Diagram.* |
+
+**Prompt:** A diagram with three columns.
+
+- "What the player brings": Evidence; Two slots (A and B); Inquiry / Confrontation. These combine into one node, "Conversational proposal" (evidence + mode + suspect).
+- "What the author prepares": Logic chains, containing Dialogue nodes; each node has Evidential fit (Advancing / Related / Out-of-range); Evidence interactions (outside chains); Slip events.
+- "What the system remembers": Suspect memory; Patience; Strength; Narrative flags.
+
+Arrows: the proposal is read against the chains, memory, and flags; slip events set flags and can grant new evidence; flags open or close chains; out-of-range evidence inside a chain lowers patience; Confrontation raises strength; new evidence returns to the player column.
+
+### A4. Player interaction loop (Ch. 7, Section 7.3.2)
+
+| *Diagram to be generated* |
+| --- |
+| *Figure X — The player interaction loop diagram.* |
+
+**Prompt:** A circular five-step loop with clockwise arrows.
+
+1. "Frame a proposal": choose suspect, Inquiry or Confrontation, and zero to two items
+2. "System reads the proposal": builds the supported questions; the deflecting question comes last
+3. "Commit to a hypothesis": the player picks a question
+4. "Suspect responds": chain advances, memory and strength update, possible slip; out-of-range evidence costs patience
+5. "World reacts": flags and new evidence open or close chains
+
+Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constraints". Center label: "The system never declares a hypothesis correct".
+
+---
+
+## Part B — Already drawn
+
+> Note: the Petri nets are very wide with small labels on a dark background. They will be hard to read in Google Docs; consider re-exporting from draw.io with a light background, cropped to the relevant part.
+
+### B1. diag-precinct-layout (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-precinct-layout.png]] |
+| --- |
+| *Figure X — Planned layout of the digital precinct.* |
+
+**Shows:** Six-room precinct with the added Bathroom and Locked Room. The image labels only the Locked Room, Bathroom, and Jail Room; consider labeling the others.
+
+### B2. diag-mindmap-architecture (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-mindmap-architecture.png]] |
+| --- |
+| *Figure X — Mind Map of the System Architecture.* |
+
+**Shows:** First mind map: the intended systems of the digital prototype.
+
+### B3. diag-mindmap-player-actions (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-mindmap-player-actions.png]] |
+| --- |
+| *Figure X — Mind Map of the Player's Actions.* |
+
+**Shows:** Second mind map: the actions available to the player.
+
+### B4. diag-petri-paper-draft (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-paper-draft.png]] |
+| --- |
+| *Figure X — Paper draft of the Petri net.* |
+
+**Shows:** First paper version of the Petri net.
+
+### B5. diag-petri-full (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-full.png]] |
+| --- |
+| *Figure X — Final Petri net in draw.io (full diagram in Appendix X).* |
+
+**Shows:** The complete merged net: rooms plus interactions with Miller.
+
+### B6. diag-petri-rooms-sequences (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-rooms-sequences.png]] |
+| --- |
+| *Figure X — Petri-Net Diagram of the Rooms and Sequences.* |
+
+**Shows:** First net version: rooms, movement, computer, Bathroom, Locked Room, Dream Sequence.
+
+### B7. diag-petri-miller-interactions (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-miller-interactions.png]] |
+| --- |
+| *Figure X — Petri-Net Diagram of Interactions with Miller.* |
+
+**Shows:** Second net version: evidence requests, presenting the case, suspect reactions, Miller's angry sequence.
+
+### B8. diag-petri-trace-01-initial-sequence (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-trace-01-initial-sequence.png]] |
+| --- |
+| *Figure X — Petri-Net Diagram of the Initial Linear Sequence.* |
+
+**Shows:** GameStarts, both Miller briefings, case folder, free movement, clock start.
+
+### B9. diag-petri-trace-02-equip-pe (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-trace-02-equip-pe.png]] |
+| --- |
+| *Figure X — Petri-Net Diagram of Equipping PE in Slot B.* |
+
+**Shows:** Inventory opens, PE selected and equipped in Slot B.
+
+### B10. diag-petri-trace-03-computer (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-trace-03-computer.png]] |
+| --- |
+| *Figure X — Petri-Net Diagram of the computer terminal.* |
+
+**Shows:** Computer and Medical Unit tape produce E4R, then E4-C.
+
+### B11. diag-petri-trace-04-trace-inquiry (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-trace-04-trace-inquiry.png]] |
+| --- |
+| *Figure X — Petri-Net Diagram of the Observation Room and Inquiry for E4-TRACE.* |
+
+**Shows:** Observation Room: E4R shown to Miller, trace countdown starts.
+
+### B12. diag-petri-trace-05-ir-locked (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-trace-05-ir-locked.png]] |
+| --- |
+| *Figure X — Petri-Net Diagram of the Interrogation Room Locked.* |
+
+**Shows:** Interrogation Room entry denied without a summoned suspect.
+
+### B13. diag-petri-trace-06-request-elara (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-trace-06-request-elara.png]] |
+| --- |
+| *Figure X — Petri-Net Diagram of Requesting to bring in Elara for Interrogation.* |
+
+**Shows:** Miller is shown PE; ELARA_IN_IR is set.
+
+### B14. diag-petri-trace-07-ir-elara (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-trace-07-ir-elara.png]] |
+| --- |
+| *Figure X — Petri-Net Diagram of the Interrogation Room with Elara.* |
+
+**Shows:** Entry allowed; Elara questioned with the two slots.
+
+### B15. diag-petri-trace-08-advance-time (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-trace-08-advance-time.png]] |
+| --- |
+| *Figure X — Petri-Net Diagram of the Advancing the time 4h.* |
+
+**Shows:** Chair and slider advance the clock 4 h.
+
+### B16. diag-petri-trace-09-trace-report (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-trace-09-trace-report.png]] |
+| --- |
+| *Figure X — Petri-Net Diagram of going back to get Trace Report.* |
+
+**Shows:** Countdown complete; Miller delivers E4-TRACE.
+
+### B17. diag-petri-trace-full (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-trace-full.png]] |
+| --- |
+| *Figure X — Full Petri-Net Diagram of the Trace.* |
+
+**Shows:** The whole trace (steps 1–9) in one view.
+
+### B18. diag-petri-outcome-sequence (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-outcome-sequence.png]] |
+| --- |
+| *Figure X — The outcome sequence in the Petri net.* |
+
+**Shows:** Conviction flags leading to the reaction and outcome phases.
+
+### B19. diag-petri-accusation-sequence (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-accusation-sequence.png]] |
+| --- |
+| *Figure X — The accusation sequence in the Petri net: the entry gate, the rounds of questioning, and the two outcomes of exhausting Miller's patience.* |
+
+**Shows:** Entry gate, rounds of questioning, two results of exhausted patience.
+
+### B20. diag-petri-dream-sequence (Ch. 7)
+
+| ![[ASSETS/Ch07/ch07-diag-petri-dream-sequence.png]] |
+| --- |
+| *Figure X — Dream Sequence and the different ways to trigger the sequence: 1. Dream Sequence; 2. Inside the Bathroom; 3. Anywhere else.* |
+
+**Shows:** Trigger and the Dream Sequence, Bathroom return, and return anywhere else.
