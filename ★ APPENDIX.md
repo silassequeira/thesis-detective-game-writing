@@ -25,7 +25,7 @@ The appendices are grouped by research stage, in the same order as the chapters,
 | E.1 | Full Petri net | 7.2.2 (Figure caption) | ☐ | `7 - Narrative System Design/CONTEXT/Context - Petri Net Full Modelling the Main System/Modelling the Main System_FULL.drawio` |
 | E.2 | State-machine reference | 7.2.3 | ☐ | `7 - Narrative System Design/CONTEXT/Context - state_machine_reference.md` |
 | E.3 | Planned ending reaction and outcome tables | 7.2.5 | ☐ | The Petri net (E.1) |
-| F | Implementation reference (Build 2.7) | Chapter 8 intro; 8.1.2; 8.1.6; 8.3.1; 8.3.3; 8.4; 8.4.8 | ◐ | Written below (F.1–F.11); gaps noted in each part |
+| F | Implementation reference (Build 2.7) | Chapter 8 intro; 8.1.2; 8.1.6; 8.3.1; 8.3.3; 8.4; 8.4.8 | ◐ | Written below (F.1–F.12); gaps noted in each part |
 | G.1 | Contents of the printed case folder | 9.1.2 (Figure X too) | ☐ | — |
 | G.2 | Playtest questionnaire | 9.1.2; 9.1.4 | ☐ | `9 - Playtesting/CONTEXT/Forms/` |
 | G.3 | Questionnaire mapping to the lenses and the Player Experience Inventory | 9.1.6 | ◐ | Written below (draft, from Ch. 9 v3.1) |
@@ -49,7 +49,7 @@ The appendices are grouped by research stage, in the same order as the chapters,
 - 8.1.7, "Appendix X maps every music cue and sound effect to the flags that trigger it and lists the recordings used" → F.6. *[To add: the two trigger maps (`IMAGES/Audio/music_tracks_trigger_map.html` and `sfx_trigger_map.html`, exported to PNG) and a list of the music recordings with titles and artists, as credited in the game.]*
 - 8.1.8, development tools "(Appendix X)" → F.10. *[To add: a screenshot of the debug menu, if wanted.]*
 - 8.3.7, palette swatches "from Appendix X" → F.9.
-- 8.5.1, "the full list is in Appendix X" → new part F.12, Implementation status of the authored case (full list). *[To add: not yet written.]*
+- 8.5.1, "the full table is in Appendix X" → F.12, Implementation status of the authored case (full list). Draft written below.
 
 **Possible additions (no reference in the text yet)**
 
@@ -614,7 +614,24 @@ Dream return (`SceneReturnHandler`, `DreamSessionData.ReturnRoom`): Bathroom set
 
 ### F.12 Implementation Status of the Authored Case (full list)
 
-*[To add: the full version of Table X in Section 8.5.1, listing every element of the authored case (Chapter 5) and whether Build 2.7 implements it in full, in part, or not at all, or cuts it.]*
+*[Author note: draft, moved from Section 8.5.1 (Chapter 8 v2.2), which now keeps only the elements that are not fully implemented. It covers the twelve principal elements; add any others you want on record.]*
+
+| Element of the authored case (Chapter 5) | Status in Build 2.7 | Notes |
+| --- | --- | --- |
+| Fabula, evidence corpus, and timeline (5.2) | Implemented | 61 evidence items, including Thorne's archive and the Mirror Lake file |
+| Knowledge distribution and character constraints (5.3) | Implemented | Expressed through each character's chains, interactions, and weak questions |
+| Kae's protective collapse and false confession (5.4.4) | Implemented | The confession plays once Kae has been pressured and his strength reaches the threshold; a chain also lets the player draw out his partial admission about Elara's alibi |
+| Elara's gradual devastation (5.4.4) | Not implemented | The endpoint of her arc, reached in the rehearsals, has no counterpart in the build |
+| Verdicts 1(a), 1(b), 2, and 3 (5.5.2) | Implemented | Four ending paths (Section 8.1.4) |
+| Verdict 1(c), Kae also convicted of the robberies | Implemented as a variation | A global override, not a separate ending path |
+| Institutional failure: dismissal | Implemented | Reached through a forced accusation |
+| Kae's reaction when he confessed and Elara is convicted | Implemented | The pressured override |
+| Elara meeting Kae's conviction coldly after learning of his deceptions | Not implemented | Elara's reaction does not yet depend on what she was told |
+| Kae's reaction to the trace analysis | Not implemented | No override for this variant |
+| Second layer: Dream Sequence, entity, Thorne's archive (5.2.9) | Partially implemented | The dream is playable, costs time, consumes the vials, and has institutional consequences when taken in public. No questions in the waking investigation read its flags, and the second layer cannot yet be discussed with the suspects or Miller |
+| Rehearsal rule: intimidating a suspect with the revolver (6.2.6) | Cut | Not carried into the build |
+
+*Table X. Implementation status of the authored case in Build 2.7.*
 
 ---
 
