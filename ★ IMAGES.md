@@ -1,6 +1,6 @@
 # ★ IMAGES
 
-Every figure box from Chapters 5–7, in reading order, ready to paste. Sources: Ch. 5 (Revised v2), Ch. 6 (Revised v2), Ch. 7 (Revision v1). "Note" lines are for you, not for pasting.
+Every figure box from Chapters 5–8, in reading order, ready to paste. Sources: Ch. 5 (Revised v2), Ch. 6 (Revised v2), Ch. 7 (Revision v1), Ch. 8 (Draft v2.2). "Note" lines are for you, not for pasting.
 
 ---
 
@@ -335,3 +335,273 @@ Every figure box from Chapters 5–7, in reading order, ready to paste. Sources:
 | ![[ASSETS/Ch07/ch07-ui-web-inventory.png]] |
 | --- |
 | *Figure X — Second Iteration Layout Design: Inventory UI HTML, CSS, JavaScript adaptation.* |
+
+---
+
+## Chapter 8 — Digital Prototyping
+
+**ch08-diag-software-architecture**
+
+| ![[ASSETS/Ch08/ch08-diag-software-architecture.png]] |
+| --- |
+| *Figure X — Architecture overview: authored data assets feed runtime managers, which communicate through the shared flag vocabulary with independent world, character, audio, and ending listeners.* |
+
+**ch08-diag-scenes-persistent-layer**
+
+| ![[ASSETS/Ch08/ch08-diag-scenes-persistent-layer.png]] |
+| --- |
+| *Figure X — The four scenes and the persistent layer of managers that carries the investigation's state from one scene to the next.* |
+
+**ch08-ui-two-slot-contexts**
+
+| ![[ASSETS/Ch08/ch08-ui-two-slot-contexts.png]] |
+| --- |
+| *Figure X — The same two-slot gesture in four of its five contexts: (1) a confrontation with Elara (E1R + E2R); (2) the Bathroom door (vials + auto-injector); (3) the terminal (Forensics Laboratory tape + projectile); and (4) the drug taken in the Bathroom before the dream. The fifth, the Locked Room collapse, is shown in Section 8.1.6.* |
+
+**ch08-diag-option-ranking**
+
+| ![[ASSETS/Ch08/ch08-diag-option-ranking.png]] |
+| --- |
+| *Figure X — Dialogue option ranking.* |
+
+**ch08-diag-dialogue-engine**
+
+| ![[ASSETS/Ch08/ch08-diag-dialogue-engine.png]] |
+| --- |
+| *Figure X — How a proposal is read: the equipped evidence, the mode, and the character's log feed the assembly of questions, filtered by flags and suppression rules; each kind of answer updates a different part of the state, and all of them reach the narrative state manager.* |
+
+**ch08-editor-barefoot-confrontation-step**
+
+| ![[ASSETS/Ch08/ch08-editor-barefoot-confrontation-step.png]] |
+| --- |
+| *Figure X — A Confrontation step of Elara's Barefoot chain in the node-graph editor: (1) the list of chains and the two steps of the chain; (2) mode and identity; (3) required evidence, the pairing setting, and related evidence; (4) primary question and base response; (5) ranged question with its trigger list; (6) the non-advancing marker; (7) variation response; (8) slip event; (9) weak question and its two diminished responses, the second ending in the exit marker; (10) strength contribution.* |
+
+**ch08-editor-flag-token-question**
+
+| ![[ASSETS/Ch08/ch08-editor-flag-token-question.png]] |
+| --- |
+| *Figure X — A ranged question gated by a flag token: the question that ties the barefoot figure to the hoodie appears only once the hoodie's ownership has been established.* |
+
+**ch08-diag-logic-chains-paper-plan**
+
+| ![[ASSETS/Ch08/ch08-diag-logic-chains-paper-plan.png]] |
+| --- |
+| *Figure X — Paper planning of Elara's and Kae's logic chains: chain names, levels, gating flags, node modes, evidence ranges, and outputs.* |
+
+**ch08-ui-weak-question**
+
+| ![[ASSETS/Ch08/ch08-ui-weak-question.png]] |
+| --- |
+| *Figure X — A weak question as the player sees it: the only option offered when the equipped pair, Elara's arrest report and the witness statement (ARE + E8R), does not support the step.* |
+
+**ch08-ui-chain-leave · ch08-ui-chain-resume**
+
+| ![[ASSETS/Ch08/ch08-ui-chain-leave.png]] |
+| --- |
+| ![[ASSETS/Ch08/ch08-ui-chain-resume.png]] |
+| *Figure X — Leaving and resuming a chain: the action to try a different line of questioning, and the bookmarked chain offered again when the slots are empty.* |
+
+**ch08-editor-kae-confession-rule**
+
+| ![[ASSETS/Ch08/ch08-editor-kae-confession-rule.png]] |
+| --- |
+| *Figure X — The narrative rule for Kae's false confession, which requires the pressured flag and a strength of 27, and the scripted sequence it plays.* |
+
+**ch08-ui-barefoot-chain-playthrough**
+
+| ![[ASSETS/Ch08/ch08-ui-barefoot-chain-playthrough.png]] |
+| --- |
+| *Figure X — The Elara barefoot chain played with her medical record and the witness statement (E4R + E8R): the Inquiry and her answer, the action to confront her, the Confrontation, and her admission that she took the Moon drug to escape that night.* |
+
+**ch08-editor-data-assets**
+
+| ![[ASSETS/Ch08/ch08-editor-data-assets.png]] |
+| --- |
+| *Figure X — Data assets in the Unity Inspector: a suppression rule, an ending path, a terminal unlock rule, a narrative dialogue, a logic chain, an evidence interaction, and an evidence item (other asset types in Appendix X).* |
+
+> Note: The numbers in the image skip from 3 to 5. Re-export if you want them to run 1–7.
+
+**ch08-ui-elara-gun-reaction**
+
+| ![[ASSETS/Ch08/ch08-ui-elara-gun-reaction.png]] |
+| --- |
+| *Figure X — A flag made visible: Elara recoils when the detective shows her the firearm record (E1R), a posture triggered by the flag that her reaction sets.* |
+
+**ch08-ui-flag-trace**
+
+| ![[ASSETS/Ch08/ch08-ui-flag-trace.png]] |
+| --- |
+| *Figure X — Evidence-to-consequence flag trace: the foot-trace analysis requested from Miller, the eight-hour wait, the report delivered and read, and Kae confronted with it.* |
+
+**ch08-env-locked-room-collapse**
+
+| ![[ASSETS/Ch08/ch08-env-locked-room-collapse.png]] |
+| --- |
+| *Figure X — The Locked Room collapse: the 25-second countdown, with the auto-injector and the adrenaline vial equipped.* |
+
+**ch08-ui-accusation-steps**
+
+| ![[ASSETS/Ch08/ch08-ui-accusation-steps.png]] |
+| --- |
+| *Figure X — The accusation step by step: presenting the case; the shooter ("Who killed Arthur Penhaligon, and how do you know?"); the motive; the other suspect; Miller's closing line sending the detective down to the cells; the detective's verdict to Elara; and Miller's outcome.* |
+
+> Note: The first screenshot reads "I'm ready to present my case", while the text quotes "I'm ready to present the case".
+
+**ch08-ui-escalation-dismissal**
+
+| ![[ASSETS/Ch08/ch08-ui-escalation-dismissal.png]] |
+| --- |
+| *Figure X — Escalation: Miller's warning, the forced confrontation that follows his angry sequence, and Stoker's dismissal.* |
+
+**ch08-ui-dialogue-panel-modes**
+
+| ![[ASSETS/Ch08/ch08-ui-dialogue-panel-modes.png]] |
+| --- |
+| *Figure X — The dialogue panel in Inquiry and in Confrontation, and the expanded conversation stream.* |
+
+> Note: Elara's lines in the image contain the typos "remeber" and "rember".
+
+**ch08-ui-shared-panel-modes**
+
+| ![[ASSETS/Ch08/ch08-ui-shared-panel-modes.png]] |
+| --- |
+| *Figure X — The shared panel in three of its four modes: a narrative sequence, an object in the world, and a dialogue in Inquiry and in Confrontation. The fourth, the forced confrontation, is shown in Section 8.2.3.* |
+
+> Note: The image has no forced confrontation, so the caption points to Section 8.2.3.
+
+**ch08-ui-terminal-folder-view · ch08-ui-terminal-dragging-report**
+
+| ![[ASSETS/Ch08/ch08-ui-terminal-folder-view.png]] |
+| --- |
+| ![[ASSETS/Ch08/ch08-ui-terminal-dragging-report.png]] |
+| *Figure X — The computer terminal: the folder view, and a report being dragged to a slot.* |
+
+**ch08-ui-inventory-folder-view · ch08-ui-inspect-mode · ch08-ui-read-mode · ch08-ui-conversation-archive**
+
+| ![[ASSETS/Ch08/ch08-ui-inventory-folder-view.png]] |
+| --- |
+| ![[ASSETS/Ch08/ch08-ui-inspect-mode.png]] |
+| ![[ASSETS/Ch08/ch08-ui-read-mode.png]] |
+| ![[ASSETS/Ch08/ch08-ui-conversation-archive.png]] |
+| *Figure X — Inventory with folders, inspect mode with a note, read mode, and the archive.* |
+
+**ch08-ui-inventory-pending-evidence · ch08-ui-bathroom-door-actions · ch08-ui-terminal-no-match · ch08-ui-slip-label · ch08-env-evidence-pickup-prompt**
+
+| ![[ASSETS/Ch08/ch08-ui-inventory-pending-evidence.png]] |
+| --- |
+| ![[ASSETS/Ch08/ch08-ui-bathroom-door-actions.png]] |
+| ![[ASSETS/Ch08/ch08-ui-terminal-no-match.png]] |
+| ![[ASSETS/Ch08/ch08-ui-slip-label.png]] |
+| ![[ASSETS/Ch08/ch08-env-evidence-pickup-prompt.png]] |
+| *Figure X — Procedural signals: a pending report behind its hourglass; a ready world action that names the items it will use, beside an unavailable one marked by a dim red edge; the terminal's mismatch message; and, in the dialogue, the raw slip label and the prompt to equip evidence.* |
+
+**ch08-ui-clock-wait-panel**
+
+| ![[ASSETS/Ch08/ch08-ui-clock-wait-panel.png]] |
+| --- |
+| *Figure X — Clock states and the wait panel.* |
+
+**ch08-diag-ui-color-palette**
+
+| ![[ASSETS/Ch08/ch08-diag-ui-color-palette.png]] |
+| --- |
+| *Figure X — UI color palette.* |
+
+**ch08-ui-buckley-help · ch08-ui-locked-room-note**
+
+| ![[ASSETS/Ch08/ch08-ui-buckley-help.png]] |
+| --- |
+| ![[ASSETS/Ch08/ch08-ui-locked-room-note.jpg]] |
+| *Figure X — Embedded guidance: Buckley's offer of help, and the note Stoker writes at the Locked Room door.* |
+
+**ch08-env-precinct-from-above**
+
+| ![[ASSETS/Ch08/ch08-env-precinct-from-above.png]] |
+| --- |
+| *Figure X — The precinct from above: the floor plan used as a blueprint, and the six rooms built on it, with their doorways and the stairs to the ending.* |
+
+**ch08-env-evidence-room · ch08-env-corridor · ch08-env-observation-room · ch08-env-interrogation-room · ch08-env-bathroom · ch08-env-locked-room**
+
+| ![[ASSETS/Ch08/ch08-env-evidence-room.png]] |
+| --- |
+| ![[ASSETS/Ch08/ch08-env-corridor.png]] |
+| ![[ASSETS/Ch08/ch08-env-observation-room.png]] |
+| ![[ASSETS/Ch08/ch08-env-interrogation-room.png]] |
+| ![[ASSETS/Ch08/ch08-env-bathroom.png]] |
+| ![[ASSETS/Ch08/ch08-env-locked-room.png]] |
+| *Figure X — The six rooms in play: the Evidence Room, the Corridor, the Observation Room, the Interrogation Room, the Bathroom, and the Locked Room.* |
+
+**ch08-env-bathroom-door-outline**
+
+| ![[ASSETS/Ch08/ch08-env-bathroom-door-outline.png]] |
+| --- |
+| *Figure X — The yellow outline on the Bathroom door, which is still closed, with the interaction it opens once Stoker is within range.* |
+
+**ch08-env-room-visibility**
+
+| ![[ASSETS/Ch08/ch08-env-room-visibility.png]] |
+| --- |
+| *Figure X — Room visibility seen from above in the editor: with Stoker in the Evidence Room, only that room is lit; in the Interrogation Room, the Observation Room stays visible beside it.* |
+
+**ch08-ui-main-menu · ch08-ui-intro-video · ch08-ui-miller-briefing**
+
+| ![[ASSETS/Ch08/ch08-ui-main-menu.png]] |
+| --- |
+| ![[ASSETS/Ch08/ch08-ui-intro-video.png]] |
+| ![[ASSETS/Ch08/ch08-ui-miller-briefing.png]] |
+| *Figure X — The main menu, a frame of the introductory video with Stoker's diary, and Miller's opening briefing.* |
+
+**ch08-env-dream-stoker-alone · ch08-env-dream-entity-approach · ch08-env-dream-entity-speaking · ch08-editor-dream-scene**
+
+| ![[ASSETS/Ch08/ch08-env-dream-stoker-alone.png]] |
+| --- |
+| ![[ASSETS/Ch08/ch08-env-dream-entity-approach.png]] |
+| ![[ASSETS/Ch08/ch08-env-dream-entity-speaking.png]] |
+| ![[ASSETS/Ch08/ch08-editor-dream-scene.png]] |
+| *Figure X — The dream chamber: Stoker alone in the dark; the glowing entity beside him; the entity speaking; and the scene in the editor.* |
+
+**ch08-env-cells**
+
+| ![[ASSETS/Ch08/ch08-env-cells.png]] |
+| --- |
+| *Figure X — The cells built into the interrogation wing: Stoker at Elara's cell door, with the shadow of the bars falling on suspect and detective; the cells laid over the precinct's floor plan; and the light probes of the scene in the editor.* |
+
+**ch08-art-ending-panels**
+
+| ![[ASSETS/Ch08/ch08-art-ending-panels.png]] |
+| --- |
+| *Figure X — Illustrated ending panels: Kae and Elara in the palettes of different endings, and Elara with her parents after her release.* |
+
+**ch08-editor-light-probes · ch08-env-evidence-room · ch08-env-ending-lights**
+
+| ![[ASSETS/Ch08/ch08-editor-light-probes.png]] |
+| --- |
+| ![[ASSETS/Ch08/ch08-env-evidence-room.png]] |
+| ![[ASSETS/Ch08/ch08-env-ending-lights.png]] |
+| *Figure X — Lighting the precinct: the light probes distributed across the rooms in the editor, the cold window light against the warm lamps of the Evidence Room and the dynamic lights being cast in the Ending Sequence Scene.* |
+
+**ch08-env-camera-framing**
+
+| ![[ASSETS/Ch08/ch08-env-camera-framing.png]] |
+| --- |
+| *Figure X — The camera's default framing and the closer framing when a line of questioning begins.* |
+
+**ch08-art-character-models**
+
+| ![[ASSETS/Ch08/ch08-art-character-models.png]] |
+| --- |
+| *Figure X — The characters as modeled, beside their concept art: Elara, Kae, Stoker, and Miller.* |
+
+**ch08-diag-animation-layers**
+
+| ![[ASSETS/Ch08/ch08-diag-animation-layers.png]] |
+| --- |
+| *Figure X — The two animation layers: locomotion, including the fall of the Locked Room collapse, and the seated layer, with the reactions that narrative flags trigger.* |
+
+> Note: Low resolution (1223 × 417). A vector version exists: `8 - Digital Prototyping/IMAGES/DIAGRAMS/SVG/Figure_animation_layers.svg`.
+
+**ch08-env-development-phases**
+
+| ![[ASSETS/Ch08/ch08-env-development-phases.png]] |
+| --- |
+| *Figure X — The prototype across its development phases in 2026, from left to right and top to bottom: the first OnGUI dialogue prototype (11 May), the computer terminal (8 June), the lit precinct (9 June), the accusation (24 June), object outlines and the interaction panel (23 July), and the character models and interface of Build 2.7.* |

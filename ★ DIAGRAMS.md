@@ -1,6 +1,6 @@
 # ★ DIAGRAMS
 
-Diagrams for Chapters 5–7. Part A lists those still to be generated, with prompts. Part B lists those that already have an image, with what each one must show.
+Diagrams for Chapters 5–8. Part A lists those still to be generated, with prompts. Part B lists those that already have an image, with what each one must show.
 
 **Shared style (add to every prompt):** clean flat vector diagram, white background, dark gray lines and text, one muted accent color, sans-serif labels large enough to read on an A4 page, US English, no title inside the image, landscape 16:9. Use only the labels given; do not invent content.
 
@@ -247,3 +247,63 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 | *Figure X — Dream Sequence and the different ways to trigger the sequence: 1. Dream Sequence; 2. Inside the Bathroom; 3. Anywhere else.* |
 
 **Shows:** Trigger and the Dream Sequence, Bathroom return, and return anywhere else.
+
+### B21. diag-software-architecture (Ch. 8)
+
+| ![[ASSETS/Ch08/ch08-diag-software-architecture.png]] |
+| --- |
+| *Figure X — Architecture overview: authored data assets feed runtime managers, which communicate through the shared flag vocabulary with independent world, character, audio, and ending listeners.* |
+
+**Shows:** Authored data read by the persistent and scene managers, which write to the shared flag vocabulary; world triggers, characters, audio, and the ending resolver read from it.
+
+> Note: The label "OnSlipEventFired" does not match the Build 2.7 code, where the event is `OnEventFired`; "behaviours" should be "behaviors" in US English.
+
+### B22. diag-scenes-persistent-layer (Ch. 8)
+
+| ![[ASSETS/Ch08/ch08-diag-scenes-persistent-layer.png]] |
+| --- |
+| *Figure X — The four scenes and the persistent layer of managers that carries the investigation's state from one scene to the next.* |
+
+**Shows:** The four scenes with their scene-local content, and the persistent layer of managers beneath them.
+
+### B23. diag-option-ranking (Ch. 8)
+
+| ![[ASSETS/Ch08/ch08-diag-option-ranking.png]] |
+| --- |
+| *Figure X — Dialogue option ranking.* |
+
+**Shows:** The nine levels in which questions are ranked, from a chain to resume to the weak question, and whether each appears with empty slots or equipped evidence.
+
+### B24. diag-dialogue-engine (Ch. 8)
+
+| ![[ASSETS/Ch08/ch08-diag-dialogue-engine.png]] |
+| --- |
+| *Figure X — How a proposal is read: the equipped evidence, the mode, and the character's log feed the assembly of questions, filtered by flags and suppression rules; each kind of answer updates a different part of the state, and all of them reach the narrative state manager.* |
+
+**Shows:** Equipped evidence, mode, and character log feeding the assembly of questions; the four kinds of answer, the state each updates, and the narrative state manager they reach.
+
+### B25. diag-logic-chains-paper-plan (Ch. 8)
+
+| ![[ASSETS/Ch08/ch08-diag-logic-chains-paper-plan.png]] |
+| --- |
+| *Figure X — Paper planning of Elara's and Kae's logic chains: chain names, levels, gating flags, node modes, evidence ranges, and outputs.* |
+
+**Shows:** Photograph of the paper plans of Elara's and Kae's chains.
+
+### B26. diag-ui-color-palette (Ch. 8)
+
+| ![[ASSETS/Ch08/ch08-diag-ui-color-palette.png]] |
+| --- |
+| *Figure X — UI color palette.* |
+
+**Shows:** Base tones, semantic accents, and system states of the interface, with their hexadecimal values.
+
+### B27. diag-animation-layers (Ch. 8)
+
+| ![[ASSETS/Ch08/ch08-diag-animation-layers.png]] |
+| --- |
+| *Figure X — The two animation layers: locomotion, including the fall of the Locked Room collapse, and the seated layer, with the reactions that narrative flags trigger.* |
+
+**Shows:** The locomotion layer with the fall sequence, and the seated layer with the four reactions triggered by flags.
+
+> Note: Low resolution (1223 × 417). Re-export from `8 - Digital Prototyping/IMAGES/DIAGRAMS/SVG/Figure_animation_layers.svg`.
