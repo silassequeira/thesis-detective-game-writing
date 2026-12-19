@@ -1,6 +1,18 @@
 # ★ IMAGES
 
-Every figure box from Chapters 5–8, in reading order, ready to paste. Sources: Ch. 5 (Revised v2), Ch. 6 (Revised v2), Ch. 7 (Revision v1), Ch. 8 (Draft v2.2). "Note" lines are for you, not for pasting.
+Every figure box from Chapters 4–9, in reading order, ready to paste. Sources: Ch. 4 (Revised v1), Ch. 5 (Revised v2), Ch. 6 (Revised v2), Ch. 7 (Revision v2), Ch. 8 (Draft v2.2), Ch. 9 (Draft v4.1). "Note" lines are for you, not for pasting.
+
+---
+
+## Chapter 4 — Design Proposal
+
+**ch04-diag-five-systems**
+
+| *Diagram to be generated* |
+| --- |
+| *Figure X — How the five systems depend on one another.* |
+
+> Note: no image yet. See ★ DIAGRAMS.
 
 ---
 
@@ -16,7 +28,7 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 
 | ![[ASSETS/Ch05/ch05-art-arthur.png]] |
 | --- |
-| *Figure X — Arthur Concept Art.* |
+| *Figure X — Concept art of Arthur Penhaligon.* |
 
 **ch05-evid-case-photographs**
 
@@ -28,9 +40,7 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 
 | ![[ASSETS/Ch05/ch05-evid-physical-evidence.png]] |
 | --- |
-| *Figure X — Physical evidence: the revolver (E1), the projectile (E2), the hoodie (E3), the Somnoryl-μ vials (E15), Elara's prescription vial (E13), the wallet (E17), and Thorne's note (TN).* |
-
-> Note: Check: the image also shows the tapes (EC, FL, CSU, MU, CONF_TAPE), AI, AV, KEYS and LDN, which the caption does not list.
+| *Figure X — Physical items in the case: evidence (E1, E2, E3, E13, E15, E17), Stoker's medical items (AI, AV), department tapes (EC, FL, CSU, MU), notes (TN, LDN), the Locked Room keys (KEYS), and Kae's confession tape (CONF_TAPE).* |
 
 **ch05-art-kae-elara**
 
@@ -48,19 +58,19 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 
 | ![[ASSETS/Ch05/ch05-evid-crime-scene-map.png]] |
 | --- |
-| *Figure X — Map of the Crime Scene.* |
+| *Figure X — Map of the crime scene.* |
 
 **ch05-evid-wallet-contents**
 
 | ![[ASSETS/Ch05/ch05-evid-wallet-contents.png]] |
 | --- |
-| *Figure X — E17 wallet (left) and its contents (right).* |
+| *Figure X — The wallet (E17, left) and its contents (right).* |
 
 **ch05-diag-case-timeline**
 
 | ![[ASSETS/Ch05/ch05-diag-case-timeline.png]] |
 | --- |
-| *Figure X — Diagram of the Timeline.* |
+| *Figure X — Timeline of the case.* |
 
 > Note: Hand-drawn draft. A clean version is specified in ★ DIAGRAMS.
 
@@ -144,13 +154,13 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 
 | ![[ASSETS/Ch07/ch07-diag-mindmap-architecture.png]] |
 | --- |
-| *Figure X — Mind Map of the System Architecture.* |
+| *Figure X — Mind map of the system architecture.* |
 
 **ch07-diag-mindmap-player-actions**
 
 | ![[ASSETS/Ch07/ch07-diag-mindmap-player-actions.png]] |
 | --- |
-| *Figure X — Mind Map of the Player's Actions.* |
+| *Figure X — Mind map of the player's actions.* |
 
 **ch07-diag-petri-paper-draft**
 
@@ -168,73 +178,73 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 
 | ![[ASSETS/Ch07/ch07-diag-petri-rooms-sequences.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the Rooms and Sequences.* |
+| *Figure X — Petri net diagram of the rooms and sequences.* |
 
 **ch07-diag-petri-miller-interactions**
 
 | ![[ASSETS/Ch07/ch07-diag-petri-miller-interactions.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of Interactions with Miller.* |
+| *Figure X — Petri net diagram of the interactions with Miller.* |
 
 **ch07-diag-petri-trace-01-initial-sequence**
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-01-initial-sequence.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the Initial Linear Sequence.* |
+| *Figure X — Petri net diagram of the initial linear sequence.* |
 
 **ch07-diag-petri-trace-02-equip-pe**
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-02-equip-pe.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of Equipping PE in Slot B.* |
+| *Figure X — Petri net diagram of equipping Elara's portrait (PE) in Slot B.* |
 
 **ch07-diag-petri-trace-03-computer**
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-03-computer.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the computer terminal.* |
+| *Figure X — Petri net diagram of the computer terminal.* |
 
 **ch07-diag-petri-trace-04-trace-inquiry**
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-04-trace-inquiry.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the Observation Room and Inquiry for E4-TRACE.* |
+| *Figure X — Petri net diagram of the Observation Room and the Inquiry for the trace analysis (E4-TRACE).* |
 
 **ch07-diag-petri-trace-05-ir-locked**
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-05-ir-locked.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the Interrogation Room Locked.* |
+| *Figure X — Petri net diagram of the locked Interrogation Room.* |
 
 **ch07-diag-petri-trace-06-request-elara**
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-06-request-elara.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of Requesting to bring in Elara for Interrogation.* |
+| *Figure X — Petri net diagram of requesting to bring Elara in for interrogation.* |
 
 **ch07-diag-petri-trace-07-ir-elara**
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-07-ir-elara.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the Interrogation Room with Elara.* |
+| *Figure X — Petri net diagram of the Interrogation Room with Elara.* |
 
 **ch07-diag-petri-trace-08-advance-time**
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-08-advance-time.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the Advancing the time 4h.* |
+| *Figure X — Petri net diagram of advancing the time by 4 hours.* |
 
 **ch07-diag-petri-trace-09-trace-report**
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-09-trace-report.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of going back to get Trace Report.* |
+| *Figure X — Petri net diagram of going back for the trace report.* |
 
 **ch07-diag-petri-trace-full**
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-full.png]] |
 | --- |
-| *Figure X — Full Petri-Net Diagram of the Trace.* |
+| *Figure X — Full Petri net diagram of the trace.* |
 
 **ch07-diag-petri-outcome-sequence**
 
@@ -252,13 +262,13 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 
 | ![[ASSETS/Ch07/ch07-diag-petri-dream-sequence.png]] |
 | --- |
-| *Figure X — Dream Sequence and the different ways to trigger the sequence: 1. Dream Sequence; 2. Inside the Bathroom; 3. Anywhere else.* |
+| *Figure X — The Dream Sequence and the ways to trigger it: (1) the sequence itself, (2) inside the Bathroom, and (3) anywhere else.* |
 
 **ch07-diag-system-overview**
 
 | *Image to be added* |
 | --- |
-| *Figure X — System Overview Diagram.* |
+| *Figure X — Overview of the dialogue system.* |
 
 > Note: no image yet. See ★ DIAGRAMS.
 
@@ -266,7 +276,7 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 
 | *Image to be added* |
 | --- |
-| *Figure X — The player interaction loop diagram.* |
+| *Figure X — The player interaction loop.* |
 
 > Note: no image yet. See ★ DIAGRAMS.
 
@@ -274,73 +284,73 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 
 | ![[ASSETS/Ch07/ch07-ui-evidence-cards.png]] |
 | --- |
-| *Figure X — Evidence Cards.* |
+| *Figure X — Evidence cards.* |
 
 **ch07-ui-iter1-dialogue-inventory**
 
 | ![[ASSETS/Ch07/ch07-ui-iter1-dialogue-inventory.png]] |
 | --- |
-| *Figure X — First Iteration Layout Design: Left side - dialogue and the two slots; Right side inventory and the clock.* |
+| *Figure X — First iteration layout: dialogue and the two slots on the left, inventory and clock on the right.* |
 
 **ch07-ui-iter1-inventory**
 
 | ![[ASSETS/Ch07/ch07-ui-iter1-inventory.png]] |
 | --- |
-| *Figure X — First Iteration Layout Design: Inventory Layout.* |
+| *Figure X — First iteration layout: inventory folder.* |
 
 **ch07-ui-iter1-inspection**
 
 | ![[ASSETS/Ch07/ch07-ui-iter1-inspection.png]] |
 | --- |
-| *Figure X — First Iteration Layout Design: Inspection panel.* |
+| *Figure X — First iteration layout: inspection panel.* |
 
 **ch07-ui-iter2-dialogue-panel**
 
 | ![[ASSETS/Ch07/ch07-ui-iter2-dialogue-panel.png]] |
 | --- |
-| *Figure X — Second Iteration Layout Design: Main Dialogue/Interaction panel.* |
+| *Figure X — Second iteration layout: main dialogue and interaction panel.* |
 
 **ch07-ui-iter2-conversation-archive**
 
 | ![[ASSETS/Ch07/ch07-ui-iter2-conversation-archive.png]] |
 | --- |
-| *Figure X — Second Iteration Layout Design: Conversation Archive.* |
+| *Figure X — Second iteration layout: conversation archive.* |
 
 **ch07-ui-iter2-inventory**
 
 | ![[ASSETS/Ch07/ch07-ui-iter2-inventory.png]] |
 | --- |
-| *Figure X — Second Iteration Layout Design: Inventory.* |
+| *Figure X — Second iteration layout: inventory.* |
 
 **ch07-ui-iter2-inventory-folder**
 
 | ![[ASSETS/Ch07/ch07-ui-iter2-inventory-folder.png]] |
 | --- |
-| *Figure X — Second Iteration Layout Design: Inventory Folder.* |
+| *Figure X — Second iteration layout: inventory folder.* |
 
 **ch07-ui-iter2-inspect-mode**
 
 | ![[ASSETS/Ch07/ch07-ui-iter2-inspect-mode.png]] |
 | --- |
-| *Figure X — Second Iteration Layout Design: Inspect Mode.* |
+| *Figure X — Second iteration layout: inspect mode.* |
 
 **ch07-ui-iter2-read-mode**
 
 | ![[ASSETS/Ch07/ch07-ui-iter2-read-mode.png]] |
 | --- |
-| *Figure X — Second Iteration Layout Design: Read Mode.* |
+| *Figure X — Second iteration layout: read mode.* |
 
 **ch07-ui-web-dialogue**
 
 | ![[ASSETS/Ch07/ch07-ui-web-dialogue.png]] |
 | --- |
-| *Figure X — Second Iteration Layout Design: Dialogue Panel HTML, CSS, JavaScript adaptation.* |
+| *Figure X — Second iteration layout: dialogue panel in HTML, CSS, and JavaScript.* |
 
 **ch07-ui-web-inventory**
 
 | ![[ASSETS/Ch07/ch07-ui-web-inventory.png]] |
 | --- |
-| *Figure X — Second Iteration Layout Design: Inventory UI HTML, CSS, JavaScript adaptation.* |
+| *Figure X — Second iteration layout: inventory in HTML, CSS, and JavaScript.* |
 
 ---
 
@@ -482,24 +492,21 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 | ![[ASSETS/Ch08/ch08-ui-terminal-dragging-report.png]] |
 | *Figure X — The computer terminal: the folder view, and a report being dragged to a slot.* |
 
-**ch08-ui-inventory-folder-view · ch08-ui-inspect-mode · ch08-ui-read-mode · ch08-ui-conversation-archive**
+**ch08-ui-inventory-inspect-read-archive**
 
-| ![[ASSETS/Ch08/ch08-ui-inventory-folder-view.png]] |
+| ![[ASSETS/Ch08/ch08-ui-inventory-inspect-read-archive.png]] |
 | --- |
-| ![[ASSETS/Ch08/ch08-ui-inspect-mode.png]] |
-| ![[ASSETS/Ch08/ch08-ui-read-mode.png]] |
-| ![[ASSETS/Ch08/ch08-ui-conversation-archive.png]] |
 | *Figure X — Inventory with folders, inspect mode with a note, read mode, and the archive.* |
 
-**ch08-ui-inventory-pending-evidence · ch08-ui-bathroom-door-actions · ch08-ui-terminal-no-match · ch08-ui-slip-label · ch08-env-evidence-pickup-prompt**
+> Note: single combined image from "★ Edited In Figma", as used in Chapter 8. The separate screenshots it replaces are still in ASSETS/Ch08.
 
-| ![[ASSETS/Ch08/ch08-ui-inventory-pending-evidence.png]] |
+**ch08-ui-procedural-signals**
+
+| ![[ASSETS/Ch08/ch08-ui-procedural-signals.png]] |
 | --- |
-| ![[ASSETS/Ch08/ch08-ui-bathroom-door-actions.png]] |
-| ![[ASSETS/Ch08/ch08-ui-terminal-no-match.png]] |
-| ![[ASSETS/Ch08/ch08-ui-slip-label.png]] |
-| ![[ASSETS/Ch08/ch08-env-evidence-pickup-prompt.png]] |
 | *Figure X — Procedural signals: a pending report behind its hourglass; a ready world action that names the items it will use, beside an unavailable one marked by a dim red edge; the terminal's mismatch message; and, in the dialogue, the raw slip label and the prompt to equip evidence.* |
+
+> Note: single combined image from "★ Edited In Figma", as used in Chapter 8. The separate screenshots it replaces are still in ASSETS/Ch08.
 
 **ch08-ui-clock-wait-panel**
 
@@ -526,16 +533,13 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 | --- |
 | *Figure X — The precinct from above: the floor plan used as a blueprint, and the six rooms built on it, with their doorways and the stairs to the ending.* |
 
-**ch08-env-evidence-room · ch08-env-corridor · ch08-env-observation-room · ch08-env-interrogation-room · ch08-env-bathroom · ch08-env-locked-room**
+**ch08-env-six-rooms**
 
-| ![[ASSETS/Ch08/ch08-env-evidence-room.png]] |
+| ![[ASSETS/Ch08/ch08-env-six-rooms.png]] |
 | --- |
-| ![[ASSETS/Ch08/ch08-env-corridor.png]] |
-| ![[ASSETS/Ch08/ch08-env-observation-room.png]] |
-| ![[ASSETS/Ch08/ch08-env-interrogation-room.png]] |
-| ![[ASSETS/Ch08/ch08-env-bathroom.png]] |
-| ![[ASSETS/Ch08/ch08-env-locked-room.png]] |
 | *Figure X — The six rooms in play: the Evidence Room, the Corridor, the Observation Room, the Interrogation Room, the Bathroom, and the Locked Room.* |
+
+> Note: single combined image from "★ Edited In Figma", as used in Chapter 8. The separate screenshots it replaces are still in ASSETS/Ch08.
 
 **ch08-env-bathroom-door-outline**
 
@@ -549,28 +553,29 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 | --- |
 | *Figure X — Room visibility seen from above in the editor: with Stoker in the Evidence Room, only that room is lit; in the Interrogation Room, the Observation Room stays visible beside it.* |
 
-**ch08-ui-main-menu · ch08-ui-intro-video · ch08-ui-miller-briefing**
+**ch08-ui-menu-intro-briefing**
 
-| ![[ASSETS/Ch08/ch08-ui-main-menu.png]] |
+| ![[ASSETS/Ch08/ch08-ui-menu-intro-briefing.png]] |
 | --- |
-| ![[ASSETS/Ch08/ch08-ui-intro-video.png]] |
-| ![[ASSETS/Ch08/ch08-ui-miller-briefing.png]] |
 | *Figure X — The main menu, a frame of the introductory video with Stoker's diary, and Miller's opening briefing.* |
 
-**ch08-env-dream-stoker-alone · ch08-env-dream-entity-approach · ch08-env-dream-entity-speaking · ch08-editor-dream-scene**
+> Note: single combined image from "★ Edited In Figma", as used in Chapter 8. The separate screenshots it replaces are still in ASSETS/Ch08.
 
-| ![[ASSETS/Ch08/ch08-env-dream-stoker-alone.png]] |
+**ch08-env-dream-chamber**
+
+| ![[ASSETS/Ch08/ch08-env-dream-chamber.png]] |
 | --- |
-| ![[ASSETS/Ch08/ch08-env-dream-entity-approach.png]] |
-| ![[ASSETS/Ch08/ch08-env-dream-entity-speaking.png]] |
-| ![[ASSETS/Ch08/ch08-editor-dream-scene.png]] |
 | *Figure X — The dream chamber: Stoker alone in the dark; the glowing entity beside him; the entity speaking; and the scene in the editor.* |
 
-**ch08-env-cells**
+> Note: single combined image from "★ Edited In Figma", as used in Chapter 8. The separate screenshots it replaces are still in ASSETS/Ch08.
 
-| ![[ASSETS/Ch08/ch08-env-cells.png]] |
+**ch08-env-cells-outcome**
+
+| ![[ASSETS/Ch08/ch08-env-cells-outcome.png]] |
 | --- |
-| *Figure X — The cells built into the interrogation wing: Stoker at Elara's cell door, with the shadow of the bars falling on suspect and detective; the cells laid over the precinct's floor plan; and the light probes of the scene in the editor.* |
+| *Figure X — The cells built into the interrogation wing: Miller approaching Stoker for the outcome dialogue; the cells laid over the precinct's floor plan; Stoker at Elara's cell door, with the shadow of the bars falling on suspect and detective.* |
+
+> Note: single combined image from "★ Edited In Figma", as used in Chapter 8. The separate screenshots it replaces are still in ASSETS/Ch08.
 
 **ch08-art-ending-panels**
 
@@ -584,7 +589,7 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 | --- |
 | ![[ASSETS/Ch08/ch08-env-evidence-room.png]] |
 | ![[ASSETS/Ch08/ch08-env-ending-lights.png]] |
-| *Figure X — Lighting the precinct: the light probes distributed across the rooms in the editor, the cold window light against the warm lamps of the Evidence Room and the dynamic lights being cast in the Ending Sequence Scene.* |
+| *Figure X — Lighting the precinct: the light probes distributed across the rooms in the editor, the cold window light against the warm lamps of the Evidence Room, and the dynamic lights of the ending scene.* |
 
 **ch08-env-camera-framing**
 
@@ -611,3 +616,23 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 | ![[ASSETS/Ch08/ch08-env-development-phases.png]] |
 | --- |
 | *Figure X — The prototype across its development phases in 2026, from left to right and top to bottom: the first OnGUI dialogue prototype (11 May), the computer terminal (8 June), the lit precinct (9 June), the accusation (24 June), object outlines and the interaction panel (23 July), and the character models and interface of Build 2.7.* |
+
+---
+
+## Chapter 9 — Playtesting and Evaluation
+
+**ch09-playtest-session-setup**
+
+| *Image to be added: a playtest session setup* |
+| --- |
+| *Figure X — A playtest session: the build running on the author's laptop beside the printed case folder and notebook.* |
+
+> Note: no image yet. A photo of a session or a staged reconstruction is needed.
+
+**ch09-playtest-case-folder**
+
+| *Image to be added: the contents of the printed case folder laid out* |
+| --- |
+| *Figure X — The printed case folder: starter reports, photographs, portraits, and physical evidence items.* |
+
+> Note: no image yet. A photo is needed.

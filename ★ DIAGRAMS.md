@@ -1,6 +1,6 @@
 # ★ DIAGRAMS
 
-Diagrams for Chapters 5–8. Part A lists those still to be generated, with prompts. Part B lists those that already have an image, with what each one must show.
+Diagrams for Chapters 4–8. Part A lists those still to be generated, with prompts. Part B lists those that already have an image, with what each one must show.
 
 **Shared style (add to every prompt):** clean flat vector diagram, white background, dark gray lines and text, one muted accent color, sans-serif labels large enough to read on an A4 page, US English, no title inside the image, landscape 16:9. Use only the labels given; do not invent content.
 
@@ -12,7 +12,7 @@ Diagrams for Chapters 5–8. Part A lists those still to be generated, with prom
 
 | ![[ASSETS/Ch05/ch05-diag-case-timeline.png]] |
 | --- |
-| *Figure X — Diagram of the Timeline.* |
+| *Figure X — Timeline of the case.* |
 
 The image above is your hand-drawn draft, kept until the clean version exists.
 
@@ -56,7 +56,7 @@ Add a dashed bypass from layer 1 to "Failure", labeled "reckless conduct or expi
 
 | *Diagram to be generated* |
 | --- |
-| *Figure X — System Overview Diagram.* |
+| *Figure X — Overview of the dialogue system.* |
 
 **Prompt:** A diagram with three columns.
 
@@ -70,7 +70,7 @@ Arrows: the proposal is read against the chains, memory, and flags; slip events 
 
 | *Diagram to be generated* |
 | --- |
-| *Figure X — The player interaction loop diagram.* |
+| *Figure X — The player interaction loop.* |
 
 **Prompt:** A circular five-step loop with clockwise arrows.
 
@@ -81,6 +81,19 @@ Arrows: the proposal is read against the chains, memory, and flags; slip events 
 5. "World reacts": flags and new evidence open or close chains
 
 Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constraints". Center label: "The system never declares a hypothesis correct".
+
+### A5. How the five systems depend on one another (Ch. 4, Section 4.2)
+
+| *Diagram to be generated* |
+| --- |
+| *Figure X — How the five systems depend on one another.* |
+
+**Prompt:** A layered diagram with five labeled nodes and arrows.
+
+- Bottom, as the base: "Multi-Item Clue System", with the note "evidence: the material every other system works with".
+- Center, largest: "Two-Slot Epistemic Interaction System", with the note "the single gesture that puts evidence to use". An arrow from the clue system feeds it.
+- Left and right of the center, pointing at it as costs: "Patience System" (note "social cost of arguing badly") and "Window of Opportunity" (note "temporal cost of acting and waiting").
+- Top: "Dream Sequence" (note "symbolic material"). An arrow from the two slots enters it; a dashed arrow returns from it to the clue system, labeled "can change how the waking evidence is read".
 
 ---
 
@@ -100,7 +113,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-mindmap-architecture.png]] |
 | --- |
-| *Figure X — Mind Map of the System Architecture.* |
+| *Figure X — Mind map of the system architecture.* |
 
 **Shows:** First mind map: the intended systems of the digital prototype.
 
@@ -108,7 +121,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-mindmap-player-actions.png]] |
 | --- |
-| *Figure X — Mind Map of the Player's Actions.* |
+| *Figure X — Mind map of the player's actions.* |
 
 **Shows:** Second mind map: the actions available to the player.
 
@@ -132,7 +145,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-petri-rooms-sequences.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the Rooms and Sequences.* |
+| *Figure X — Petri net diagram of the rooms and sequences.* |
 
 **Shows:** First net version: rooms, movement, computer, Bathroom, Locked Room, Dream Sequence.
 
@@ -140,7 +153,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-petri-miller-interactions.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of Interactions with Miller.* |
+| *Figure X — Petri net diagram of the interactions with Miller.* |
 
 **Shows:** Second net version: evidence requests, presenting the case, suspect reactions, Miller's angry sequence.
 
@@ -148,7 +161,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-01-initial-sequence.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the Initial Linear Sequence.* |
+| *Figure X — Petri net diagram of the initial linear sequence.* |
 
 **Shows:** GameStarts, both Miller briefings, case folder, free movement, clock start.
 
@@ -156,7 +169,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-02-equip-pe.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of Equipping PE in Slot B.* |
+| *Figure X — Petri net diagram of equipping Elara's portrait (PE) in Slot B.* |
 
 **Shows:** Inventory opens, PE selected and equipped in Slot B.
 
@@ -164,7 +177,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-03-computer.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the computer terminal.* |
+| *Figure X — Petri net diagram of the computer terminal.* |
 
 **Shows:** Computer and Medical Unit tape produce E4R, then E4-C.
 
@@ -172,7 +185,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-04-trace-inquiry.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the Observation Room and Inquiry for E4-TRACE.* |
+| *Figure X — Petri net diagram of the Observation Room and the Inquiry for the trace analysis (E4-TRACE).* |
 
 **Shows:** Observation Room: E4R shown to Miller, trace countdown starts.
 
@@ -180,7 +193,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-05-ir-locked.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the Interrogation Room Locked.* |
+| *Figure X — Petri net diagram of the locked Interrogation Room.* |
 
 **Shows:** Interrogation Room entry denied without a summoned suspect.
 
@@ -188,7 +201,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-06-request-elara.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of Requesting to bring in Elara for Interrogation.* |
+| *Figure X — Petri net diagram of requesting to bring Elara in for interrogation.* |
 
 **Shows:** Miller is shown PE; ELARA_IN_IR is set.
 
@@ -196,7 +209,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-07-ir-elara.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the Interrogation Room with Elara.* |
+| *Figure X — Petri net diagram of the Interrogation Room with Elara.* |
 
 **Shows:** Entry allowed; Elara questioned with the two slots.
 
@@ -204,7 +217,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-08-advance-time.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of the Advancing the time 4h.* |
+| *Figure X — Petri net diagram of advancing the time by 4 hours.* |
 
 **Shows:** Chair and slider advance the clock 4 h.
 
@@ -212,7 +225,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-09-trace-report.png]] |
 | --- |
-| *Figure X — Petri-Net Diagram of going back to get Trace Report.* |
+| *Figure X — Petri net diagram of going back for the trace report.* |
 
 **Shows:** Countdown complete; Miller delivers E4-TRACE.
 
@@ -220,7 +233,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-petri-trace-full.png]] |
 | --- |
-| *Figure X — Full Petri-Net Diagram of the Trace.* |
+| *Figure X — Full Petri net diagram of the trace.* |
 
 **Shows:** The whole trace (steps 1–9) in one view.
 
@@ -244,7 +257,7 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 | ![[ASSETS/Ch07/ch07-diag-petri-dream-sequence.png]] |
 | --- |
-| *Figure X — Dream Sequence and the different ways to trigger the sequence: 1. Dream Sequence; 2. Inside the Bathroom; 3. Anywhere else.* |
+| *Figure X — The Dream Sequence and the ways to trigger it: (1) the sequence itself, (2) inside the Bathroom, and (3) anywhere else.* |
 
 **Shows:** Trigger and the Dream Sequence, Bathroom return, and return anywhere else.
 

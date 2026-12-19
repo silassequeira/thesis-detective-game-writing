@@ -14,7 +14,7 @@ The appendices are grouped by research stage, in the same order as the chapters,
 
 | Appendix | Title | Referenced in | Status | Source material in the repo |
 | --- | --- | --- | --- | --- |
-| A | Original Design Proposal | 5.2.1; 6.4.3 (bluffing, bribing, threatening) | ☐ | The January 2026 proposal delivery (not in this repo) |
+| A | Original Design Proposal | 5.2.1; 6.4.3 (bluffing, bribing, threatening); 7.4.1 (isometric 3D view) | ☐ | The January 2026 proposal delivery (not in this repo) |
 | B.1 | Evidence index: identifiers, titles, how each item is obtained | 5.2.2 (×2); 6.2.2; 6.2.3 (identifiers, request pairings, reports) | ☐ | `🌀 - GENERAL CONTEXT REFERENCE MD/Context - Evidence IDs.md` |
 | B.2 | The evidence corpus (every report reproduced) | 5.2.2; 6.2.2 | ☐ | `🌀 - GENERAL CONTEXT REFERENCE MD/Context - All PDF Reports.md` |
 | C.1 | Rehearsal tutorial sheet | 6.1 | ☐ | — |
@@ -25,7 +25,7 @@ The appendices are grouped by research stage, in the same order as the chapters,
 | E.1 | Full Petri net | 7.2.2 (Figure caption) | ☐ | `7 - Narrative System Design/CONTEXT/Context - Petri Net Full Modelling the Main System/Modelling the Main System_FULL.drawio` |
 | E.2 | State-machine reference | 7.2.3 | ☐ | `7 - Narrative System Design/CONTEXT/Context - state_machine_reference.md` |
 | E.3 | Planned ending reaction and outcome tables | 7.2.5 | ☐ | The Petri net (E.1) |
-| F | Implementation reference (Build 2.7) | Chapter 8 intro; 8.1.2; 8.1.6; 8.3.1; 8.3.3; 8.4; 8.4.8 | ◐ | Written below (F.1–F.12); gaps noted in each part |
+| F | Implementation reference (Build 2.7) | Chapter 8 intro; 8.1.2; 8.1.6; 8.3.1; 8.3.3; 8.4; 8.4.8; 8.5.1; 8.5.3 | ◐ | Written below (F.1–F.13); gaps noted in each part |
 | G.1 | Contents of the printed case folder | 9.1.2 (Figure X too) | ☐ | — |
 | G.2 | Playtest questionnaire | 9.1.2; 9.1.4 | ☐ | `9 - Playtesting/CONTEXT/Forms/` |
 | G.3 | Questionnaire mapping to the lenses and the Player Experience Inventory | 9.1.6 | ◐ | Written below (draft, from Ch. 9 v3.1) |
@@ -56,11 +56,13 @@ The appendices are grouped by research stage, in the same order as the chapters,
 - A consent script or information sheet, if Chapter 3 describes consent in detail.
 - Sample excerpts of the playtest logs (`9 - Playtesting/CONTEXT/Logs/`), to show what the logger records (8.1.8, 9.1.4).
 
+- 8.5.3, "The full dated timeline is provided in Appendix X" → F.13.
+
 ---
 
 ## Appendix A: Original Design Proposal
 
-*[Author note: to add. Referenced in 5.2.1 ("The original proposal is documented in Appendix X") and 6.4.3 (the original proposal allowed bluffing, bribing and threatening). Suggested content: summary of the small-town missing-person proposal, its systems, and its concept art.]*
+*[Author note: to add. Referenced in 5.2.1 ("The original proposal is documented in Appendix X") and 6.4.3 (the original proposal allowed bluffing, bribing, and threatening), and 7.4.1 (the original proposal imagined navigation in an isometric 3D view; make sure the appendix shows it). Suggested content: summary of the small-town missing-person proposal, its systems, and its concept art.]*
 
 ---
 
@@ -633,6 +635,32 @@ Dream return (`SceneReturnHandler`, `DreamSessionData.ReturnRoom`): Bathroom set
 
 *Table X. Implementation status of the authored case in Build 2.7.*
 
+### F.13 Mechanisms Added to the Dialogue System (dated list)
+
+*[Author note: moved from Section 8.5.3, which keeps the grouped table.]*
+
+| When (2026) | Mechanism | What it changed | Prompted by |
+| --- | --- | --- | --- |
+|27 May|In-game clock|An internal clock with time warnings and expiry, against which conversations, processing, and cooldowns are measured|Completing the planned loop|
+|11 June|Accusation chains and exit marker|Miller's confrontation chains lead to the endings; a question marked as an exit lets a character end the conversation|Completing the planned loop|
+|16 June|Consequence of exhausted patience|When Miller's patience runs out, he approaches the player and forces the accusation, which can end in dismissal|Completing the planned loop|
+|23 June|Patience cooldown|A character whose patience is exhausted is unavailable for a period of in-game time and then restored|Completing the planned loop|
+|28 June|Paired triggers and Inquiry slips|A question can require its first trigger item together with any one of the others; slips fire from Inquiry steps as well as Confrontation|Authoring the chains|
+|30 June|Revival, reset packages, weak question on entry|A broken chain can be taken up again; reset packages reopen chains and clear flags after a cooldown; a chain can show its weak question on entry; Elara and Miller gain low-patience lines|Authoring the chains|
+|31 August to 3 September|Three-step accusation and endings|The accusation became three steps leading to four ending paths, with Miller's approach and the overrides for reactions and outcomes (Section 8.2)|Second expansion phase|
+|3 September|Bookmarks and resume|A chain remembers the question and evidence at which it stopped and is offered again when the slots are empty|Second expansion phase|
+|4 September; 19 October|Suppression rules|Chains and interactions are retired once flags show them obsolete; the rules moved to a central database on 19 October|Second expansion phase; early playtests|
+|29 September|Conversation exits through responses|A character's response, not only a question, can close the dialogue panel, so narrative states can be gated cleanly during a conversation|Second expansion phase|
+|9 October|Escalating patience|Depletions are counted, and warnings precede the forced accusation: Miller's warning chains and Kae's low-patience lines|Early playtests: in ET-02 and ET-03 Miller's angry sequence fired with no warning|
+|14 October|Weak questions written|Weak questions and diminished responses written across Elara's and Kae's chains|Early playtests|
+|15 October|Narrative rules and deferred slips|A flag manager plays scripted dialogue when flags are set; slip events wait until the character has finished answering|Early playtests|
+|3 to 4 November|Ranking and question markers|Nine levels of question priority; questions can be non-advancing, consumable, or hidden inside a chain; actions let the player leave a chain|First playtests|
+|4 to 8 November|Combination interactions|More than 150 two-item interactions across Elara, Kae, and Miller, generated with a batch tool|First playtests|
+|9 November|Strength contributions|Each question contributes its own strength in place of a fixed threshold, and narrative rules for Kae's confession and the anonymous tip read it|First playtests|
+|16 November|Alibi chains and Elara's narrative rules|One chain each for Elara's and Kae's alibis, and flag-driven sequences for Elara|First playtests|
+
+*Table X. Mechanisms added to the dialogue system after the 12 May 2026 codebase, in order of appearance. Dates are taken from the project's commit history.*
+
 ---
 
 ## Appendix G: Playtesting Materials
@@ -694,7 +722,7 @@ _Table X. Playtest questionnaire items by lens and by the Player Experience Inve
 |Slip events wait until the character finishes speaking; the anonymous tip (E14R) plays as a scene|Technical, to support the narrative rules|
 |Thirteen event-driven music cues|Planned; many moments had no cue|
 |The Locked Room countdown cut from 30 to 25 seconds|The challenge was not felt; 25 seconds also fits the heartbeat cue that plays during the countdown|
-|The keys gated behind questioning the suspects; Thorne's archive of reports placed in the Locked Room|*[Author note: reason not recorded; confirm.]* In ET-02 the room was easy to reach and held nothing relevant to the case|
+|The keys gated behind questioning the suspects; Thorne's archive of reports placed in the Locked Room|In ET-02 the room was easy to reach and held nothing relevant to the case, so surviving it brought no reward. The archive gives players another way of obtaining the reports, and the gate makes them explore the dialogue before earning it|
 |The playtest logger completed|Instrumentation for the main phases|
 
 _Table X. Changes made after the early playtests._
@@ -806,7 +834,7 @@ _Table X. Facilitator interventions by type, from the tagged observation notes._
 |Did the evidence images help players find items? (7.4.2)|Only partly: they did not tell players which card was new, and physical items were confused with photographs.|9.6.1; 9.6.3|
 |Did players know why a suspect shut down? (8.3.5)|When they had argued badly, yes. When a valid pair was unrecognized, no.|9.6.1|
 |Did the memo shape play? (8.3.8)|It set a cautious, read-first style and was the reference players returned to. It lacked two instructions that every second-phase session needed, and its guiding question went unremarked.|9.6.1|
-|Did the dream change anyone's theory? (8.5.1)|No. No respondent entered it, and the two players who did had a settled theory or none.|9.6.2|
+|Did the dream change anyone's theory? (8.5.1)|No. No respondent entered it, and the two sessions that did (ET-01 and PT-08) had a settled theory or none.|9.6.2|
 |Does the four-report gate work as intended? (8.2.4)|It sent players back to the request systems, but only one found the August complaint through his own reasoning.|9.6.1|
 |Does the accusation cover players' actual theories? (7.2.5, 8.2.4)|Not fully. In four of the seven main-session accusations, a pair the player intended at some step was not accepted (PT-02, PT-03, PT-05, PT-06), and in a fifth a bug hid a valid option (PT-04; Appendix X).|9.6.2; G.6|
 

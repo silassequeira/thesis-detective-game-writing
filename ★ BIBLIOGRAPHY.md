@@ -136,6 +136,12 @@ Sipiora, P., & Baumlin, J. S. (Eds.). (2002). *Rhetoric and kairos: Essays in hi
 
 Vanden Abeele, V., Spiel, K., Nacke, L., Johnson, D., & Gerling, K. (2020). Development and validation of the player experience inventory: A scale to measure player experiences at the level of functional and psychosocial consequences. *International Journal of Human-Computer Studies*, 135, 102370. *[Cited in 9.1.6.]*
 
+*[To add: **Machinations** is named and described in 7.2.2 without a source. Likely reference: Adams, E., & Dormans, J. (2012). Game mechanics: Advanced game design. New Riders. Check before citing.]*
+
+*[To add: **Statecharts** are named in 7.2.2 without their own source. Likely reference: Harel, D. (1987). Statecharts: A visual formalism for complex systems. Science of Computer Programming, 8(3), 231–274. Check before citing.]*
+
+*[To add: **epistemic agency** is defined in 4.1.2 without a citation, although it is the central concept of the thesis. Add the source the definition draws on.]*
+
 ## Ludography and Media (To Complete)
 
 *[Note: games, series and tools named in Chapters 4–9 that have no entry yet. Decide with your advisors whether these go in a separate Ludography section (common in game studies) and in which format. Details below are a starting point; confirm developer, publisher and year before submission.]*
