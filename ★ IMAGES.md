@@ -70,6 +70,12 @@ Every figure box from Chapters 5–8, in reading order, ready to paste. Sources:
 | --- |
 | *Figure X — Concept art of Captain Miller Turner (left) and Detective Julian Hammond Stoker (right).* |
 
+**ch05-diag-convergence-architecture**
+
+| ![[ASSETS/Ch05/ch05-diag-convergence-architecture.png]] |
+| --- |
+| *Figure X — Convergence architecture: investigative variation, interpretive convergence, and resolution variation. The dashed line marks an accusation forced before the player is ready.* |
+
 ---
 
 ## Chapter 6 — Early Design Rehearsals

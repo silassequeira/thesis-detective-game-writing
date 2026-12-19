@@ -38,11 +38,11 @@ The image above is your hand-drawn draft, kept until the clean version exists.
 
 ### A2. Convergence architecture (Ch. 5, Section 5.5.1)
 
-| *Diagram to be generated* |
+| ![[ASSETS/Ch05/ch05-diag-convergence-architecture.png]] |
 | --- |
-| *Figure X — Convergence architecture: investigative variation, interpretive convergence, and resolution variation.* |
+| *Figure X — Convergence architecture: investigative variation, interpretive convergence, and resolution variation. The dashed line marks an accusation forced before the player is ready.* |
 
-> Note: Chapter 5 has your reminder for this diagram but no figure box or caption. This caption is a proposal.
+> Note: Generated. Chapter 5 still has your reminder in place of the figure box; this caption is a proposal. The image differs from the prompt below in two ways: it runs top to bottom, to match the Chapter 8 diagrams and stay readable on A4, and the dashed path leads to Miller rather than straight to "Failure", because a forced case must still be presented to him (Sections 5.5.2 and 8.2.3). Editable version: `5 - Narrative Design The Authored Case Model/IMAGES/ch05-diag-convergence-architecture.svg`.
 
 **Prompt:** A left-to-right diagram in three labeled layers, wide at the start, narrowing in the middle, then branching into a few outcomes.
 
