@@ -73,6 +73,8 @@ Those chapters are the following files:
 
 > 9. Playtesting and Evaluation
 
+> 10. Discussion and Implications (Still an Early Draft)
+
 > Bibliography (I've already added all the literary references from the state of the art chapter)
 
 > Annexed Documents / Appendix Section (Only added a few of them, It's currently very incomplete)
@@ -81,8 +83,6 @@ Those chapters are the following files:
 ### Chapters that haven't been written
 
 The chapter that aren't yet written consist of: 
-
-> 10. Discussion and Implications 
 
 > 11. Conclusion 
 
