@@ -1,6 +1,6 @@
 # ★ DIAGRAMS
 
-Diagrams for Chapters 4–8. Part A lists those still to be generated, with prompts. Part B lists those that already have an image, with what each one must show.
+Diagrams for Chapters 3–8. Part A lists those still to be generated, with prompts. Part B lists those that already have an image, with what each one must show.
 
 **Shared style (add to every prompt):** clean flat vector diagram, white background, dark gray lines and text, one muted accent color, sans-serif labels large enough to read on an A4 page, US English, no title inside the image, landscape 16:9. Use only the labels given; do not invent content.
 
@@ -94,6 +94,73 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 - Center, largest: "Two-Slot Epistemic Interaction System", with the note "the single gesture that puts evidence to use". An arrow from the clue system feeds it.
 - Left and right of the center, pointing at it as costs: "Patience System" (note "social cost of arguing badly") and "Window of Opportunity" (note "temporal cost of acting and waiting").
 - Top: "Dream Sequence" (note "symbolic material"). An arrow from the two slots enters it; a dashed arrow returns from it to the clue system, labeled "can change how the waking evidence is read".
+
+---
+
+### A6. The research cycle (Ch. 3, Section 3.2.3)
+
+| *Diagram to be generated* |
+| --- |
+| *Figure X — The research cycle (frame, make, enact, reflect) and its passes through the tabletop rehearsals, the planning models, and the digital builds.* |
+
+**Prompt:** Two parts side by side. On the left, a circular loop of four steps with clockwise arrows:
+
+1. "Frame": state what is uncertain
+2. "Make": build the simplest artifact that exposes it
+3. "Enact": let people play with it, or test it against the rules
+4. "Reflect": compare with expectations; decide and record
+
+Mark "Reflect" with the accent color. On the right, three smaller versions of the loop in a row, joined by arrows, each with its period and what it passed on:
+
+- "Tabletop rehearsals" (Feb–Mar 2026) → "Six themes and their design implications"
+- "Planning models" (Mar–May 2026) → "Explicit rules, states, and interface"
+- "Digital builds" (Mar–Nov 2026) → "Findings on participation"
+
+Below the row, a thin bar labeled "Design knowledge: framework, conditions, principles" receives an arrow from each loop. Show the second and third loops overlapping slightly, since planning and implementation ran in parallel.
+
+### A7. 1st semester work plan (Ch. 3, Section 3.4.1)
+
+| *Image to be added: 1st semester work plan* |
+| --- |
+| *Figure X — 1st semester work plan.* |
+
+Replaces the old Figure 29. No week numbers.
+
+**Prompt:** A Gantt chart with months only on the horizontal axis, from September 2025 to January 2026. One row per activity, with these bars:
+
+- A1 State-of-the-Art Study: 13 Oct – 22 Dec 2025
+- A2 Survey of Design Case Studies: 13 Oct – 7 Dec 2025
+- A3 Design Proposal: 15 Sep – 19 Oct 2025, and 22 Dec 2025 – 11 Jan 2026
+- Milestone "Proposal delivered": 12 Jan 2026
+
+### A8. 2nd semester work plan (Ch. 3, Section 3.4.2)
+
+| *Image to be added: 2nd semester work plan* |
+| --- |
+| *Figure X — 2nd semester work plan, until delivery.* |
+
+Replaces the old Figure 30. No week numbers.
+
+**Prompt:** A Gantt chart in the same style as A7, with months only on the horizontal axis, from January 2026 to the submission month. Group the parts of A5, AX, and A6 under a heading row each, with these bars:
+
+- A4 Concept Rehearsal Mockup: 22 Jan – 6 Feb
+- A5 Early Design Rehearsals
+  - A5.1 Workshop design: 6 – 18 Feb; milestone "Pilot session", 6 Feb
+  - A5.2 Sessions and data for concept expansion: 21 Feb – 16 Mar
+  - A5.3 Thematic analysis: 27 Mar – 15 May; milestone "Third version", 28 Aug
+- AX Narrative Redesign and System Modeling (mark as "added to the plan")
+  - AX.1 Narrative redesign: dates to be confirmed
+  - AX.2 System modeling with Petri nets: 2 Mar – 15 May (Petri net itself, 22 Apr – 12 May, in a darker tone)
+- A6 Digital Prototyping
+  - A6.1 Dialogue engine and authoring tools: 8 Mar – 20 Apr
+  - A6.2 Precinct, evidence, and interface: 24 Apr – 23 May
+  - A6.3 Complete investigation and refinement: 18 May – 17 Nov
+- A7 Playtesting: three separate bars, 27 Sep – 6 Oct, 22 – 28 Oct, 17 – 18 Nov
+- A8 Game Design Synthesis: from 19 Nov
+- A9 Reflections and Design Insights: from 19 Nov
+- A10 Dissertation Writing: thin bar throughout, solid from 19 Nov
+
+> Note: confirm AX.1, the end dates of A8 to A10, and the submission month before generating.
 
 ---
 

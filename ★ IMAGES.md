@@ -1,6 +1,34 @@
 # ★ IMAGES
 
-Every figure box from Chapters 4–9, in reading order, ready to paste. Sources: Ch. 4 (Revised v1), Ch. 5 (Revised v2), Ch. 6 (Revised v2), Ch. 7 (Revision v2), Ch. 8 (Draft v2.2), Ch. 9 (Draft v4.1). "Note" lines are for you, not for pasting.
+Every figure box from Chapters 3–9, in reading order, ready to paste. Sources: Ch. 3 (Draft v2), Ch. 4 (Revised v1), Ch. 5 (Revised v2), Ch. 6 (Revised v2), Ch. 7 (Revision v2), Ch. 8 (Draft v2.2), Ch. 9 (Draft v4.1). "Note" lines are for you, not for pasting.
+
+---
+
+## Chapter 3 — Methodology
+
+**ch03-diag-research-cycle**
+
+| *Diagram to be generated* |
+| --- |
+| *Figure X — The research cycle (frame, make, enact, reflect) and its passes through the tabletop rehearsals, the planning models, and the digital builds.* |
+
+> Note: no image yet. See ★ DIAGRAMS, A6.
+
+**ch03-diag-work-plan-sem1**
+
+| *Image to be added: 1st semester work plan* |
+| --- |
+| *Figure X — 1st semester work plan.* |
+
+> Note: no image yet. See ★ DIAGRAMS, A7. Replaces the old Figure 29.
+
+**ch03-diag-work-plan-sem2**
+
+| *Image to be added: 2nd semester work plan* |
+| --- |
+| *Figure X — 2nd semester work plan, until delivery.* |
+
+> Note: no image yet. See ★ DIAGRAMS, A8. Replaces the old Figure 30.
 
 ---
 

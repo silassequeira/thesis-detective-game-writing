@@ -40,6 +40,9 @@ The appendices are grouped by research stage, in the same order as the chapters,
 
 **Specific references to resolve in the final pass**
 
+- 3.6.1, "gave their consent verbally, and could withdraw at any time (Appendix X)" → *[To add: a new appendix with the information given to participants before each study and the consent wording. It would come first, as noted above. If consent was only spoken, write down what was said.]*
+- 3.2.5, table row "Process" (Appendix X) → the appendices with instruments and materials: C, D, F.13, and G.
+- 3.5.1, rehearsal questionnaire (Appendix X) → C.2.
 - 8.1.2, Table caption "full rule list in Appendix X" → F.4. F.4 currently has examples only, not the full rule list.
 - 8.1.6, "Appendix X lists every delayed item" → F.5. F.5 has no list of delayed items yet.
 - 8.3.1, "values in Appendix X" → F.9. 8.3.3, "key bindings in Appendix X" → F.8.

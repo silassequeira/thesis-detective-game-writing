@@ -9,6 +9,8 @@
 
 # Re-ignore any folder named "▤ - DUMP" (and therefore everything inside it)
 **/▤ - DUMP/
+**/🌀 - LITERARY REFERENCES MD/
+**/🌀 - GENERAL CONTEXT REFERENCE MD/
 
 # Optional: Keep the .gitignore file itself tracked in the repo
 !.gitignore
