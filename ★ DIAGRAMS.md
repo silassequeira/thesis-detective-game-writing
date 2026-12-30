@@ -54,9 +54,11 @@ Add a dashed bypass from layer 1 to "Failure", labeled "reckless conduct or expi
 
 ### A3. Dialogue system overview (Ch. 7, Section 7.3.2)
 
-| *Diagram to be generated* |
+| ![[ASSETS/Ch07/ch07-diag-system-overview.png]] |
 | --- |
 | *Figure X — Overview of the dialogue system.* |
+
+> Note: Generated. Editable version: `7 - Narrative System Design/IMAGES/ch07-diag-system-overview.svg`.
 
 **Prompt:** A diagram with three columns.
 
@@ -68,9 +70,11 @@ Arrows: the proposal is read against the chains, memory, and flags; slip events 
 
 ### A4. Player interaction loop (Ch. 7, Section 7.3.2)
 
-| *Diagram to be generated* |
+| ![[ASSETS/Ch07/ch07-diag-player-loop.png]] |
 | --- |
 | *Figure X — The player interaction loop.* |
+
+> Note: Generated. Editable version: `7 - Narrative System Design/IMAGES/ch07-diag-player-loop.svg`.
 
 **Prompt:** A circular five-step loop with clockwise arrows.
 
@@ -84,9 +88,11 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 ### A5. How the five systems depend on one another (Ch. 4, Section 4.2)
 
-| *Diagram to be generated* |
+| ![[ASSETS/Ch04/ch04-diag-five-systems.png]] |
 | --- |
 | *Figure X — How the five systems depend on one another.* |
+
+> Note: Generated. Editable version: `4 - Design Proposal/IMAGES/ch04-diag-five-systems.svg`.
 
 **Prompt:** A layered diagram with five labeled nodes and arrows.
 
@@ -99,9 +105,11 @@ Bracket steps 1–3 as "Material constraints" and steps 4–5 as "Formal constra
 
 ### A6. The research cycle (Ch. 3, Section 3.2.3)
 
-| *Diagram to be generated* |
+| ![[ASSETS/Ch03/ch03-diag-research-cycle.png]] |
 | --- |
 | *Figure X — The research cycle (frame, make, enact, reflect) and its passes through the tabletop rehearsals, the planning models, and the digital builds.* |
+
+> Note: Generated. Editable version: `3 - Methodology/IMAGES/ch03-diag-research-cycle.svg`.
 
 **Prompt:** Two parts side by side. On the left, a circular loop of four steps with clockwise arrows:
 
@@ -141,26 +149,59 @@ Replaces the old Figure 29. No week numbers.
 
 Replaces the old Figure 30. No week numbers.
 
-**Prompt:** A Gantt chart in the same style as A7, with months only on the horizontal axis, from January 2026 to the submission month. Group the parts of A5, AX, and A6 under a heading row each, with these bars:
+**Prompt:** A Gantt chart in the same style as A7 (the diagram above), with months only on the horizontal axis, from January 2026 to the submission month. Group the parts of A5, A6, and A7 under a heading row each, with these bars:
 
 - A4 Concept Rehearsal Mockup: 22 Jan – 6 Feb
 - A5 Early Design Rehearsals
   - A5.1 Workshop design: 6 – 18 Feb; milestone "Pilot session", 6 Feb
   - A5.2 Sessions and data for concept expansion: 21 Feb – 16 Mar
   - A5.3 Thematic analysis: 27 Mar – 15 May; milestone "Third version", 28 Aug
-- AX Narrative Redesign and System Modeling (mark as "added to the plan")
-  - AX.1 Narrative redesign: dates to be confirmed
-  - AX.2 System modeling with Petri nets: 2 Mar – 15 May (Petri net itself, 22 Apr – 12 May, in a darker tone)
-- A6 Digital Prototyping
-  - A6.1 Dialogue engine and authoring tools: 8 Mar – 20 Apr
-  - A6.2 Precinct, evidence, and interface: 24 Apr – 23 May
-  - A6.3 Complete investigation and refinement: 18 May – 17 Nov
-- A7 Playtesting: three separate bars, 27 Sep – 6 Oct, 22 – 28 Oct, 17 – 18 Nov
-- A8 Game Design Synthesis: from 19 Nov
-- A9 Reflections and Design Insights: from 19 Nov
-- A10 Dissertation Writing: thin bar throughout, solid from 19 Nov
+- A6 Narrative Redesign and System Modeling (mark as "added to the plan")
+  - A6.1 Narrative redesign: from 21 Feb, end date to be confirmed
+  - A6.2 System modeling with Petri nets: 2 Mar – 15 May (Petri net itself, 22 Apr – 12 May, in a darker tone)
+- A7 Digital Prototyping
+  - A7.1 Dialogue engine and authoring tools: 8 Mar – 20 Apr
+  - A7.2 Precinct, evidence, and interface: 24 Apr – 23 May
+  - A7.3 Complete investigation and refinement: 18 May – 17 Nov
+- A8 Playtesting: three separate bars, 27 Sep – 6 Oct, 22 – 28 Oct, 17 – 18 Nov
+- A9 Game Design Synthesis: from 19 Nov
+- A10 Reflections and Design Insights: from 19 Nov
+- A11 Dissertation Writing: thin bar throughout, solid from 19 Nov
 
-> Note: confirm AX.1, the end dates of A8 to A10, and the submission month before generating.
+> Note: confirm A6.1, the end dates of A9 to A11, and the submission month before generating.
+
+---
+
+### A9. Work plan in weeks (Ch. 3, Section 3.3)
+
+| ![[ASSETS/Ch03/ch03-diag-work-plan.png]] |
+| --- |
+| *Figure X — Work plan of the project, in weeks (Week 1 begins on 15 September 2025).* |
+
+> Note: Generated. Editable version: `3 - Methodology/IMAGES/ch03-diag-work-plan.svg`. A6.1 and A9 are drawn with a dashed, open end ("End week open" in the legend) until their end weeks are confirmed. A6.1 is drawn up to Week 35, where Chapter 3 ends A6, and A9 up to Week 70.
+
+Replaces A7 and A8, since Chapter 3 now uses one figure and project weeks.
+
+**Prompt:** One Gantt chart with project weeks on the horizontal axis, from Week 1 to Week 70, labeled every five weeks. Above the weeks, a thin row marks the months, from September 2025 (Week 1) to January 2027 (Week 70). One row per activity, with sub-activities indented under a heading row:
+
+- A1 State-of-the-Art Study: Weeks 5–15
+- A2 Survey of Design Case Studies: Weeks 5–12
+- A3 Design Proposal: Weeks 1–5 and 15–17; milestone "Proposal delivered", Week 18
+- A4 Concept Rehearsal Mockup: Weeks 19–21
+- A5 Early Design Rehearsals
+  - A5.1 Workshop design: Weeks 21–23; milestone "Pilot session", Week 21
+  - A5.2 Sessions: Weeks 23–27
+  - A5.3 Thematic analysis: Weeks 28–35; milestone "Third version", Week 50
+- A6 Narrative Redesign and System Modeling
+  - A6.1 Narrative redesign: from Week 23, end week to be confirmed
+  - A6.2 System modeling: Weeks 25–35 (Petri net, Weeks 32–35, in a darker tone)
+- A7 Digital Prototyping
+  - A7.1 Dialogue engine and authoring tools: Weeks 25–32
+  - A7.2 Precinct, evidence, and interface: Weeks 32–36
+  - A7.3 Complete investigation and refinement: Weeks 36–62
+- A8 Playtesting: three separate bars, Weeks 54–56, 58–59, and 62
+- A9 Game Design Synthesis: from Week 62, end week to be confirmed
+- A10 Dissertation Writing: thin bar throughout, solid in Weeks 62–70; milestone "Delivery", Week 70
 
 ---
 

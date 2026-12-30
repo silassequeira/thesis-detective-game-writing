@@ -173,6 +173,9 @@ Dialogue with kae
 
 [COMBINATION]  E8R + E10R
 
+> Before starting the E6R, they were switching fast using the Quick Menu to change between these inputs:  E16R + E18R; E16R + E10R/E10-B/E10; E10 + E10R; E10R + E8R; They were all related tho, they were previously trying to trigger the Height Shooter Chain, which they would never be able to since they never set the "FLAG_BULLET_SHOT_FROM_GUN", and all of these sequences of inputs were related to that logic, of trying to figure out something to justify the angle, so it's not really probing. 
+
+Minute 151.5
 > Went with E6R to establish Kae's moon addiction 
 
 > E6R follow up to the previous INQ not implemented
@@ -258,6 +261,8 @@ Dialogue Elara
 Session Ended 18h24
 
 __CONCLUSION__ PT-04 Participant 1 e PT-04 Participant 2 Took 3h15 to complete the game, went with KAE being the murderer, with Elara being present at the scene while impaired. They had all of the right pieces and questions but Kae's confession and not being able to question him with his lies led them to believe his false confession. 
+
+> There was no instance of probing during dialogue "trying pairs without a theory behind them, to see what the game responds to" during this session, changes during slots were theories and combinations he wanted to argue about, but sometimes would change them within the same logic range because the game wasn't recognizing the option that he wanted. 
 
 > They said that it was a problem figuring out where each evidence was 
 

@@ -1,6 +1,6 @@
 # ★ IMAGES
 
-Every figure box from Chapters 3–9, in reading order, ready to paste. Sources: Ch. 3 (Draft v2), Ch. 4 (Revised v1), Ch. 5 (Revised v2), Ch. 6 (Revised v2), Ch. 7 (Revision v2), Ch. 8 (Draft v2.2), Ch. 9 (Draft v4.1). "Note" lines are for you, not for pasting.
+Every figure box from Chapters 3–9 and the Appendix, in reading order, ready to paste. Sources: Ch. 3 (Draft v2), Ch. 4 (Revised v1), Ch. 5 (Revised v2), Ch. 6 (Revised v2), Ch. 7 (Revision v2), Ch. 8 (Draft v2.2), Ch. 9 (Draft v4.1). "Note" lines are for you, not for pasting.
 
 ---
 
@@ -8,27 +8,17 @@ Every figure box from Chapters 3–9, in reading order, ready to paste. Sources:
 
 **ch03-diag-research-cycle**
 
-| *Diagram to be generated* |
+| ![[ASSETS/Ch03/ch03-diag-research-cycle.png]] |
 | --- |
 | *Figure X — The research cycle (frame, make, enact, reflect) and its passes through the tabletop rehearsals, the planning models, and the digital builds.* |
 
-> Note: no image yet. See ★ DIAGRAMS, A6.
+**ch03-diag-work-plan**
 
-**ch03-diag-work-plan-sem1**
-
-| *Image to be added: 1st semester work plan* |
+| ![[ASSETS/Ch03/ch03-diag-work-plan.png]] |
 | --- |
-| *Figure X — 1st semester work plan.* |
+| *Figure X — Work plan of the project, in weeks (Week 1 begins on 15 September 2025).* |
 
-> Note: no image yet. See ★ DIAGRAMS, A7. Replaces the old Figure 29.
-
-**ch03-diag-work-plan-sem2**
-
-| *Image to be added: 2nd semester work plan* |
-| --- |
-| *Figure X — 2nd semester work plan, until delivery.* |
-
-> Note: no image yet. See ★ DIAGRAMS, A8. Replaces the old Figure 30.
+> Note: replaces the 1st and 2nd semester work plans (old Figures 29 and 30). A6.1 and A9 have an open end until their end weeks are confirmed.
 
 ---
 
@@ -36,11 +26,9 @@ Every figure box from Chapters 3–9, in reading order, ready to paste. Sources:
 
 **ch04-diag-five-systems**
 
-| *Diagram to be generated* |
+| ![[ASSETS/Ch04/ch04-diag-five-systems.png]] |
 | --- |
 | *Figure X — How the five systems depend on one another.* |
-
-> Note: no image yet. See ★ DIAGRAMS.
 
 ---
 
@@ -294,19 +282,15 @@ Every figure box from Chapters 3–9, in reading order, ready to paste. Sources:
 
 **ch07-diag-system-overview**
 
-| *Image to be added* |
+| ![[ASSETS/Ch07/ch07-diag-system-overview.png]] |
 | --- |
 | *Figure X — Overview of the dialogue system.* |
 
-> Note: no image yet. See ★ DIAGRAMS.
-
 **ch07-diag-player-loop**
 
-| *Image to be added* |
+| ![[ASSETS/Ch07/ch07-diag-player-loop.png]] |
 | --- |
 | *Figure X — The player interaction loop.* |
-
-> Note: no image yet. See ★ DIAGRAMS.
 
 **ch07-ui-evidence-cards**
 
@@ -664,3 +648,205 @@ Every figure box from Chapters 3–9, in reading order, ready to paste. Sources:
 | *Figure X — The printed case folder: starter reports, photographs, portraits, and physical evidence items.* |
 
 > Note: no image yet. A photo is needed.
+
+**ch09-diag-session-timelines**
+
+| ![[ASSETS/Ch09/ch09-diag-session-timelines.png]] |
+| --- |
+| *Figure X — Timelines of PT-05 and PT-06, showing two different approaches. Light bars are Inquiries, dark bars are Confrontations, and crosses mark exhausted patience. PT-06's log starts 21 minutes before the session.* |
+
+---
+
+## Appendix
+
+**appA-ui-proposal-mockups**
+
+| ![[ASSETS/Appendix/appA-ui-proposal-mockups.jpg]] |
+| --- |
+| *Figure X — Interface mockups from the original proposal: (a) dialogue with the two-slot system, (b) magnifying-glass inspection, (c) using a tool on an object, (d) inventory folders, and (e) the dream sequence.* |
+
+**appA-env-proposal-layouts**
+
+| ![[ASSETS/Appendix/appA-env-proposal-layouts.jpg]] |
+| --- |
+| *Figure X — Environment layouts from the original proposal: (a) the detective's office, (b) Rosa's apartment, (c) the town of Mirror Lake, (d) the Mirror Lake hotel, and (e) the dream version of Julie's childhood living room.* |
+
+**appB2-evid-reports-01**
+
+| ![[ASSETS/Appendix/appB2-evid-reports-01.jpg]] |
+| --- |
+| *Figure X — Original evidence corpus, reports (1 of 6): MEMO to E1.* |
+
+**appB2-evid-reports-02**
+
+| ![[ASSETS/Appendix/appB2-evid-reports-02.jpg]] |
+| --- |
+| *Figure X — Original evidence corpus, reports (2 of 6): E2 to E9.* |
+
+**appB2-evid-reports-03**
+
+| ![[ASSETS/Appendix/appB2-evid-reports-03.jpg]] |
+| --- |
+| *Figure X — Original evidence corpus, reports (3 of 6): E9 to E15.* |
+
+**appB2-evid-reports-04**
+
+| ![[ASSETS/Appendix/appB2-evid-reports-04.jpg]] |
+| --- |
+| *Figure X — Original evidence corpus, reports (4 of 6): E15 to E22.* |
+
+**appB2-evid-reports-05**
+
+| ![[ASSETS/Appendix/appB2-evid-reports-05.jpg]] |
+| --- |
+| *Figure X — Original evidence corpus, reports (5 of 6): E22 to N1.* |
+
+**appB2-evid-reports-06**
+
+| ![[ASSETS/Appendix/appB2-evid-reports-06.jpg]] |
+| --- |
+| *Figure X — Original evidence corpus, reports (6 of 6): N1 to the revised E17.* |
+
+**appB2-evid-cards**
+
+| ![[ASSETS/Appendix/appB2-evid-cards.jpg]] |
+| --- |
+| *Figure X — The evidence cards used on the two-slot board.* |
+
+**appB2-evid-items**
+
+| ![[ASSETS/Appendix/appB2-evid-items.png]] |
+| --- |
+| *Figure X — Original evidence corpus, non-report items: portraits (PK, PE, PA), photographs (E4-C, E10, E10-B, labeled GC-AL-01, E18, E21), physical items (E1, E2, E3, E13, E15, E17, AI, AV), and department tapes (EC, MU, FL, CSU).* |
+
+> Note: copy of `6 - Early Design Rehearsals/IMAGES/Physical and Photograph Images.png`. It does not include TN or CONF_TAPE.
+
+**appB4-evid-reports-01**
+
+| ![[ASSETS/Appendix/appB4-evid-reports-01.jpg]] |
+| --- |
+| *Figure X — Current evidence corpus, reports (1 of 6): MEMO to ARK.* |
+
+**appB4-evid-reports-02**
+
+| ![[ASSETS/Appendix/appB4-evid-reports-02.jpg]] |
+| --- |
+| *Figure X — Current evidence corpus, reports (2 of 6): E1R to E6R.* |
+
+**appB4-evid-reports-03**
+
+| ![[ASSETS/Appendix/appB4-evid-reports-03.jpg]] |
+| --- |
+| *Figure X — Current evidence corpus, reports (3 of 6): E6R to E11R.* |
+
+**appB4-evid-reports-04**
+
+| ![[ASSETS/Appendix/appB4-evid-reports-04.jpg]] |
+| --- |
+| *Figure X — Current evidence corpus, reports (4 of 6): E11R to E17R.* |
+
+**appB4-evid-reports-05**
+
+| ![[ASSETS/Appendix/appB4-evid-reports-05.jpg]] |
+| --- |
+| *Figure X — Current evidence corpus, reports (5 of 6): E18R to E23R.* |
+
+**appB4-evid-reports-06**
+
+| ![[ASSETS/Appendix/appB4-evid-reports-06.jpg]] |
+| --- |
+| *Figure X — Current evidence corpus, reports (6 of 6): F1 to X4.* |
+
+**appB4-evid-mirror-lake-01**
+
+| ![[ASSETS/Appendix/appB4-evid-mirror-lake-01.jpg]] |
+| --- |
+| *Figure X — Current evidence corpus, the Mirror Lake case folder (1 of 2): photograph, missing person report, and the statements of Rosa Whitfield and Walter Higgins.* |
+
+**appB4-evid-mirror-lake-02**
+
+| ![[ASSETS/Appendix/appB4-evid-mirror-lake-02.jpg]] |
+| --- |
+| *Figure X — Current evidence corpus, the Mirror Lake case folder (2 of 2): travel verification and welfare check, supplemental memorandum, and closure notice.* |
+
+**appB4-evid-cards**
+
+| ![[ASSETS/Appendix/appB4-evid-cards.png]] |
+| --- |
+| *Figure X — The 61 evidence cards of Build 2.7, labeled with the identifiers used in B.3.* |
+
+> Note: same cards as the figure in Section 7.4.2, with their identifiers and the two case folders.
+
+**appC1-rehearsal-tutorial-sheet**
+
+| ![[ASSETS/Appendix/appC1-rehearsal-tutorial-sheet.png]] |
+| --- |
+| *Figure X — The tutorial sheet given to participants.* |
+
+**appC3-rehearsal-responses-01**
+
+| ![[ASSETS/Appendix/appC3-rehearsal-responses-01.png]] |
+| --- |
+| *Figure X — Responses to the design rehearsal questionnaire: closed and scaled items, followed by the open answers.* |
+
+**appC4-rehearsal-codebook-01**
+
+| ![[ASSETS/Appendix/appC4-rehearsal-codebook-01.png]] |
+| --- |
+| *Figure X — Codebook of the thematic analysis of the design rehearsals.* |
+
+**ch07-diag-petri-full**
+
+| ![[ASSETS/Ch07/ch07-diag-petri-full.png]] |
+| --- |
+| *Figure X — The full Petri net of the main system, modeled in draw.io.* |
+
+> Note: same file as the final Petri net figure in Chapter 7.
+
+**appE2-diag-state-machine-01**
+
+| ![[ASSETS/Appendix/appE2-diag-state-machine-01.png]] |
+| --- |
+| *Figure X — The state-machine reference (1 of 2).* |
+
+**appE2-diag-state-machine-02**
+
+| ![[ASSETS/Appendix/appE2-diag-state-machine-02.png]] |
+| --- |
+| *Figure X — The state-machine reference (2 of 2).* |
+
+**appF4-diag-two-slot-rules-01**
+
+| ![[ASSETS/Appendix/appF4-diag-two-slot-rules-01.png]] |
+| --- |
+| *Figure X — Two-slot rules of Build 2.7 (1 of 4): scene sequences, terminal rules, and interactions.* |
+
+**appF4-diag-two-slot-rules-02**
+
+| ![[ASSETS/Appendix/appF4-diag-two-slot-rules-02.png]] |
+| --- |
+| *Figure X — Two-slot rules of Build 2.7 (2 of 4).* |
+
+**appF4-diag-two-slot-rules-03**
+
+| ![[ASSETS/Appendix/appF4-diag-two-slot-rules-03.png]] |
+| --- |
+| *Figure X — Two-slot rules of Build 2.7 (3 of 4).* |
+
+**appF4-diag-two-slot-rules-04**
+
+| ![[ASSETS/Appendix/appF4-diag-two-slot-rules-04.png]] |
+| --- |
+| *Figure X — Two-slot rules of Build 2.7 (4 of 4).* |
+
+**appF6-audio-music-cues**
+
+| ![[ASSETS/Appendix/appF6-audio-music-cues.png]] |
+| --- |
+| *Figure X — Music cues of Build 2.7: the flag that triggers each one, the recording, and its priority.* |
+
+**appF6-audio-sfx**
+
+| ![[ASSETS/Appendix/appF6-audio-sfx.png]] |
+| --- |
+| *Figure X — Sound effects of Build 2.7 and the flags that trigger them.* |

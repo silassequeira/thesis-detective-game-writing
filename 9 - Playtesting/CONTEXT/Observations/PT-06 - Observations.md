@@ -206,6 +206,8 @@ At 4h57mins in:
 
 In total this session took around 5h02 mins, I think they went pretty far with their theory and gathered a lot of crucial information, but in the end they weren't able to get Kae's confession which they were leaning towards. And due to some technical issues, such as some of the options not being considered when interacting with Kae, this might've been the reason why they weren't able to. But still went they went to present Kae's motive, they didn't really have one to begin with even after obtaining F1 and linking it with E9R, when they went to present the motive to the captain they just said that he was addict with a criminal record which wasn't strong enough to convict Kae and led them to get fired. This was an example of both the ending sequence actually working since the evidence that they were presenting wasn't strong enough to convict Kae and led the detective to get fired. They still said they had a lot of fun, and still made it so they would see the ending since they deserved it. 
 
+> There was no instance of probing during dialogue "trying pairs without a theory behind them, to see what the game responds to" during this session, changes during slots were theories and combinations he wanted to argue about, but sometimes would change them within the same logic range because the game wasn't recognizing the option that they wanted. 
+
 It's funny because they ignored a lot of crucial evidence when creating their theory, even after obtaining E4-TRACE. 
 
 PT-06 Participant 1 theory in his own words was "I thought that the boyfriend might have killed the victim due to drug addiction and poor financial condition, also had a theory about the murder being in protection of the girlfriend due to some drug related incident" 

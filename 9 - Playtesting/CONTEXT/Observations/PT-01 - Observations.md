@@ -51,9 +51,15 @@ Session Start, 17h20
 
 > He understood and eventually asked the captain to bring in one of the suspects
 
+Minute 80.0
+
+> He didn't like the options that were being given with the inquiry mode related to E2R + E1R, the one he was expected was only considered as a confrontation option and he didn't switch the mode during this time. 
+
 [COMBINATION] E2R + E1R INQUIRY
 
 [LOGIC CHAIN] Having entry options in this case maybe would've been better.
+
+> Because the second node of the GUN chain, wasn't expecting E2 + E2R, this led to him commenting "But it don't like this option that I'm being offered"
 
 [COMBINATION] E3R + E3 CONFRONTATION: Confront them with the hoodie being wet
 
@@ -136,6 +142,8 @@ This was a fair decision since the thing he pointed out was there wasn't a good 
 > Also said that at the beginning there was lot of information to sink in. 
 
 > Note that he finished the game without exploring the map much, never exploring the inventory or new folders, not being tempted or interested in trying the Moon Drug.
+
+> There was no instance of probing during dialogue "trying pairs without a theory behind them, to see what the game responds to" during this session, changes during slots were theories and combinations he wanted to argue about, but sometimes would change them within the same logic range because the game wasn't recognizing the option that he wanted. 
 
 
 The PT-01 Participant's theory in his own words was "Kae shot the victim after an attempted robbery. Elara was also present, but under the influence of the drig moon. The most important evidence being the gun and wet hoodie and the foot prints."

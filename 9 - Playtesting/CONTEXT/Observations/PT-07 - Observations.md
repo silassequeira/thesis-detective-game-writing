@@ -204,6 +204,10 @@ Session Start, 14h57
 
 In total, this session took around 4h27 mins, he decided to convict Kae and leave Elara out of the conviction. When I asked him about, he said that he made that decision because he didn't fully comprehend the game's systems, and made the assumption that since he was able to get cover all of Elara's chains and there was no confession and no confirmation, then is wasn't a part of it, so he left her out. 
 
+> Probing in the terminal mostly equipping each different tape to on a single evidence he wanted to know more about. He most of times, actually equipped the right tape and obtained each report because he associated the tape and it's function with the possible report that they could bring. But at a certain point when he obtained E4-C, he was just trying each tape with each report he had already obtained 
+
+> There was no instance of probing during dialogue "trying pairs without a theory behind them, to see what the game responds to" during this session, changes during slots were theories and combinations he wanted to argue about, but sometimes would change them within the same logic range because the game wasn't recognizing the option that they wanted. There were some instances of him switching quickly between single evidence input, but they all made sense, and trying to find a entry node of a logic chain isn't necessarily probing, since in every confrontation sequence there was an actual attempt each time to think of the evidence that he was going to present. 
+
 Still his theory was in his words "I think that the male suspect killed the victim when an assault went wrong. I thought most of the time that the female suspect did it while under influence of substance, but when I saw the amount of robberies in the area, connected with him providing her for substance to ease her condition, it felt like a strong motive."
 
 

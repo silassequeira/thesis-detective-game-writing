@@ -22,3 +22,5 @@
 [DEDUCTION] = occurs when a player derives a mandatory conclusion from explicit rules, measurements, or established facts (e.g., matching shooter trajectory height against suspect heights).
 
 [INDUCTION] = occurs when a player generalizes a trend or rule based on repeated specific observations or game feedback
+
+[PROBING] = Times where I've noticed the player probing to find a combination for dialogue.

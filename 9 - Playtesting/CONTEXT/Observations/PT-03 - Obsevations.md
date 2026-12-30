@@ -48,6 +48,9 @@ Session Start, 21h37
 ---
 Dialogue Kae:
 
+ > Since this was part of the first phase, once he got inside the chain and in the options it was saying "No questions available. Equip evidence and try again", he tried unequipping the evidence and changing to E2R; E18; E1R; IR; E16R; then after that he changed to the confrontation and used E1R in ""[Show Firearm Evidence Record] This evidence proves the gun was in fact used?" which is not in range, switched to E2R and triggered again a not in range option. 
+
+Minute 32.6
 > He entered the Gun chain with KAE using E1R + E1
 
 > Got confused that there were no option for both the E2 and E2R, and any other options appearing after it
@@ -121,7 +124,7 @@ Dialogue with Elara
 
 > After failing the confrontation this action led to Miller demanding the player to stop pressing Elara, after this happened Miller was stuck inside the IR room never going back to OR
 
-> Still after getting all of the reports he went back to terminal to see if there was a combination he was missing
+> Still after getting all of the reports he went back to terminal to see if there was a combination he was missing, but only tried to see if there is more evidence with E22R, not an actual probing example.
 
 > He only explored the gun chain, and it still made him feel sure enough to confront Miller with his case 
 
@@ -145,7 +148,9 @@ Dialogue with Elara
 
 __CONCLUSION__ PT-03 Participant Took 1h30 hours to complete the game, went with Elara being the murderer, and Kae obstructing the evidence, which was the same conclusion from the workshop session. 
 
-Found it sad that during this playthrough he didn't explore the Dream Sequence and the mystery around it. 
+> There was no instance of probing during dialogue "trying pairs without a theory behind them, to see what the game responds to" during this session, changes during slots were theories and combinations he wanted to argue about, but sometimes would change them within the same logic range because the game wasn't recognizing the option that he wanted. 
+
+> Found it sad that during this playthrough he didn't explore the Dream Sequence and the mystery around it. 
 
 PT-03 Participant's theory in his own words "I think the girl was under the influence of the drug and that made her hallucinate and get her boyfriend's gun, go out and kill a random person. Her boyfriend covered for her by cleaning and hiding the gun and also lying about her whereabouts."
 

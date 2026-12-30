@@ -2,7 +2,7 @@
 > What were the changes in the prototype made based on the feedback from playtesting in each phase.  
 ## Early Playtesting Phase - Diffs from September ‎27 to October 22
 
-> ET - Build 1.5 to ET - Build 1.6
+> ET - Build 1.5 to PT - Build 1.9
 
 These were the changes that were made before the start of the first phase, based on the feedback from the Early Playtesting Phase: 
 
@@ -53,7 +53,7 @@ These were the changes that were made before the start of the first phase, based
 
 ## First Playtesting Phase - Diffs from October 22 to November 17
 
-> PT - Build 1.7 to PT - Build 2.0
+> PT - Build 1.9 to PT - Build 2.4
 
 These were the changes that were made before the start of the second phase, based on the feedback from the First Playtesting Phase: 
 

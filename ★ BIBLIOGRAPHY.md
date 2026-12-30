@@ -1,3 +1,6 @@
+
+> !!! IMPORTANT NOTE !!! : I've tried to add all of the sources in MD format, to me more accessible, reduce token consumption etc. inside the folder "🌀 - LITERARY REFERENCES MD", If there's a missing source from there, it's because either 1) I wasn't able to gather the source in the first place or 2) The source is potentially weak and the reference needs to change to be justifiable from another source. 3) Any other source that is missing and would boost my thesis credibility, tell me the name of the book or if it's a source say it, and I'll try to get the file. 
+
 ## Bibliography State of the Art Chapter 
 
 Aarseth, E. (2012). A narrative theory of games. In Proceedings of the International Conference on the Foundations of Digital Games.
@@ -18,7 +21,7 @@ Bódi, B., & Thon, J.-N. (2021). Playing stories? Narrative-dramatic agency in D
 
 Bommarito, C., & Dunlap, K. (2014). Dream lucidity: Yume Nikki and learning the empathy dreamscape. International Journal of Gaming and Computer-Mediated Simulations, 6(3), 35-49. https://doi.org/10.4018/ijgcms.2014070103
 
-Bosman, F. (2014). To dream a game: Dreams as interactive narrative devices in digital games.
+Bosman, F. G. (2020). To dream a game: Dreams as interactive-narrative devices in digital games. *Gamevironments*, 12, 1–48. https://doi.org/10.26092/elib/177 *[Year corrected from 2014. Chapter 2 still cites 2014.]*
 
 Cepek, R. (2014). Stages of belief: The nature of audience response in medieval and early modern drama [Doctoral dissertation, Duquesne University]. Duquesne Scholarship Collection.
 
@@ -60,7 +63,7 @@ IGN. (2010, June 8). Blade Runner complete endings guide. https://www.ign.com/ar
 
 Infocom. (n.d.). Invisiclues hints for Deadline [Adapted from original hint books].
 
-Ingold, J. (2019). The burden of proof: Narrative deduction mechanics for detective games [Conference presentation]. Game Developers Conference. https://www.youtube.com/watch?v=–3meejDM-U
+Ingold, J. (2022). The burden of proof: Narrative deduction mechanics for detective games [Conference presentation]. Game Developers Conference. https://gdcvault.com/play/1027723/The-Burden-of-Proof-Narrative *[Year corrected from 2019, and the broken YouTube link replaced. Chapter 2 still cites 2019.]*
 
 Jenkins, H. (2004). Game design as narrative architecture. In N. Wardrip-Fruin & P. Harrigan (Eds.), First person: New media as story, performance, and game (pp. 118-130). MIT Press.
 
@@ -100,6 +103,8 @@ Montfort, N. (2003). Twisty little passages: An approach to interactive fiction.
 
 Murray, J. H. (1997). Hamlet on the holodeck: The future of narrative in cyberspace. Free Press.
 
+Murray, J. H. (2016). Hamlet on the holodeck: The future of narrative in cyberspace (Updated ebook ed.). Free Press. *[Added while trimming Chapter 2: source of the dramatic agency definition in 2.4.3.]*
+
 Nguyen, C. T. (2020). Games: Agency as art. Oxford University Press.
 
 Nieminen, J. H., & Ketonen, L. (2023). Epistemic agency: A link between assessment, knowledge and society. Higher Education. https://doi.org/10.1007/s10734-023-01142-5 *[Added in Chapter 2 v2.]*
@@ -112,7 +117,7 @@ Rennick, S., & Roberts, S. (2024). Improving optionality in video game dialogue 
 
 Rittenhouse, B., Gasque, T. M., Tang, K. X., & Murray, J. (2023). Structures of interaction for creating dramatic agency in epistemic narratives: Return of the Obra Dinn and Telling Lies as design exemplars. Entertainment Computing, 44, 100520.
 
-Ryan, M.-L. (2013). Interactive narrative, plot types, and interpersonal relations. Intersemiose Revista Digital, II(4), 23-26. *[Author note: no longer cited in this chapter, which now cites Ryan (2015). Keep only if another chapter uses it.]* *[Corrected in Chapter 2 v2.]*
+Ryan, M.-L. (2013). Interactive narrative, plot types, and interpersonal relations. Intersemiose Revista Digital, II(4), 23-26. *[Author note: cited in 4.1.2, so keep it. Chapter 2 v2 cites Ryan (2015). Check the page range.]* *[Corrected in Chapter 2 v2.]*
 
 Ryan, M.-L. (2015). Narrative as virtual reality 2: Revisiting immersion and interactivity in literature and electronic media. Johns Hopkins University Press. *[Added in Chapter 2 v2.]*
 
@@ -170,11 +175,11 @@ Sipiora, P., & Baumlin, J. S. (Eds.). (2002). *Rhetoric and kairos: Essays in hi
 
 Vanden Abeele, V., Spiel, K., Nacke, L., Johnson, D., & Gerling, K. (2020). Development and validation of the player experience inventory: A scale to measure player experiences at the level of functional and psychosocial consequences. *International Journal of Human-Computer Studies*, 135, 102370. *[Cited in 9.1.6.]*
 
-Roque, L. G. (n.d.). Early game design rehearsal with paper prototyping. University of Coimbra. *[Cited in 3.2.2, 3.2.3. The copy in `🌀 - LITERARY REFERENCES MD/6 - Early Design Rehearsals/` names the author but no venue or year. Its latest reference is from 2010, so it is from 2010 or later. Confirm both, then replace "n.d." in Chapter 3. Consider citing it in Chapter 6 too.]*
+Roque, L. G. (2010). Early game design rehearsal with paper prototyping. In *Proceedings of SBGames 2010: IX Simpósio Brasileiro de Games e Entretenimento Digital*. http://sbgames.org/papers/sbgames10/artanddesign/Full_A%26D_5.pdf *[Cited in 3.2.2, 3.2.3. Consider citing it in Chapter 6 too.]*
 
 *[Added with Chapter 3, 22 Dec 2026. Bibliographic details were checked online; the texts were consulted through extracted summaries, or only through abstracts and secondary sources where noted. Read each original before submission.]*
 
-Braun, V., & Clarke, V. (2019). Reflecting on reflexive thematic analysis. *Qualitative Research in Sport, Exercise and Health*, 11(4), 589–597. https://doi.org/10.1080/2159676X.2019.1628806 *[Cited in 3.5.1. Free manuscript: https://uwe-repository.worktribe.com/OutputFile/1493242. Also supports the word "reflexive" in 6.4.1, which the 2006 paper does not.]*
+Braun, V., & Clarke, V. (2019). Reflecting on reflexive thematic analysis. *Qualitative Research in Sport, Exercise and Health*, 11(4), 589–597. https://doi.org/10.1080/2159676X.2019.1628806 *[Cited in 3.5.1, 6.4.1. Free manuscript: https://uwe-repository.worktribe.com/OutputFile/1493242]*
 
 Coulton, P., & Hook, A. (2017). Games design research through game design practice. In P. Lankoski & J. Holopainen (Eds.), *Game design research: An introduction to theory and practice* (pp. 97–116). ETC Press. *[Cited in 3.2.1, 3.2.4. Free PDF: https://core.ac.uk/download/287023213.pdf]*
 
@@ -199,6 +204,8 @@ Zimmerman, J., Forlizzi, J., & Evenson, S. (2007). Research through design as a 
 *[To add: **Machinations** is named and described in 7.2.2 without a source. Likely reference: Adams, E., & Dormans, J. (2012). Game mechanics: Advanced game design. New Riders. Check before citing.]*
 
 *[To add: **Statecharts** are named in 7.2.2 without their own source. Likely reference: Harel, D. (1987). Statecharts: A visual formalism for complex systems. Science of Computer Programming, 8(3), 231–274. Check before citing.]*
+
+*[To add: **Rittel and Webber** are named in 3.2.1 ("wicked" problems) without a year or an entry. Likely reference: Rittel, H. W. J., & Webber, M. M. (1973). Dilemmas in a general theory of planning. Policy Sciences, 4(2), 155–169. Check before citing, or cite them through Zimmerman et al. (2007).]*
 
 *[To add: **epistemic agency** is defined in 4.1.2 without a citation. Chapter 2 v2 now introduces the concept with Elgin (2013), Nieminen & Ketonen (2023), and Damşa et al. (2010); add one of them to 4.1.2 when you revise Chapter 4.]*
 

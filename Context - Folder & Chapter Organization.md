@@ -48,18 +48,18 @@ These chapters files were written but need a full revision that's why currently 
 
 > List of Tables (Needs to be updated)
 
-> 1. Introduction - Needs to be rewritten completely to fit the current vision of my project.
-
-> 2. State of the Art - Needs to be rewritten, a lot of sections are big and need to be adjusted
-
-> 3. Methodology - Needs to be adjusted
-
 ---
 ### Chapters I'm currently writing
 
 These are the chapters that are inside this folder, they are a work in progress. If the images numbering, images, diagrams, appendix, bibliography etc. are not yet present it's because I haven't added them yet, and I'll add them once I'm sure that the written content is good enough to then put in the effort to add all the necessary images, annexed files, bibliography that might be missing etc. 
 
 Those chapters are the following files:
+
+> 1. Introduction
+
+> 2. State of the Art
+
+> 3. Methodology
 
 > 4. Design Proposal
 
@@ -73,16 +73,26 @@ Those chapters are the following files:
 
 > 9. Playtesting and Evaluation
 
-> 10. Discussion and Implications (Still an Early Draft)
+> 10. Discussion and Implications
+
+> 11. Conclusion 
 
 > Bibliography (I've already added all the literary references from the state of the art chapter)
 
 > Annexed Documents / Appendix Section (Only added a few of them, It's currently very incomplete)
 
 ---
-### Chapters that haven't been written
+### Chapters that I have written, but need to be revised 
 
-The chapter that aren't yet written consist of: 
+> 1. Introduction
+
+> 2. State of the Art
+
+> 3. Methodology
+
+> 4. Design Proposal
+
+> 10. Discussion and Implications
 
 > 11. Conclusion 
 

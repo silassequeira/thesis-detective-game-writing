@@ -173,11 +173,21 @@ Dialogue Elara
 
 > His theory being tied to Elara making the phone call was problematic because he had no way of expressing it through out the game. 
 
+> When receiving the outcome from Miller, he reacted saying "Chill Man" when seeing that Kae could be sent to the electric chair. 
+
 ---
 
 Session ended at 21h50
 
 __CONCLUSION__ PT-05 Participant took 3h15 to complete the game, went with Kae has the murderer, but intentionally chose not to include Elara while presenting his case, the ending that he got was Kae getting convicted and Elara getting released. 
+
+> Additional note, I was trying to find examples of probing : In the minute 122.2, e was mostly switching single evidence inputs for entry chains: E5R; E6R; E4-C; E1R; Then in minute 150.6, he did the same tactic with Miller: E16R; E17R; E21R; E21; E22R; E23R; E3R; E1R; ARK; E5R; E4R; E6R; E8R; E9R; E12R; E11R; E14R; E15R; E22R; E10. Went to the terminal to get the E10R, and tried out other combinations in the terminal as well then went back again to Miller: E10R; E14R; E13R; E13R + E5R; after this he decided to wait for the E4-TRACE.
+> 
+> He tried the tactic again with a confrontation with Elara with the option appearing "This was why you stopped taking you medication" : E13R + E15R; E15 + E15R; E15R + E5R; E15R + ARK; E15R + PK; This example I don't quite consider probing because it was one of the confrontation options where the weak question is similar to the primary one, so changing the evidence doesn't actually help, and he actually did commit to the combination he thought made the most sense in that context. 
+>
+> In Kae's confrontation the condition the Pressured flag was set, but the dialogue line that triggered Kae's confession was a Inquiry option, so during that time between that flag being set and switching to the inquiry mode he tried the following inputs: E15R + E4R; E4-TRACE + E15R; E4-TRACE + E13R;  Until he eventually switched to the inquiry mode and found the option that would trigger Kae's confession. 
+
+> E8R + E14R; E8R + E10; E8R + E4-C; 
 
 His theory even after getting the confession and the E4-TRACE evidence was still that Elara made the E14R anonymous phone call. 
 

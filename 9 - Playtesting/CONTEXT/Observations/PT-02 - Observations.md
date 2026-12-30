@@ -467,6 +467,8 @@ __Stopped Recording at 17h30__
 
 __CONCLUSION__ PT-02 Participant 2 and PT-02 Participant 1 took 6h05 hours to complete the game, they went with Elara as the murderer and Kae being present at the scene and being convicted of obstruction.
 
+> There was no instance of probing during dialogue "trying pairs without a theory behind them, to see what the game responds to" during this session, changes during slots were theories and combinations he wanted to argue about, but sometimes would change them within the same logic range because the game wasn't recognizing the option that he wanted. 
+
 PT-02 Participant 1 theory in his own words was "Elara committed a crime, and Kae tried to protect her, so they both ended up going to prison."
 
 PT-02 Participant 2 theory in his own words was "I think Elara, under the influence of the drug Somyndril-Mew, killed Arthur without malicious intent. Simply because the drug is strong—and in high doses causes vivid dreams—it just happened. The victim was on his way home, probably tried to help Elara, and got shot.
@@ -483,6 +485,18 @@ Don't do drugs, kids."
 
 Ending Path: In the 5:27–5:28 PM confrontation with Miller (t = 6404.7–6468.3), the participant presented E8R and E4-TRACE to identify Elara as the shooter (SLIP_STEP1_VERDICT_ELARA_SHOOTER), used E5R and X2 to establish her Moon Drug impairment as the motive (SLIP_STEP2_VERDICT_ELARA_MOTIVE), and cited E3R to place Kae in the alley at the scene (SLIP_STEP3_VERDICT_KAE_AT_SCENE), triggering FLAG_ELARA_SHOOTER, FLAG_ELARA_MOTIVE, FLAG_ENDING_ELARA_MURDER_KAE_ACCOMPLICE, FLAG_ENDING_SEQUENCE_STARTED, FLAG_MILLER_CONFRONTATION_DONE, FLAG_ELARA_REACTED, FLAG_KAE_REACTED, FLAG_OUTCOME_READY, FLAG_MILLER_OUTCOME_APPROACH_STARTED, and FLAG_MILLER_OUTCOME_ARRIVED (t = 6408.0–6659.6).
 
+---
+
+| Session | Character | Patience depleted                     |
+| ------- | --------- | ------------------------------------- |
+| Oct 23  | —         | 0                                     |
+| Oct 26  | Elara     | 1 (at 7650.5, after dropping to 0.25) |
+| Oct 27  | Elara     | 1 (at 3101.3, after dropping to 0.25) |
+| Oct 27  | Kae       | 1 (at 4300.3, after dropping to 0.25) |
+| Oct 27  | Kae       | 1 (at 6066.9, after dropping to 0.25) |
+| Oct 27  | Miller    | 1 (at 6362.9, after dropping to 0.5)  |
+
+---
 
 #### List of new evidence obtained throughout the game from the log file: 
 
@@ -516,7 +530,7 @@ E2R (Ballistics Examination Report - LAB-07-42-189-E2)
 
 E3R (Clothing Evidence Record)
 
-E20R (Arthur Toxicology Report)
+E20R (Arthur Toxicology Report) [Requested from Miller] (NOTE: already acquired before the request)
 
 E21R (Footwear Impression Lab Report)
 
@@ -562,7 +576,7 @@ LDN (Locked Room Note)
 
 E14R (Anonymous Tip — Alley Activity)
 
-E4-TRACE (Foot Trace Analysis (TR-189-04))
+E4-TRACE (Foot Trace Analysis (TR-189-04)) [Requested from Miller]
 
 ---
 
