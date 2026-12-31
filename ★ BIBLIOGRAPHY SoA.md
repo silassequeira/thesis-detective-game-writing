@@ -20,13 +20,13 @@ Bódi, B., & Thon, J.-N. (2021). Playing stories? Narrative-dramatic agency in D
 
 Bommarito, C., & Dunlap, K. (2014). Dream lucidity: Yume Nikki and learning the empathy dreamscape. International Journal of Gaming and Computer-Mediated Simulations, 6(3), 35-49. https://doi.org/10.4018/ijgcms.2014070103
 
-Bosman, F. G. (2020). To dream a game: Dreams as interactive-narrative devices in digital games. *Gamevironments*, 12, 1–48. https://doi.org/10.26092/elib/177 *[Year corrected from 2014. Chapter 2 still cites 2014.]*
+Bosman, F. G. (2020). To dream a game: Dreams as interactive-narrative devices in digital games. *Gamevironments*, 12, 1–48. https://doi.org/10.26092/elib/177 *[Year corrected from 2014.]*
 
 Cepek, R. (2014). Stages of belief: The nature of audience response in medieval and early modern drama [Doctoral dissertation, Duquesne University]. Duquesne Scholarship Collection.
 
 Chen, L., Dowling, D., & Goetz, C. (2023). At the nexus of ludology and narratology: Advances in reality-based story-driven games. F1000Research, 12, 45. https://doi.org/10.12688/f1000research.129113.1 *[Year and journal corrected. Not cited in Chapter 2 v2.]*
 
-Ciobanu, E. (2018). Noah's wife in the Flood plays: The body of argument between argumentum ad verecundiam, argumentum ad hominem and argumentum ad baculum. In Representations of the body in Middle English biblical drama (pp. 235–263). Palgrave Macmillan. https://doi.org/10.1007/978-3-319-90918-9_6 *[Corrected: a book chapter, not a journal article. Chapter 2 still cites 2016.]*
+Ciobanu, E. (2018). Noah's wife in the Flood plays: The body of argument between argumentum ad verecundiam, argumentum ad hominem and argumentum ad baculum. In Representations of the body in Middle English biblical drama (pp. 235–263). Palgrave Macmillan. https://doi.org/10.1007/978-3-319-90918-9_6 *[Corrected: a book chapter, not a journal article.]*
 
 Crogan, P. (2002). Blade runners: Speculations on narrative and interactivity. The South Atlantic Quarterly, 101(3), 639-657.
 
@@ -34,7 +34,7 @@ Damşa, C. I., Kirschner, P. A., Andriessen, J. E. B., Erkens, G., & Sins, P. H.
 
 Dechering, A., & Bakkes, S. (2018). Moral engagement in interactive narrative games: An exploratory study on ethical agency in The Walking Dead and Life is Strange. In Proceedings of Foundations of Digital Games (FDG) (pp. 1-10).
 
-Donnelly, M. (2023). "We live inside a dream!": Surrealism and trauma in David Lynch's Twin Peaks: Fire Walk With Me (1992) [Preprint]. ResearchGate. https://www.researchgate.net/publication/381092399 *[Year and title corrected. Student essay. Chapter 2 still cites 2015.]*
+Donnelly, M. (2023). "We live inside a dream!": Surrealism and trauma in David Lynch's Twin Peaks: Fire Walk With Me (1992) [Preprint]. ResearchGate. https://www.researchgate.net/publication/381092399 *[Year and title corrected. Student essay.]*
 
 Eco, U., & Sebeok, T. A. (Eds.). (1983). The sign of three: Dupin, Holmes, Peirce - Advances in semiotics. Indiana University Press.
 
@@ -64,7 +64,7 @@ IGN. (2010, June 8). Blade Runner complete endings guide. https://www.ign.com/ar
 
 Infocom. (n.d.). Invisiclues hints for Deadline [Adapted from original hint books].
 
-Ingold, J. (2022). The burden of proof: Narrative deduction mechanics for detective games [Conference presentation]. Game Developers Conference. https://gdcvault.com/play/1027723/The-Burden-of-Proof-Narrative *[Year corrected from 2019, and the broken YouTube link replaced. Chapter 2 still cites 2019.]*
+Ingold, J. (2022). The burden of proof: Narrative deduction mechanics for detective games [Conference presentation]. Game Developers Conference. https://gdcvault.com/play/1027723/The-Burden-of-Proof-Narrative *[Year corrected from 2019, and the broken YouTube link replaced.]*
 
 Jenkins, H. (2004). Game design as narrative architecture. In N. Wardrip-Fruin & P. Harrigan (Eds.), First person: New media as story, performance, and game (pp. 118-130). MIT Press.
 
@@ -84,7 +84,7 @@ Keenan, J. (2021). Disco Elysium: Meaningless choices and impractical advice [Co
 
 Kreminski, M., & Wardrip-Fruin, N. (2018). Sketching a map of the storylets design space. In R. Rouse, H. Koenitz, & M. Haahr (Eds.), Interactive Storytelling: ICIDS 2018 (pp. 160–164). Springer. https://doi.org/10.1007/978-3-030-04028-4_14 *[Added in Chapter 2 v2.]*
 
-Kretzschmar, M., & Raffel, S. (2023). The history and allure of interactive visual novels. Bloomsbury Academic. *[Year, title, and publisher corrected. Chapter 2 still cites 2019.]*
+Kretzschmar, M., & Raffel, S. (2023). The history and allure of interactive visual novels. Bloomsbury Academic. *[Year, title, and publisher corrected.]*
 
 Larsen, B. A., & Schoenau-Fog, H. (2020). Making the player the detective. In Proceedings of the International Conference on the Foundations of Digital Games (FDG '20) (pp. 1-8). ACM.
 
@@ -146,7 +146,7 @@ The Digital Antiquarian. (2012, March). Deadline. https://www.filfre.net/2012/03
 
 Thue, D., Bulitko, V., Spetch, M., & Wasylishen, E. (2007). Interactive storytelling: A player modelling approach. In Proceedings of the Third AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment (AIIDE 2007). AAAI Press. https://doi.org/10.1609/aiide.v3i1.18780 *[Added in Chapter 2 v2.]*
 
-Tiippana, T. (2022). The future of interactive literature [Master's thesis, University of Turku]. *[Year, degree, and university corrected. Chapter 2 still cites 2017.]*
+Tiippana, T. (2022). The future of interactive literature [Master's thesis, University of Turku]. *[Year, degree, and university corrected.]*
 
 Tosca, S. P. (2000). Playing for the plot: Blade Runner as paradigm of the graphic adventure game. Dichtung Digital, 2(4). https://doi.org/10.25969/mediarep/17355 *[Title, issue, and DOI corrected.]*
 
@@ -166,4 +166,11 @@ ZA/UM. (2019). Disco Elysium [Video game]. *[Added in Chapter 2 v2.]*
 
 ZA/UM. (2021). Disco Elysium: The Final Cut [Video game]. *[Added in Chapter 2 v2.]*
 
-ZombiePie. (2023, September). The Portopia Serial Murder Case deserved so much better than what it got in 2023 [Blog post]. Giant Bomb. https://www.giantbomb.com/profile/zombiepie/blog/the-portopia-serial-murder-case-deserved-so-much-b/272475/ *[Source corrected: a Giant Bomb user blog, not Siliconera. Chapter 2 still cites Siliconera, 2023. Add the exact day.]*
+ZombiePie. (2023, September). The Portopia Serial Murder Case deserved so much better than what it got in 2023 [Blog post]. Giant Bomb. https://www.giantbomb.com/profile/zombiepie/blog/the-portopia-serial-murder-case-deserved-so-much-b/272475/ *[Source corrected: a Giant Bomb user blog, not Siliconera. Add the exact day.]*
+
+Ahab. (2020, December 18). Games 225-226: Door Door & The Portopia Serial Murder Case. Data Driven Gamer. https://datadrivengamer.blogspot.com/2020/12/games-225-226-door-door-portopia-serial.html
+
+Enix. (1985). The Portopia Serial Murder Case [Instruction booklet] (DvD Translations, Trans.). http://dvdtranslations.eludevisibility.org/portopia/manual.html
+
+
+Blasonato, M., Cremona, C., Kavakli, M., & Staines, D. (2022). Immersive sims: A new paradigm or a new game genre? In Human-Computer Interaction. Theoretical Approaches and Design Methods (pp. 18–39). Springer. https://doi.org/10.1007/978-3-031-05311-5_2
