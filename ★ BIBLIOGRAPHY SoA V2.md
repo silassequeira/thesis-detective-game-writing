@@ -44,6 +44,8 @@ ColePowered Games. (2023). Shadows of Doubt [Video game].
 
 Crogan, P. (2002). Blade runners: Speculations on narrative and interactivity. The South Atlantic Quarterly, 101(3), 639–657.
 
+Dale, L. (2020, October 2). Paradise Killer is a whodunnit where anybody coulda dunnit. LauraKBuzz. https://laurakbuzz.com/2020/10/02/paradise-killer-is-a-whodunnit-where-anybody-coulda-dunnit/
+
 Damşa, C. I., Kirschner, P. A., Andriessen, J. E. B., Erkens, G., & Sins, P. H. M. (2010). Shared epistemic agency: An empirical study of an emergent construct. Journal of the Learning Sciences, 19(2), 143–186. https://doi.org/10.1080/10508401003708381
 
 Dechering, A., & Bakkes, S. (2018). Moral engagement in interactive narrative games: An exploratory study on ethical agency in The Walking Dead and Life is Strange. In Proceedings of Foundations of Digital Games 2018 (FDG '18) (pp. 1–10). ACM. https://doi.org/10.1145/3235765.3235779
@@ -94,11 +96,15 @@ Juul, J. (2001). Games telling stories? A brief note on games and narratives. Ga
 
 Juul, J. (2005). Half-real: Video games between real rules and fictional worlds. MIT Press.
 
+Kaizen Game Works. (2020). Paradise Killer [Video game]. Fellow Traveller.
+
 Kappler, E., & Mellqvist, S. Z. (2022). Meaningful choices: A closer look at the choice design of Detroit: Become Human [Degree project, Uppsala University].
 
 Karhulahti, V.-M. (2012). Feelies: The lost art of immersing the narrative. In Proceedings of DiGRA Nordic 2012 Conference: Local and Global – Games in Culture and Society.
 
 Keenan, J. (2021). Disco Elysium: Meaningless choices and impractical advice [Conference presentation]. Game Developers Conference. https://gdcvault.com/play/1027160/-Disco-Elysium-Meaningless-Choices
+
+Kelly, A. (2020, September 18). How a new indie studio created one of the best detective games ever. PC Gamer. https://www.pcgamer.com/how-a-new-indie-studio-created-one-of-the-best-detective-games-ever
 
 Kikiyama. (2004). Yume Nikki [Video game].
 
@@ -135,6 +141,8 @@ Nguyen, C. T. (2020). Games: Agency as art. Oxford University Press.
 Nieminen, J. H., & Ketonen, L. (2024). Epistemic agency: A link between assessment, knowledge and society. Higher Education, 88(2), 777–794. https://doi.org/10.1007/s10734-023-01142-5
 
 Norman, D. A. (2013). The design of everyday things (Rev. and expanded ed.). Basic Books.
+
+Obsidian Entertainment. (2022). Pentiment [Video game]. Xbox Game Studios.
 
 Packard, E. (n.d.). A brief history of Choose Your Own Adventure. https://edwardpackard.com/cyoa/
 
@@ -179,6 +187,8 @@ Triana, E. (2026). Player enjoyment through mechanical engagement with text in T
 Wardrip-Fruin, N., Mateas, M., Dow, S., & Sali, S. (2009). Agency reconsidered. In Breaking new ground: Innovation in games, play, practice and theory. Proceedings of DiGRA 2009 Conference. Digital Games Research Association.
 
 Westwood Studios. (1997). Blade Runner [Video game]. Virgin Interactive.
+
+Wolens, J. (2025, October 8). It's literally impossible to pick the 'real' murderer in Pentiment because Obsidian never considered having one. PC Gamer. https://www.pcgamer.com/games/adventure/its-literally-impossible-to-pick-the-real-murderer-in-pentiment-because-obsidian-never-considered-having-one-youre-not-a-detective-youre-a-f-ing-artist
 
 Worthen, J. R. (2024, April 8). Disco Elysium and narrative superposition. Post45. https://post45.org/?p=23224
 

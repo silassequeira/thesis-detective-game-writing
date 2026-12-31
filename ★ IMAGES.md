@@ -1,6 +1,48 @@
 # ★ IMAGES
 
-Every figure box from Chapters 3–9 and the Appendix, in reading order, ready to paste. Sources: Ch. 3 (Draft v2), Ch. 4 (Revised v1), Ch. 5 (Revised v2), Ch. 6 (Revised v2), Ch. 7 (Revision v2), Ch. 8 (Draft v2.2), Ch. 9 (Draft v4.1). "Note" lines are for you, not for pasting.
+Every figure box from Chapters 2–9 and the Appendix, in reading order, ready to paste. Sources: Ch. 2 (v3), Ch. 3 (Draft v2), Ch. 4 (Revised v1), Ch. 5 (Revised v2), Ch. 6 (Revised v2), Ch. 7 (Revision v2), Ch. 8 (Draft v2.2), Ch. 9 (Draft v4.1). "Note" lines are for you, not for pasting.
+
+---
+
+## Chapter 2 — Literature Review
+
+**ch02-diag-aristotelian-theory**
+
+| *Image to be added: old Figure 1, from the current Google Doc* |
+| --- |
+| *Figure X — Aristotelian theory of drama, with formal cause running downward from action to enactment and material cause running upward.* |
+
+> Note: no file for this one in the IMAGES folder. Diagram content: six stacked levels, from top to bottom Action (plot), Character, Thought, Language (diction), Pattern, Enactment (spectacle); a downward arrow on one side labeled "Formal cause" and an upward arrow on the other labeled "Material cause".
+
+**ch02-game-disco-elysium**
+
+| ![[ASSETS/Ch02/ch02-game-disco-elysium.png]] |
+| --- |
+| *Figure X — Disco Elysium: cover (left) and isometric exploration (right).* |
+
+**ch02-game-obra-dinn**
+
+| ![[ASSETS/Ch02/ch02-game-obra-dinn.png]] |
+| --- |
+| *Figure X — Return of the Obra Dinn: title screen (left) and a scene the player examines (right).* |
+
+**ch02-game-her-story-telling-lies**
+
+| ![[ASSETS/Ch02/ch02-game-her-story-telling-lies.png]] |
+| --- |
+| *Figure X — Search interfaces of Her Story (left) and Telling Lies (right).* |
+
+**ch02-game-edgeworth-contradiction**
+
+| ![[ASSETS/Ch02/ch02-game-edgeworth-contradiction.png]] |
+| --- |
+| *Figure X — Rebuttal in Ace Attorney Investigations: choosing evidence to present against a statement (left) and the objection (right).* |
+
+**ch02-game-yume-nikki**
+
+| ![[ASSETS/Ch02/ch02-game-yume-nikki.png]] |
+| --- |
+| *Figure X — Two dream environments in Yume Nikki.* |
 
 ---
 
