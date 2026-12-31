@@ -1,0 +1,169 @@
+## Bibliography State of the Art Chapter 
+
+Aarseth, E. (2012). A narrative theory of games. In Proceedings of the International Conference on the Foundations of Digital Games.
+
+Aarseth, E. J. (1997). Cybertext: Perspectives on ergodic literature. Johns Hopkins University Press.
+
+Adventuregamesfan. (2011, January 21). Blade Runner walkthrough part 10a - Crystal [Video]. YouTube. https://www.youtube.com/watch?v=ncKKqWNVpUE
+
+Alborov, B. (2017, May 25). Illusion of choice is better than choice: Choices and illusions as narrative mechanics. Game Developer. https://www.gamedeveloper.com/design/illusion-of-choice-is-better-than-choice-choices-and-illusions-as-narrative-mechanics *[Corrected in Chapter 2 v2.]*
+
+Bethesda Game Studios. (2015). Fallout 4 [Video game]. Bethesda Softworks. *[Added in Chapter 2 v2.]*
+
+Blade Runner (1997 video game). (n.d.). Blade Runner Wiki. https://bladerunner.fandom.com/wiki/Blade_Runner_(1997_video_game)
+
+Blade Runner [Video game]. (1997). MobyGames. https://www.mobygames.com/game/341/blade-runner/
+
+Blade Runner. (n.d.). LPArchive. https://lparchive.org/Blade-Runner/
+
+Bódi, B., & Thon, J.-N. (2021). Playing stories? Narrative-dramatic agency in Disco Elysium (2019) and Astroneer (2019). Frontiers of Narrative Studies, 6(2), 157–190. https://doi.org/10.1515/fns-2020-0012 *[Added in Chapter 2 v2.]*
+
+Bommarito, C., & Dunlap, K. (2014). Dream lucidity: Yume Nikki and learning the empathy dreamscape. International Journal of Gaming and Computer-Mediated Simulations, 6(3), 35-49. https://doi.org/10.4018/ijgcms.2014070103
+
+Bosman, F. G. (2020). To dream a game: Dreams as interactive-narrative devices in digital games. *Gamevironments*, 12, 1–48. https://doi.org/10.26092/elib/177 *[Year corrected from 2014. Chapter 2 still cites 2014.]*
+
+Cepek, R. (2014). Stages of belief: The nature of audience response in medieval and early modern drama [Doctoral dissertation, Duquesne University]. Duquesne Scholarship Collection.
+
+Chen, L., Dowling, D., & Goetz, C. (2023). At the nexus of ludology and narratology: Advances in reality-based story-driven games. F1000Research, 12, 45. https://doi.org/10.12688/f1000research.129113.1 *[Year and journal corrected. Not cited in Chapter 2 v2.]*
+
+Ciobanu, E. (2018). Noah's wife in the Flood plays: The body of argument between argumentum ad verecundiam, argumentum ad hominem and argumentum ad baculum. In Representations of the body in Middle English biblical drama (pp. 235–263). Palgrave Macmillan. https://doi.org/10.1007/978-3-319-90918-9_6 *[Corrected: a book chapter, not a journal article. Chapter 2 still cites 2016.]*
+
+Crogan, P. (2002). Blade runners: Speculations on narrative and interactivity. The South Atlantic Quarterly, 101(3), 639-657.
+
+Damşa, C. I., Kirschner, P. A., Andriessen, J. E. B., Erkens, G., & Sins, P. H. M. (2010). Shared epistemic agency: An empirical study of an emergent construct. Journal of the Learning Sciences, 19(2), 143–186. https://doi.org/10.1080/10508401003708381 *[Added in Chapter 2 v2.]*
+
+Dechering, A., & Bakkes, S. (2018). Moral engagement in interactive narrative games: An exploratory study on ethical agency in The Walking Dead and Life is Strange. In Proceedings of Foundations of Digital Games (FDG) (pp. 1-10).
+
+Donnelly, M. (2023). "We live inside a dream!": Surrealism and trauma in David Lynch's Twin Peaks: Fire Walk With Me (1992) [Preprint]. ResearchGate. https://www.researchgate.net/publication/381092399 *[Year and title corrected. Student essay. Chapter 2 still cites 2015.]*
+
+Eco, U., & Sebeok, T. A. (Eds.). (1983). The sign of three: Dupin, Holmes, Peirce - Advances in semiotics. Indiana University Press.
+
+Elgin, C. Z. (2013). Epistemic agency. Theory and Research in Education, 11(2), 135–152. *[Added in Chapter 2 v2.]*
+
+Feng, P., & Rojas-Salazar, A. (2025). Designing agency in detective video games: An analysis of Shadows of Doubt (2023). In Interactive Storytelling: ICIDS 2024. Lecture Notes in Computer Science (pp. 135–143). Springer. https://doi.org/10.1007/978-3-031-78453-8_9 *[Authors and pages added. Published online in December 2024. Not cited in Chapter 2 v2.]*
+
+Fernández-Vara, C. (2009). Shaping player experience in adventure games: History of the adventure game interface. In Breaking new ground: Innovation in games, play, practice and theory. Proceedings of DiGRA 2009 Conference (pp. 210-226).
+
+Fernández-Vara, C. (2011). Game spaces speak volumes: Indexical storytelling. In Proceedings of DiGRA 2011 Conference: Think Design Play. Digital Games Research Association.
+
+Fernández-Vara, C. (2016). The inescapable intertextuality of Blade Runner: The video game. In C. Duret & C.-M. Pons (Eds.), Contemporary research on intertextuality in video games (pp. 22–38). IGI Global. https://doi.org/10.4018/978-1-5225-0477-1.ch002 *[Page range corrected.]*
+
+Fernández-Vara, C. (2018). Game narrative through the detective lens. In Proceedings of DiGRA 2018. Digital Games Research Association.
+
+Fernández-Vara, C. (2021). Postmodern detective fiction in video games. L'Atalante. Revista de Estudios Cinematográficos, (31), 57–70. https://www.revistaatalante.com/index.php/atalante/article/view/855 *[Pages added. Not cited in Chapter 2 v2.]*
+
+Frasca, G. (1999). Ludology meets narratology: Similitude and differences between (video)games and narrative. http://www.ludology.org/articles/ludology.htm
+
+Frasca, G. (2003). Simulation versus narrative: Introduction to ludology. In M. J. P. Wolf & B. Perron (Eds.), The video game theory reader (pp. 221–235). Routledge. *[Corrected in Chapter 2 v2.]*
+
+Graft, K. (2021, October 22). Player agency, politics, and narrative design in Disco Elysium. Game Developer. https://gamedeveloper.com/design/player-agency-politics-and-narrative-design-in-disco-elysium- *[Added in Chapter 2 v2.]*
+
+Holmes, D. (2012). A mind forever voyaging: A history of storytelling in video games. CreateSpace.
+
+IGN. (2010, June 8). Blade Runner complete endings guide. https://www.ign.com/articles/2010/06/08/blade-runner-complete-endings-guide-1095108
+
+Infocom. (n.d.). Invisiclues hints for Deadline [Adapted from original hint books].
+
+Ingold, J. (2022). The burden of proof: Narrative deduction mechanics for detective games [Conference presentation]. Game Developers Conference. https://gdcvault.com/play/1027723/The-Burden-of-Proof-Narrative *[Year corrected from 2019, and the broken YouTube link replaced. Chapter 2 still cites 2019.]*
+
+Jenkins, H. (2004). Game design as narrative architecture. In N. Wardrip-Fruin & P. Harrigan (Eds.), First person: New media as story, performance, and game (pp. 118-130). MIT Press.
+
+Jenkins, K. M. (2014). Choose your own adventure: Interactive narratives and attitude change [Master's thesis, University of North Carolina at Chapel Hill]. *[University corrected.]*
+
+Joseph, F. (2020, September 3). Paradise Killer review. PC Gamer. https://www.pcgamer.com/paradise-killer-review *[Added in Chapter 2 v2.]*
+
+Juul, J. (2001). Games telling stories? A brief note on games and narratives. Game Studies, 1(1). http://www.gamestudies.org/0101/juul-gts/
+
+Juul, J. (2005). Half-real: Video games between real rules and fictional worlds. MIT Press.
+
+Kappler, E., & Mellqvist, S. Z. (2022). Meaningful choices: A closer look at the choice design of Detroit: Become Human [Degree project, Uppsala University].
+
+Karhulahti, V.-M. (2012). Feelies: The lost art of immersing the narrative. In Proceedings of DiGRA Nordic 2012 Conference: Local and Global – Games in Culture and Society.
+
+Keenan, J. (2021). Disco Elysium: Meaningless choices and impractical advice [Conference presentation]. Game Developers Conference. https://gdcvault.com/play/1027160/ *[Added in Chapter 2 v2.]*
+
+Kreminski, M., & Wardrip-Fruin, N. (2018). Sketching a map of the storylets design space. In R. Rouse, H. Koenitz, & M. Haahr (Eds.), Interactive Storytelling: ICIDS 2018 (pp. 160–164). Springer. https://doi.org/10.1007/978-3-030-04028-4_14 *[Added in Chapter 2 v2.]*
+
+Kretzschmar, M., & Raffel, S. (2023). The history and allure of interactive visual novels. Bloomsbury Academic. *[Year, title, and publisher corrected. Chapter 2 still cites 2019.]*
+
+Larsen, B. A., & Schoenau-Fog, H. (2020). Making the player the detective. In Proceedings of the International Conference on the Foundations of Digital Games (FDG '20) (pp. 1-8). ACM.
+
+Laurel, B. (2014). Computers as theatre (2nd ed.). Addison-Wesley.
+
+Leitch, T. (2020). The many pasts of detective fiction. Crime Fiction Studies, 1(2), 147-162.
+
+MandaloreGaming. (2018, December 20). Blade Runner (1997) - Retrospective review [Video]. YouTube. https://www.youtube.com/watch?v=3bvaYGcPjPM
+
+Marques, P., Parreiras, M., Kritz, J., & Xexeo, G. (2024). A conceptual model for the analysis of investigation elements in games [Preprint]. arXiv. https://arxiv.org/abs/2403.10272 *[Added in Chapter 2 v2.]*
+
+Mateas, M., & Stern, A. (2004). Façade: Interaction and narrative. In N. Wardrip-Fruin & P. Harrigan (Eds.), First person: New media as story, performance, and game. MIT Press.
+
+Mateas, M., & Stern, A. (2005). Façade: Build it to understand it: Ludology meets narratology in game design space. In Proceedings of DiGRA 2005 Conference: Changing Views – Worlds in Play.
+
+McCoy, J., Treanor, M., Samuel, B., Reed, A. A., Mateas, M., & Wardrip-Fruin, N. (2013). Prom Week: Designing past the game/story dilemma. In Proceedings of the 8th International Conference on the Foundations of Digital Games.
+
+Montfort, N. (2003). Twisty little passages: An approach to interactive fiction. MIT Press.
+
+Murray, J. H. (1997). Hamlet on the holodeck: The future of narrative in cyberspace. Free Press.
+
+Murray, J. H. (2016). Hamlet on the holodeck: The future of narrative in cyberspace (Updated ebook ed.). Free Press. *[Added while trimming Chapter 2: source of the dramatic agency definition in 2.4.3.]*
+
+Nguyen, C. T. (2020). Games: Agency as art. Oxford University Press.
+
+Nieminen, J. H., & Ketonen, L. (2024). Epistemic agency: A link between assessment, knowledge and society. Higher Education, 88, 777–794. https://doi.org/10.1007/s10734-023-01142-5 *[Year, volume, and pages corrected. Not cited in Chapter 2 v2.]*
+
+Norman, D. A. (2013). The design of everyday things (Rev. and expanded ed.). Basic Books.
+
+Palmour, R. (2021). Video games are where the detective story has always belonged: The progression of detective stories into video games [Master's thesis, Georgia College].
+
+Rennick, S., & Roberts, S. (2025). Improving optionality in video game dialogue with Trope-Informed Design. Game Studies, 25(2). https://gamestudies.org/2502/articles/rennick_roberts_improving_optionality *[Corrected in Chapter 2 v2.]*
+
+Rittenhouse, B., Gasque, T. M., Tang, K. X., & Murray, J. (2023). Structures of interaction for creating dramatic agency in epistemic narratives: Return of the Obra Dinn and Telling Lies as design exemplars. Entertainment Computing, 44, 100520.
+
+Ryan, M.-L. (2013). Interactive narrative, plot types, and interpersonal relations. Intersemiose Revista Digital, II(4), 23–34. *[Author note: cited in 4.1.2, so keep it. Chapter 2 v2 cites Ryan (2015). Page range changed from 23-26; confirm it in the PDF.]* *[Corrected in Chapter 2 v2.]*
+
+Ryan, M.-L. (2015). Narrative as virtual reality 2: Revisiting immersion and interactivity in literature and electronic media. Johns Hopkins University Press. *[Added in Chapter 2 v2.]*
+
+Sajnani, N., Mayor, C., & Boal, J. (2020). Theatre of the oppressed. In D. R. Johnson & R. Emunah (Eds.), Current approaches in drama therapy (3rd ed., pp. 567-580). Charles C Thomas Publisher.
+
+Sarian, A. A. (2023). ChoiceScript and developer-mediated self-curation. Journal of Gaming & Virtual Worlds, 15(1), 3-20.
+
+Schmitt, N. C. (2004). Commedia dell'arte: Characters, scenarios, and rhetoric. Text and Performance Quarterly, 24(1), 55-73.
+
+Shute, V. J. (2011). Stealth assessment in computer-based games to support learning. In S. Tobias & J. D. Fletcher (Eds.), Computer games and instruction (pp. 503–524). Information Age Publishing. *[Added in Chapter 2 v2.]*
+
+Smith, A. M., Lewis, C., Hullett, K., Smith, G., & Sullivan, A. (2011). An inclusive taxonomy of player modeling (Technical Report UCSC-SOE-11-13). University of California, Santa Cruz. *[Added in Chapter 2 v2.]*
+
+Stang, S. (2019). "This action will have consequences": Interactivity and player agency. Game Studies, 19(1). https://gamestudies.org/1901/articles/stang *[Corrected in Chapter 2 v2.]*
+
+Sweeting, J. (2018). Illusions of choice in digital narratives. In Transtechnology Reader 2015–17 (pp. 70–89). Transtechnology Research, University of Plymouth. *[Author note: confirm the editors. The chapter discusses Spec Ops: The Line, and is no longer cited for Disco Elysium.]* *[Corrected in Chapter 2 v2.]*
+
+Tanenbaum, K., & Tanenbaum, T. J. (2009). Commitment to meaning: A reframing of agency in games. In Proceedings of the Digital Arts and Culture Conference (DAC 09). University of California, Irvine. https://escholarship.org/uc/item/6f49r74n *[Added in Chapter 2 v2.]*
+
+Telltale Games. (2012). The Walking Dead [Video game]. *[Added in Chapter 2 v2.]*
+
+The Digital Antiquarian. (2012, March). Deadline. https://www.filfre.net/2012/03/deadline/
+
+Thue, D., Bulitko, V., Spetch, M., & Wasylishen, E. (2007). Interactive storytelling: A player modelling approach. In Proceedings of the Third AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment (AIIDE 2007). AAAI Press. https://doi.org/10.1609/aiide.v3i1.18780 *[Added in Chapter 2 v2.]*
+
+Tiippana, T. (2022). The future of interactive literature [Master's thesis, University of Turku]. *[Year, degree, and university corrected. Chapter 2 still cites 2017.]*
+
+Tosca, S. P. (2000). Playing for the plot: Blade Runner as paradigm of the graphic adventure game. Dichtung Digital, 2(4). https://doi.org/10.25969/mediarep/17355 *[Title, issue, and DOI corrected.]*
+
+Triana, E. (2026). Player enjoyment through mechanical engagement with text in The Séance of Blake Manor. In Proceedings of DiGRA 2026. Digital Games Research Association. *[Added in Chapter 2 v2.]*
+
+Various artists. (n.d.). Blade Runner (1997) - Soundtrack [Video]. YouTube. https://www.youtube.com/watch?v=PUCm0LjN304
+
+Wardrip-Fruin, N., Mateas, M., Dow, S., & Sali, S. (2009). Agency reconsidered. In Breaking new ground: Innovation in games, play, practice and theory. Proceedings of DiGRA 2009 Conference. Digital Games Research Association. *[Added in Chapter 2 v2.]*
+
+Wolens, J. (2025, October 8). It's literally impossible to pick the real murderer in Pentiment because Obsidian never considered having one [Article]. PC Gamer. https://www.pcgamer.com/games/adventure/its-literally-impossible-to-pick-the-real-murderer-in-pentiment-because-obsidian-never-considered-having-one-youre-not-a-detective-youre-a-f-ing-artist *[Author note: confirm the full title as published.]* *[Added in Chapter 2 v2.]*
+
+Worthen, J. R. (2024, April 8). Disco Elysium and narrative superposition. Post45. https://post45.org/?p=23224 *[Corrected in Chapter 2 v2.]*
+
+Yuan, Y., He, M., Shahid, M. A., Huang, J., Li, Z., & Zhang, L. (2025). TurnaboutLLM: A deductive reasoning benchmark from detective games. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing (pp. 1951–1965). https://doi.org/10.18653/v1/2025.emnlp-main.101 *[Title and proceedings corrected.]*
+
+ZA/UM. (2019). Disco Elysium [Video game]. *[Added in Chapter 2 v2.]*
+
+ZA/UM. (2021). Disco Elysium: The Final Cut [Video game]. *[Added in Chapter 2 v2.]*
+
+ZombiePie. (2023, September). The Portopia Serial Murder Case deserved so much better than what it got in 2023 [Blog post]. Giant Bomb. https://www.giantbomb.com/profile/zombiepie/blog/the-portopia-serial-murder-case-deserved-so-much-b/272475/ *[Source corrected: a Giant Bomb user blog, not Siliconera. Chapter 2 still cites Siliconera, 2023. Add the exact day.]*
